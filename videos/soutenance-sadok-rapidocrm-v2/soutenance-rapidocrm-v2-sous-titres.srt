@@ -1,0 +1,143 @@
+1
+00:00:03,800 --> 00:00:08,110
+RapidoCRM est le CRM de la gamme RapidoSoftware,
+
+2
+00:00:08,160 --> 00:00:10,210
+édité par BraindCode.
+
+3
+00:00:10,260 --> 00:00:12,900
+À mon arrivée en mars 2026,
+
+4
+00:00:12,950 --> 00:00:18,700
+seules quelques fonctions marchaient, comme les fiches clients,
+
+5
+00:00:18,750 --> 00:00:23,330
+les modèles de courriels et la boîte de messagerie.
+
+6
+00:00:23,380 --> 00:00:26,930
+Les autres écrans, comme les devis,
+
+7
+00:00:26,980 --> 00:00:32,630
+les contrats ou les campagnes, existaient sans rien derrière,
+
+8
+00:00:32,680 --> 00:00:37,020
+et il n'y avait aucune intelligence artificielle.
+
+9
+00:00:37,070 --> 00:00:41,280
+Voyons ce que la plateforme est devenue.
+
+10
+00:00:41,330 --> 00:00:44,490
+Tout commence par la prospection :
+
+11
+00:00:44,540 --> 00:00:49,480
+par spécialité et ville, par code NAF ou par SIRET.
+
+12
+00:00:49,530 --> 00:00:56,100
+Des workflows n8n interrogent Google Places et l'API Recherche d'entreprises.
+
+13
+00:00:56,150 --> 00:01:01,200
+En un clic, le prospect devient une fiche entreprise,
+
+14
+00:01:01,250 --> 00:01:05,580
+sans doublon, avec son origine tracée.
+
+15
+00:01:05,630 --> 00:01:10,950
+Il entre automatiquement dans le pipeline en huit étapes et dans
+
+16
+00:01:11,000 --> 00:01:14,770
+les segments qui alimentent les campagnes.
+
+17
+00:01:14,820 --> 00:01:18,100
+Le client signe son devis en ligne,
+
+18
+00:01:18,150 --> 00:01:22,460
+et la facture est générée automatiquement.
+
+19
+00:01:22,510 --> 00:01:28,020
+Côté IA, RapidoCRM a son propre serveur MCP de 135 outils.
+
+20
+00:01:28,070 --> 00:01:32,680
+Le commercial formule sa demande en langage naturel,
+
+21
+00:01:32,730 --> 00:01:35,370
+et Claude agit dans le CRM,
+
+22
+00:01:35,420 --> 00:01:40,660
+toujours dans les droits de l'utilisateur et sur les données de
+
+23
+00:01:40,710 --> 00:01:42,820
+son entreprise.
+
+24
+00:01:42,870 --> 00:01:45,290
+Le CRM a aussi une voix.
+
+25
+00:01:45,340 --> 00:01:49,690
+L'agent vocal, basé sur Twilio et ElevenLabs,
+
+26
+00:01:49,740 --> 00:01:55,290
+appelle les prospects au nom de l'entreprise et s'annonce comme une
+
+27
+00:01:55,340 --> 00:01:55,950
+IA.
+
+28
+00:01:56,000 --> 00:02:00,040
+Un rendez-vous convenu est ajouté à l'agenda,
+
+29
+00:02:00,090 --> 00:02:05,260
+et la transcription et le résumé de l'appel sont importés dans
+
+30
+00:02:05,310 --> 00:02:06,820
+le CRM.
+
+31
+00:02:06,870 --> 00:02:13,430
+Enfin, tout ce parcours s'automatise avec un moteur de workflows visuel,
+
+32
+00:02:13,480 --> 00:02:20,030
+sans code : prospecter, appeler, faire avancer dans le pipeline,
+
+33
+00:02:20,080 --> 00:02:23,030
+puis lancer une campagne.
+
+34
+00:02:23,080 --> 00:02:29,100
+D'un outil statique, RapidoCRM est devenu une plateforme complète,
+
+35
+00:02:29,150 --> 00:02:32,470
+augmentée par l'IA et en production.
+
+36
+00:02:32,520 --> 00:02:33,330
+Merci.
