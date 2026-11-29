@@ -1,0 +1,115 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Épisode 136 : Les Ateliers de Renardeau</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../kit.css">
+<style>
+:root{--or:#ED8738;--cr:#FFF4DF;--vert:#397D63;--bleu:#29445D;--roi:#2E4FA3}
+body{font-family:'Nunito'}#stage{background:var(--cr)}
+#cap{font-family:'Baloo 2';font-weight:800;font-size:74px;color:var(--bleu);text-shadow:0 0 18px #fff,0 0 6px #fff}#cap i.k{color:var(--or)}
+.t{font-family:'Baloo 2';font-weight:800;color:var(--bleu);text-align:center;line-height:1;white-space:nowrap}
+.pill{font-family:'Baloo 2';font-weight:800;font-size:46px;color:#fff;background:var(--or);border-radius:999px;padding:10px 34px;box-shadow:0 8px 0 #c76a22;white-space:nowrap}
+.pill.v{background:var(--vert);box-shadow:0 8px 0 #285a47}.pill.b{background:var(--roi);box-shadow:0 8px 0 #1f3878}.pill.w{background:#fff;color:var(--bleu);box-shadow:0 8px 0 #e6d6b8}
+.ph{width:560px;border-radius:56px;background:#1d2a36;padding:16px;box-shadow:0 30px 60px rgba(41,68,93,.35)}.ph img{width:100%;border-radius:42px;display:block}
+.ph.s{width:440px;border-radius:46px;padding:13px}.ph.s img{border-radius:34px}
+.tag{font-family:'Nunito';font-weight:900;font-size:30px;color:var(--bleu);background:#ffe680;border-radius:14px;padding:6px 18px;white-space:nowrap}
+.chip{font-family:'Baloo 2';font-weight:800;font-size:44px;color:#fff;border-radius:22px;padding:6px 22px;white-space:nowrap}
+.stars{font-size:120px;color:#ffc531;text-shadow:0 6px 0 #d99a10;letter-spacing:10px;white-space:nowrap}
+.blob{width:1500px;height:1500px;border-radius:50%;background:radial-gradient(circle,#ffe2c2 0,#fff4df 60%)}
+.cta{font-family:'Baloo 2';font-weight:800;font-size:96px;color:#fff;background:var(--or);border-radius:40px;padding:18px 54px;box-shadow:0 14px 0 #c76a22;text-align:center;line-height:1}.cta small{display:block;font-family:'Nunito';font-weight:900;font-size:36px;margin-top:6px}
+#fx{position:absolute;inset:0;z-index:80;pointer-events:none}#fx i{position:absolute;left:0;top:0;font-style:normal;color:#ffc531;text-shadow:0 4px 0 #d99a10;opacity:0}
+.ep{font-family:'Nunito';font-weight:900;font-size:32px;color:var(--bleu);background:#fff;border:4px solid var(--bleu);border-radius:999px;padding:8px 26px;white-space:nowrap}
+</style></head><body><div id="stage"><div id="scenes"></div><div id="cap"></div><div id="fx"></div></div>
+<script src="cfg.js"></script><script src="gsap.min.js"></script><script src="../kit.js"></script>
+<script>
+CAP.top=1600;CAP.group=3;
+CAP.kw=new Set(['Montargis.','maison','continue','Renardeau.','Terminale.','minutes,','compte.','valide.','fiche','mémoriser.','étoiles.','enfant.','ouverte.','bientôt,','CE1.','gratuite,','description.','Renardeau','compte,','leçon,','joue']);
+const I='img/', bg='#FFF4DF';
+const deco=(s,t0)=>s.el('<div class="blob"></div>',{x:540,y:820,fx:'fade',at:t0,anim:'pulse',z:0});
+// 1. Emma, Montargis
+let s=scene(0,M('Son objectif'),{bgColor:bg});deco(s,0);
+s.img(I+'renardeau-tableau.webp',{x:540,y:760,w:640,fx:'drop',at:.1,anim:'float'});
+s.el('<div class="pill v">ENSEIGNANTE</div>',{x:540,y:300,fx:'slam',at:M('Emma est')+.4});
+s.el('<div class="pill">📍 MONTARGIS</div>',{x:540,y:1240,fx:'slam',at:M('à Montargis.')});
+// 2. objectif
+s=scene(M('Son objectif'),M('Alors j\'ai'),{bgColor:bg,tr:'cut'});deco(s,M('Son objectif'));
+s.el('<div class="t" style="font-size:96px">LE COURS<br>CONTINUE</div>',{x:540,y:520,fx:'slam',at:M('Son objectif')+.3});
+s.el('<div class="pill">À LA MAISON</div>',{x:540,y:800,fx:'slam',at:M('continue après'),rot:-3});
+s.img(I+'renardeau-lecture.webp',{x:540,y:1190,w:480,fx:'up',at:M('Son objectif')+.6,anim:'bob'});
+// 3. application + Renardeau
+s=scene(M('Alors j\'ai'),M('Du CP'),{bgColor:bg,tr:'cut'});deco(s,M('Alors j\'ai'));
+s.el('<div class="ph"><img src="img/01-accueil.jpg"></div>',{x:540,y:830,fx:'up',at:M('Alors j\'ai')});
+s.img(I+'renardeau-cartable.webp',{x:830,y:1250,w:420,fx:'pop',at:M('mascotte'),anim:'sway',z:5});
+s.el('<div class="pill">RENARDEAU</div>',{x:400,y:1380,fx:'slam',at:M('Renardeau.'),z:6,rot:-4});
+// 4. CP → Terminale
+s=scene(M('Du CP'),M('Les parents réservent'),{bgColor:bg,tr:'cut'});deco(s,M('Du CP'));
+s.el('<div class="t" style="font-size:110px">CP <span style="color:var(--or)">→</span> TERMINALE</div>',{x:540,y:330,fx:'slam',at:M('Du CP')+.1});
+s.img(I+'renardeau-cartable.webp',{x:230,y:900,w:330,fx:'up',at:M('Du CP')+.2,anim:'bob'});
+s.img(I+'renardeau-collegien-cartable.webp',{x:540,y:860,w:330,fx:'up',at:M('Du CP')+.5,anim:'bob'});
+s.img(I+'renardeau-lyceen-tableau.webp',{x:850,y:900,w:330,fx:'up',at:M('Terminale.')-.2,anim:'bob'});
+s.el('<div class="chip" style="background:#ED8738">Primaire</div>',{x:230,y:1180,fx:'pop',at:M('Du CP')+.3});
+s.el('<div class="chip" style="background:#2864B7">Collège</div>',{x:540,y:1180,fx:'pop',at:M('Du CP')+.6});
+s.el('<div class="chip" style="background:#7754BC">Lycée</div>',{x:850,y:1180,fx:'pop',at:M('Terminale.')-.1});
+// 5. réservation
+s=scene(M('Les parents réservent'),M('Emma reçoit'),{bgColor:bg,tr:'cut'});deco(s,M('Les parents réservent'));
+s.el('<div class="ph"><img src="img/02-resa-0.jpg"></div>',{x:540,y:800,fx:'left',at:M('Les parents réservent')});
+s.el('<div class="pill">⏱ 2 MINUTES</div>',{x:540,y:230,fx:'slam',at:M('deux minutes,')});
+s.el('<div class="pill v">SANS COMPTE</div>',{x:540,y:1380,fx:'slam',at:M('sans créer'),rot:3});
+// 6. Emma valide
+s=scene(M('Emma reçoit'),M('Après l\'atelier,'),{bgColor:bg,tr:'cut'});deco(s,M('Emma reçoit'));
+s.el('<div class="pill w" style="font-size:54px">📩 Nouvelle demande</div>',{x:540,y:560,fx:'drop',at:M('Emma reçoit')+.2});
+s.el('<div class="pill v" style="font-size:72px">✓ VALIDÉE</div>',{x:540,y:820,fx:'slam',at:M('elle valide.'),anim:'pulse'});
+s.img(I+'renardeau-applaudit.png',{x:540,y:1220,w:420,fx:'up',at:M('elle valide.')});
+// 7. fiche à la maison
+s=scene(M('Après l\'atelier,'),M('Il revoit'),{bgColor:bg,tr:'cut'});deco(s,M('Après l\'atelier,'));
+s.el('<div class="ph"><img src="img/03-demo-fiche.jpg"></div>',{x:540,y:800,fx:'up',at:M('Après l\'atelier,')});
+s.el('<div class="pill">🏠 À LA MAISON</div>',{x:540,y:1390,fx:'slam',at:M('à la maison.')});
+s.el('<div class="tag">Démo · exemple fictif</div>',{x:540,y:200,fx:'fade',at:M('Après l\'atelier,')+.3});
+// 8. revoit + joue
+s=scene(M('Il revoit'),M('Une bonne'),{bgColor:bg,tr:'cut'});deco(s,M('Il revoit'));
+s.el('<div class="ph s"><img src="img/04-comment-800.jpg"></div>',{x:300,y:760,fx:'left',at:M('Il revoit'),rot:-4});
+s.el('<div class="ph s"><img src="img/03-demo-650.jpg"></div>',{x:780,y:860,fx:'right',at:M('puis il joue'),rot:4,z:3});
+s.el('<div class="pill b">REVOIR</div>',{x:300,y:1260,fx:'slam',at:M('Il revoit')+.3});
+s.el('<div class="pill">JOUER</div>',{x:780,y:1360,fx:'slam',at:M('puis il joue')+.2,z:4});
+// 9. bonne réponse → étoiles
+s=scene(M('Une bonne'),M('Et les parents'),{bgColor:bg,tr:'cut'});deco(s,M('Une bonne'));
+s.el('<div class="ph"><img src="img/03-demo-1300.jpg"></div>',{x:540,y:860,fx:'pop',at:M('Une bonne')});
+s.el('<div class="stars">★★★</div>',{x:540,y:300,fx:'slam',at:M('Des étoiles.'),anim:'pulse',z:5});
+s.el('<div class="tag">Démo · exemple fictif</div>',{x:540,y:1460,fx:'fade',at:M('Une bonne')+.3});
+// 10. parents suivent
+s=scene(M('Et les parents'),M('Pour le collège'),{bgColor:bg,tr:'cut'});deco(s,M('Et les parents'));
+s.el('<div class="ph"><img src="img/03-demo-2600.jpg"></div>',{x:540,y:820,fx:'up',at:M('Et les parents')});
+s.el('<div class="pill v">ESPACE PARENTS</div>',{x:540,y:230,fx:'slam',at:M('Et les parents')+.3});
+s.el('<div class="tag">Démo · exemple fictif</div>',{x:540,y:1420,fx:'fade',at:M('Et les parents')+.4});
+// 11. collège / lycée
+s=scene(M('Pour le collège'),M('Et bientôt,'),{bgColor:bg,tr:'cut'});deco(s,M('Pour le collège'));
+s.el('<div class="ph s"><img src="img/06-college.jpg"></div>',{x:300,y:800,fx:'left',at:M('Pour le collège'),rot:-4});
+s.el('<div class="ph s"><img src="img/07-lycee.jpg"></div>',{x:780,y:860,fx:'right',at:M('et le lycée,'),rot:4});
+s.el('<div class="pill" style="font-size:52px">PRÉINSCRIPTION OUVERTE</div>',{x:540,y:1370,fx:'slam',at:M('déjà ouverte.'),z:5});
+// 12. bientôt CE1
+s=scene(M('Et bientôt,'),M('Tu veux voir'),{bgColor:bg,tr:'cut'});deco(s,M('Et bientôt,'));
+s.el('<div class="ph"><img src="img/08-suivi-0.jpg"></div>',{x:540,y:800,fx:'up',at:M('Et bientôt,')});
+s.img(I+'renardeau-reflechit.webp',{x:860,y:1250,w:380,fx:'pop',at:M('à voix haute'),anim:'sway',z:4});
+s.el('<div class="pill b">BIENTÔT · CE1</div>',{x:380,y:1380,fx:'slam',at:M('d\'abord en'),z:5,rot:-3});
+// 13. CTA
+s=scene(M('Tu veux voir'),C.dur+1,{bgColor:bg,tr:'cut'});deco(s,M('Tu veux voir'));
+s.img(I+'renardeau-applaudit.png',{x:540,y:560,w:520,fx:'drop',at:M('Tu veux voir'),anim:'bob'});
+s.el('<div class="cta">DÉMO GRATUITE<small>sans compte</small></div>',{x:540,y:1010,fx:'slam',at:M('La démo'),anim:'pulse'});
+s.el('<div class="pill w" style="font-size:44px">🔗 Lien en description</div>',{x:540,y:1230,fx:'pop',at:M('Le lien')});
+s.el('<div class="ep">MES PROJETS · ÉPISODE 136</div>',{x:540,y:1380,fx:'fade',at:M('Le lien')+.6});
+CAP.show=t=>t<M('La démo');
+// ---- GSAP : timeline en pause, positionnée image par image (rendu déterministe, aucune horloge)
+const fx=document.getElementById('fx'), tl=gsap.timeline({paused:true});
+function burst(t0,cx,cy,n,r,size){for(let k=0;k<n;k++){const i=document.createElement('i');i.textContent='★';i.style.fontSize=(size*(.6+.6*((k*37)%10)/10))+'px';fx.appendChild(i);
+  const a=k/n*Math.PI*2+((k*13)%7)*.08, d=r*(.7+.5*((k*29)%10)/10);
+  tl.fromTo(i,{x:cx,y:cy,xPercent:-50,yPercent:-50,scale:0,rotation:0,opacity:1},{x:cx+Math.cos(a)*d,y:cy+Math.sin(a)*d,scale:1,rotation:(k%2?1:-1)*180,duration:.9,ease:'back.out(2)'},t0)
+    .to(i,{opacity:0,scale:.4,duration:.5,ease:'power2.in'},t0+.75);}}
+burst(M('Des étoiles.'),540,300,16,360,64);
+burst(M('elle valide.'),540,820,10,300,48);
+burst(M('déjà ouverte.'),540,1370,12,420,52);
+burst(M('La démo'),540,1010,20,480,70);
+const glow=document.createElement('div');glow.style.cssText='position:absolute;left:540px;top:1010px;width:900px;height:900px;margin:-450px 0 0 -450px;border-radius:50%;background:radial-gradient(circle,rgba(255,197,49,.45),rgba(255,197,49,0) 60%);opacity:0;z-index:0';fx.prepend(glow);
+tl.fromTo(glow,{opacity:0,scale:.3},{opacity:1,scale:1,duration:1.2,ease:'expo.out'},M('La démo')).to(glow,{scale:1.12,duration:.8,ease:'sine.inOut',yoyo:true,repeat:5},M('La démo')+1.2);
+tl.set({},{},C.dur);
+onFrame(t=>tl.seek(t,false));
+thumbAt(M('Renardeau.')+.8,'');
+render(0);
+</script></body></html>

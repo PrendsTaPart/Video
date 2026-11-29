@@ -1,0 +1,119 @@
+1
+00:00:00,300 --> 00:00:02,040
+Emma est enseignante à Montargis.
+
+2
+00:00:02,040 --> 00:00:02,780
+Son objectif :
+
+3
+00:00:02,780 --> 00:00:05,080
+que l'apprentissage continue après le cours.
+
+4
+00:00:05,080 --> 00:00:06,340
+Alors j'ai construit son application,
+
+5
+00:00:06,340 --> 00:00:07,780
+avec une mascotte :
+
+6
+00:00:07,780 --> 00:00:08,480
+Renardeau.
+
+7
+00:00:08,480 --> 00:00:10,320
+Du CP à la Terminale.
+
+8
+00:00:10,320 --> 00:00:11,860
+Les parents réservent un atelier en deux
+
+9
+00:00:11,860 --> 00:00:12,120
+minutes,
+
+10
+00:00:12,120 --> 00:00:13,360
+sans créer de compte.
+
+11
+00:00:13,360 --> 00:00:14,300
+Emma reçoit la demande,
+
+12
+00:00:14,300 --> 00:00:15,400
+et elle valide.
+
+13
+00:00:15,400 --> 00:00:16,200
+Après l'atelier,
+
+14
+00:00:16,200 --> 00:00:18,000
+l'enfant retrouve sa fiche à la maison.
+
+15
+00:00:18,000 --> 00:00:19,180
+Il revoit sa leçon,
+
+16
+00:00:19,180 --> 00:00:20,600
+puis il joue pour mémoriser.
+
+17
+00:00:20,600 --> 00:00:21,540
+Une bonne réponse ?
+
+18
+00:00:21,540 --> 00:00:22,300
+Des étoiles.
+
+19
+00:00:22,300 --> 00:00:23,440
+Et les parents voient où en est
+
+20
+00:00:23,440 --> 00:00:24,040
+leur enfant.
+
+21
+00:00:24,040 --> 00:00:25,280
+Pour le collège et le lycée,
+
+22
+00:00:25,280 --> 00:00:26,820
+la préinscription est déjà ouverte.
+
+23
+00:00:26,820 --> 00:00:27,540
+Et bientôt,
+
+24
+00:00:27,540 --> 00:00:29,340
+Renardeau révisera à voix haute avec les
+
+25
+00:00:29,340 --> 00:00:29,750
+enfants,
+
+26
+00:00:29,750 --> 00:00:30,840
+d'abord en CE1.
+
+27
+00:00:30,840 --> 00:00:31,540
+Tu veux voir ?
+
+28
+00:00:31,540 --> 00:00:32,620
+La démo est gratuite,
+
+29
+00:00:32,620 --> 00:00:33,360
+sans compte.
+
+30
+00:00:33,360 --> 00:00:34,660
+Le lien est en description.
