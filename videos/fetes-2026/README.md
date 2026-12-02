@@ -36,6 +36,7 @@ Brouillons créés à partir des modèles 53 à 57, d'après le Livre commercial
 
 | Brouillon | Cible |
 |---|---|
+| [77](https://foodeatup.com/establishment/46/emails/documents/77/editer) | **Premier contact** (e-mail froid, ton personnel, texte simple) · `prospection/premier-contact.html` |
 | [72](https://foodeatup.com/establishment/46/emails/documents/72/editer) | Sites industriels & logistique |
 | [73](https://foodeatup.com/establishment/46/emails/documents/73/editer) | Sièges & bureaux |
 | [74](https://foodeatup.com/establishment/46/emails/documents/74/editer) | PME & artisans |
