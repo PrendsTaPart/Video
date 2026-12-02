@@ -10,7 +10,7 @@ IMG = {
     "reveillon": M + "146?signature=963406f6acf3726c882969b8e360814b5aa34d4654a2bd3198fe3766ce6a4a35",
 }
 LOGO = "https://foodeatup.com/emails/logo/46?signature=3f50ce7b21f5cebb918d8a5d7f1823f0ec032e2620f73e07d2f0a9ff77f8bbb9"
-REV = "https://foodeatup.com/shop/villa-beach/evenements/reveillon-du-nouvel-an-2027"
+REV = "https://www.billetweb.fr/le-plus-grand-r-veillon-du-nouvel-an-2027-la-villa-beach-4-salles-4-ambiances"
 SANS = "Arial,Helvetica,sans-serif"
 SERIF = "Georgia,'Times New Roman',serif"
 BG, CARD, CREAM, MUTED = "#141012", "#1D1719", "#F4ECE2", "#B9ACA3"
@@ -24,7 +24,7 @@ html = f"""<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="x-apple-disable-message-reformatting"><meta name="color-scheme" content="dark"><title>Votre pass entrée libre · LĀ NOCHE · Réveillon 2027</title></head>
 <body style="margin:0;padding:0;background:{BG}">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:{BG}">Entrée libre jeudi, vendredi et samedi en décembre · LĀ NOCHE ce vendredi 4/12 · Réveillon : −20 € avant le 20/12.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:{BG}">Entrée libre jeudi, vendredi et samedi en décembre · LĀ NOCHE ce vendredi 4/12 · Réveillon : −20 € avec le code BONNEANNEE20, 20 places seulement.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{BG}"><tr><td align="center" style="padding:20px 10px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:{CARD};border-radius:6px;overflow:hidden">
 
@@ -60,9 +60,11 @@ html = f"""<!DOCTYPE html>
 <tr><td style="background:#0E1636;padding:10px 40px 4px">{p("Dîner de fête, <strong>4 salles et 4 ambiances</strong> jusqu'à 5h du matin et un compte à rebours géant à minuit au Domaine Villa Beach.", "#EDE6D6")}</td></tr>
 <tr><td style="background:#0E1636;padding:6px 32px 8px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid {GOLD};border-radius:14px;background:#070B1F"><tr><td align="center" style="padding:18px 16px">
-<div style="font-family:{SANS};font-size:12px;letter-spacing:3px;color:{GOLD};text-transform:uppercase">Offre early bird</div>
+<div style="font-family:{SANS};font-size:12px;letter-spacing:3px;color:{GOLD};text-transform:uppercase">Offre early bird · 20 places seulement</div>
 <div style="font-family:{SERIF};font-size:44px;line-height:50px;color:{GOLD2}">−20&nbsp;€</div>
-<div style="font-family:{SANS};font-size:14px;line-height:21px;color:#EDE6D6">sur votre réservation, avant le <strong>20 décembre</strong></div>
+<div style="font-family:{SANS};font-size:14px;line-height:21px;color:#EDE6D6;padding-bottom:12px">sur votre réservation avec le code promo</div>
+<table role="presentation" cellpadding="0" cellspacing="0" align="center"><tr><td style="border:2px dashed {GOLD};border-radius:8px;padding:10px 22px;font-family:'Courier New',Courier,monospace;font-size:24px;font-weight:bold;letter-spacing:4px;color:#FFFFFF">BONNEANNEE20</td></tr></table>
+<div style="font-family:{SANS};font-size:13px;line-height:20px;color:{GOLD2};padding-top:12px">Seules les <strong>20 premières places</strong> profitent de l'early bird : réservez dès maintenant.</div>
 </td></tr></table></td></tr>
 <tr><td style="background:#0E1636;padding:10px 32px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td width="33%" align="center" style="font-family:{SANS};font-size:13px;line-height:19px;color:#EDE6D6;padding:6px"><strong style="color:{GOLD2}">Dîner de fête</strong><br>dès 140 €<br>vin inclus</td>
@@ -70,8 +72,8 @@ html = f"""<!DOCTYPE html>
 <td width="33%" align="center" style="font-family:{SANS};font-size:13px;line-height:19px;color:#EDE6D6;padding:6px"><strong style="color:{GOLD2}">Dîner Champagne</strong><br>180 €<br>champagne pour 2</td>
 </tr></table></td></tr>
 <tr><td align="center" style="background:#0E1636;padding:18px 32px 10px"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td align="center" style="background:{GOLD};border-radius:40px">
-<a href="{REV}" style="display:inline-block;padding:16px 34px;font-family:{SANS};font-size:16px;font-weight:bold;letter-spacing:2px;color:#070B1F;text-decoration:none;text-transform:uppercase">Je réserve avec −20 €</a></td></tr></table></td></tr>
-<tr><td style="background:#0E1636;padding:6px 40px 24px">{p("Le pass fidélité ne s'applique pas au Réveillon : l'early bird est votre meilleure offre pour le 31.", "#A9A6BC", s=13)}</td></tr>
+<a href="{REV}" style="display:inline-block;padding:16px 34px;font-family:{SANS};font-size:16px;font-weight:bold;letter-spacing:2px;color:#070B1F;text-decoration:none;text-transform:uppercase">Je réserve dès maintenant</a></td></tr></table></td></tr>
+<tr><td style="background:#0E1636;padding:6px 40px 24px">{p("Saisissez le code <strong style=\"color:#F3D78A\">BONNEANNEE20</strong> au moment du paiement sur la billetterie. Le pass fidélité ne s'applique pas au Réveillon.", "#A9A6BC", s=13)}</td></tr>
 
 <tr><td style="padding:22px 40px 6px">{p("À très vite à la Villa ✨<br><strong>Toute l'équipe de la Villa Beach</strong>")}</td></tr>
 <tr><td style="padding:0 40px 18px"><div style="font-family:{SANS};font-size:11px;line-height:16px;color:#8E827B;text-align:center">Événements réservés aux personnes majeures (18+). L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</div></td></tr>

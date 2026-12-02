@@ -39,5 +39,5 @@ L'envoi direct par l'agent est bloqué par le hook du dépôt : à coller dans l
   1. Pass rappelé (au prénom, entrée libre jeudi/vendredi/samedi en décembre, hors Réveillon)
   2. LĀ NOCHE ce vendredi 4/12, 22:00 – 02:00 (pass valable), table au 01 84 60 20 46
   3. Jeudi La Parenthèse et samedi La Favorite
-  4. Réveillon 2027 early bird −20 € avant le 20/12 (dîner dès 140 €, Dîner Champagne 180 €, clubbing 25 à 100 €) → bouton vers la billetterie /evenements/reveillon-du-nouvel-an-2027 (le lien /reveillon-nouvel-an du brouillon 44 renvoie une 404)
+  4. Réveillon 2027 early bird −20 € avec le code BONNEANNEE20, 20 places seulement, « réservez dès maintenant » (dîner dès 140 €, Dîner Champagne 180 €, clubbing 25 à 100 €) → bouton vers la billetterie Billetweb : https://www.billetweb.fr/le-plus-grand-r-veillon-du-nouvel-an-2027-la-villa-beach-4-salles-4-ambiances
 - Tarifs et offre repris du brouillon n°44 « Réveillon 2027 — A — Lancement & early bird ».
