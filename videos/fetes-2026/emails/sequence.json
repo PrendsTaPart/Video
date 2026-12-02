@@ -1,0 +1,58 @@
+[
+ {
+  "nom": "Fêtes 2026 · 1 · Noël + Nouvel An (lancement)",
+  "objet": "{{client.prenom}}, vos fêtes à la Villa Beach : Noël le 23 et Nouvel An le 31",
+  "preheader": "Dîner de Noël dès 79 € · Réveillon 2027 : −20 € avec BONNEANNEE20, 20 places seulement",
+  "envoi": "Sam. 5 déc. 10h00",
+  "fichier": "fetes-01-les-fetes.html",
+  "ko": 13.8
+ },
+ {
+  "nom": "Fêtes 2026 · 2 · Le menu de Noël",
+  "objet": "🎄 Le menu de votre Noël du 23 décembre est dévoilé",
+  "preheader": "Foie gras maison, Saint-Jacques, bœuf Wellington · dîner de fête dès 79 €",
+  "envoi": "Mer. 9 déc. 18h30",
+  "fichier": "fetes-02-menu-noel.html",
+  "ko": 12.8
+ },
+ {
+  "nom": "Fêtes 2026 · 3 · Le Réveillon du Nouvel An",
+  "objet": "{{client.prenom}}, le plus grand Réveillon 2027 : 4 salles, 4 ambiances",
+  "preheader": "Menu de fête, minuit magique, clubbing jusqu'à 05h · −20 € avec BONNEANNEE20 (20 places)",
+  "envoi": "Sam. 12 déc. 10h00",
+  "fichier": "fetes-03-nouvel-an.html",
+  "ko": 17.5
+ },
+ {
+  "nom": "Fêtes 2026 · 4 · Noël J-7",
+  "objet": "⏳ Plus qu'une semaine avant Noël à la Villa Beach",
+  "preheader": "Mercredi 23 décembre · dîner de fête dès 79 € · menu enfant 29 €",
+  "envoi": "Mer. 16 déc. 18h30",
+  "fichier": "fetes-04-noel-j7.html",
+  "ko": 12.7
+ },
+ {
+  "nom": "Fêtes 2026 · 5 · Noël J-3 (dernière chance)",
+  "objet": "🎄 Dernières places pour Noël mercredi",
+  "preheader": "Mercredi 23 décembre, dîner de fête 79 € ou 99 € avec champagne · réservez avant qu'il ne soit trop tard",
+  "envoi": "Dim. 20 déc. 11h00",
+  "fichier": "fetes-05-noel-j3.html",
+  "ko": 10.2
+ },
+ {
+  "nom": "Fêtes 2026 · 6 · Nouvel An J-3",
+  "objet": "🥂 Jeudi soir, on passe en 2027 à la Villa Beach",
+  "preheader": "Dîner de fête 140 €, clubbing dès 25 €, 4 salles jusqu'à 05h · réservez votre place",
+  "envoi": "Lun. 28 déc. 18h30",
+  "fichier": "fetes-06-nouvel-an-j3.html",
+  "ko": 14.5
+ },
+ {
+  "nom": "Fêtes 2026 · 7 · C'est ce soir",
+  "objet": "✨ C'est ce soir : le plus grand Réveillon 2027",
+  "preheader": "Ouverture du restaurant à 19h · 4 salles jusqu'à 05h · dress code chic & élégant",
+  "envoi": "Jeu. 31 déc. 13h00",
+  "fichier": "fetes-07-ce-soir.html",
+  "ko": 8.4
+ }
+]
