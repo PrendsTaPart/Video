@@ -10,7 +10,7 @@ IMG = {
     "reveillon": M + "146?signature=963406f6acf3726c882969b8e360814b5aa34d4654a2bd3198fe3766ce6a4a35",
 }
 LOGO = "https://foodeatup.com/emails/logo/46?signature=3f50ce7b21f5cebb918d8a5d7f1823f0ec032e2620f73e07d2f0a9ff77f8bbb9"
-REV = "https://foodeatup.com/shop/villa-beach/reveillon-nouvel-an"
+REV = "https://foodeatup.com/shop/villa-beach/evenements/reveillon-du-nouvel-an-2027"
 SANS = "Arial,Helvetica,sans-serif"
 SERIF = "Georgia,'Times New Roman',serif"
 BG, CARD, CREAM, MUTED = "#141012", "#1D1719", "#F4ECE2", "#B9ACA3"
@@ -67,7 +67,7 @@ html = f"""<!DOCTYPE html>
 <tr><td style="background:#0E1636;padding:10px 32px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td width="33%" align="center" style="font-family:{SANS};font-size:13px;line-height:19px;color:#EDE6D6;padding:6px"><strong style="color:{GOLD2}">Dîner de fête</strong><br>dès 140 €<br>vin inclus</td>
 <td width="34%" align="center" style="font-family:{SANS};font-size:13px;line-height:19px;color:#EDE6D6;padding:6px;border-left:1px solid #2A3566;border-right:1px solid #2A3566"><strong style="color:{GOLD2}">Clubbing 4 salles</strong><br>formules<br>dès 25 €</td>
-<td width="33%" align="center" style="font-family:{SANS};font-size:13px;line-height:19px;color:#EDE6D6;padding:6px"><strong style="color:{GOLD2}">Tables VIP</strong><br>packs bouteilles<br>dès 220 €</td>
+<td width="33%" align="center" style="font-family:{SANS};font-size:13px;line-height:19px;color:#EDE6D6;padding:6px"><strong style="color:{GOLD2}">Dîner Champagne</strong><br>180 €<br>champagne pour 2</td>
 </tr></table></td></tr>
 <tr><td align="center" style="background:#0E1636;padding:18px 32px 10px"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td align="center" style="background:{GOLD};border-radius:40px">
 <a href="{REV}" style="display:inline-block;padding:16px 34px;font-family:{SANS};font-size:16px;font-weight:bold;letter-spacing:2px;color:#070B1F;text-decoration:none;text-transform:uppercase">Je réserve avec −20 €</a></td></tr></table></td></tr>
