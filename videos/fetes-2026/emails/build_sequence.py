@@ -6,7 +6,7 @@ M = "https://foodeatup.com/assets/media/46/"
 IMG = {
     "logo": "https://foodeatup.com/emails/logo/46?signature=3f50ce7b21f5cebb918d8a5d7f1823f0ec032e2620f73e07d2f0a9ff77f8bbb9",
     "noel": M + "101?signature=464ddc56fccb7f9c4d9b0a439b53051e07f438e643bfb920d16ca9e8e5ba2588",
-    "menu_noel": M + "82?signature=5e33422d59df087eb95d8a994293c27c1865b96f41a66c1dcea111c567353958",
+    "menu_noel": M + "171?signature=4d07c16f08c8db243731a38c65206e44a6f8f09b528e2d24123f7d5d73e63b63",
     "nye": M + "170?signature=59020311a6654530908f8580856ccc70bd6fe44789b052bcc81451b2f8bd7bac",
 }
 NOEL_URL = "https://foodeatup.com/shop/villa-beach/evenements/reveillon-de-noel-le-23-decembre-domaine-villa-beach"
@@ -128,7 +128,7 @@ EMAILS = [
       blocks=intro("Réveillon de Noël · mercredi 23 décembre", "Le menu de Noël est dévoilé",
                    ["Notre Chef a imaginé un vrai dîner de Noël pour réunir toute la famille <strong>le 23 décembre</strong>, la veille du 24.",
                     "Entrées et plats au choix, bûches gourmandes, vin ou champagne : il ne manque plus que vous."]) +
-             [img(IMG["menu_noel"], "Le menu de Noël : foie gras maison, Saint-Jacques snackées, filet de bœuf Wellington, farandole de bûches", bg=WINE, url=NOEL_URL, pad="20px 60px 6px", w=480)] +
+             [img(IMG["menu_noel"], "Un dîner de Noël d’exception : le Père Noël trinque avec une famille. Menu : foie gras maison, Saint-Jacques snackées, filet de bœuf Wellington, farandole de bûches", bg=WINE, url=NOEL_URL, pad="20px 60px 6px", w=480)] +
              noel_section(full=True, hero=False) + [noel_infos(WINE)] + nye_banner()),
  dict(slug="03-nouvel-an", envoi="Sam. 12 déc. 10h00", nom="Fêtes 2026 · 3 · Le Réveillon du Nouvel An",
       objet="{{client.prenom}}, le plus grand Réveillon 2027 : 4 salles, 4 ambiances",
