@@ -31,3 +31,13 @@ Régénérer le HTML : `python3 emails/build_emails.py`.
 ## Lovable
 `PROMPT-LOVABLE.md` : prompt pour une page /la-noche (12 images rouges sans texte + 5 visuels composés).
 L'envoi direct par l'agent est bloqué par le hook du dépôt : à coller dans le chat Lovable (l'affiche de référence y est à joindre).
+
+## Relance « Pass fidélité » v2 (brouillon FoodEatUp n°61)
+- Source : campagne n°31 « Merci — Pass fidélité entrée libre » (envoyée le 26/11 à 7 226 contacts : 5,1 % d'ouvertures nettes, 1,2 % de clics, 0 € sur 7 jours).
+- Constats : Gmail = 3 967 envois mais 2,7 % d'ouverture (onglet Promotions ou spam) ; ailleurs 25 à 52 % ; un seul lien vers villa-beach.fr, qui ne vend rien.
+- v2 : [brouillon 61](https://foodeatup.com/establishment/46/emails/documents/61/editer), `emails/pass-fidelite-v2-la-noche-reveillon.html` (source : `build_pass_v2.py`)
+  1. Pass rappelé (au prénom, entrée libre jeudi/vendredi/samedi en décembre, hors Réveillon)
+  2. LĀ NOCHE ce vendredi 4/12, 22:00 – 02:00 (pass valable), table au 01 84 60 20 46
+  3. Jeudi La Parenthèse et samedi La Favorite
+  4. Réveillon 2027 early bird −20 € avant le 20/12 (dîner dès 140 €, clubbing dès 25 €, VIP dès 220 €) → bouton vers /reveillon-nouvel-an
+- Tarifs et offre repris du brouillon n°44 « Réveillon 2027 — A — Lancement & early bird ».
