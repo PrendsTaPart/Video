@@ -30,3 +30,19 @@ Le Pass fidélité v2 (brouillon 61) part à part, pour LĀ NOCHE (vendredi 4/12
 - `emails/build_sequence.py` : génère les 7 HTML (blocs Noël et Nouvel An réutilisables)
 - `emails/fetes-0X-*.html` et `emails/apercu-fetes-0X-*.png` : HTML et aperçus
 - `affiche-reveillon-2027.jpg` : affiche officielle du Réveillon
+
+## Prospection entreprises (repas & événements d'entreprise)
+Brouillons créés à partir des modèles 53 à 57, d'après le Livre commercial (Jeudi Festif, repas de groupe, formules Villa et Prestige, privatisation) :
+
+| Brouillon | Cible |
+|---|---|
+| [72](https://foodeatup.com/establishment/46/emails/documents/72/editer) | Sites industriels & logistique |
+| [73](https://foodeatup.com/establishment/46/emails/documents/73/editer) | Sièges & bureaux |
+| [74](https://foodeatup.com/establishment/46/emails/documents/74/editer) | PME & artisans |
+| [75](https://foodeatup.com/establishment/46/emails/documents/75/editer) | Relance J+5 |
+| [76](https://foodeatup.com/establishment/46/emails/documents/76/editer) | Galette & séminaires (janvier) |
+
+Les 500 fiches du livre ont un téléphone mais pas d'e-mail : l'e-mail part après l'appel, une fois l'adresse du décideur obtenue.
+
+## Tests envoyés pour validation (2/12/2026)
+Envoyés en [TEST] à michael.kebail@gmail.com et Samy@studimove.fr : 58, 59, 60 (LĀ NOCHE), 61 (Pass v2), 65 à 71 (Fêtes), 72 à 76 (Prospection). Aucun envoi aux clients, rien n'est programmé.
