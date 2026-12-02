@@ -19,6 +19,6 @@ Textes sur les visuels (gros titres en police condensée blanche à contour noir
 Interdits : aucun logo ni nom de jeu vidéo existant, aucun personnage existant, aucune personne réelle ; ne pas redessiner le logo Grey Goose (garder seulement le nom écrit) ; logo officiel Villa Beach à poser tel quel.
 
 Références :
-- Photo de la bouteille au restaurant : RÉFÉRENCE_PHOTO
-- Logo Villa Beach (doré, fond transparent) : RÉFÉRENCE_LOGO
-- Voix off (17 s) pour un futur Reel : RÉFÉRENCE_VOIX
+- Photo de la bouteille au restaurant : https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/cms/bibliotheque/bouteille-grey-goose-villa-beach
+- Logo Villa Beach (doré, fond transparent) : https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/cms/bibliotheque/logo-villa-beach-or
+- Voix off (17 s) pour un futur Reel : https://rapido-software.s3.eu-west-3.amazonaws.com/rapidosoftware/cms/bibliotheque/voix-soiree-grey-goose
