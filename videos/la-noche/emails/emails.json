@@ -1,0 +1,23 @@
+[
+  {
+    "nom": "LĀ NOCHE · 1 · Annonce",
+    "objet": "LĀ NOCHE · vendredi 4 décembre à la Villa Beach",
+    "preheader": "Latino vibes, reggaeton, brazilian · de 22:00 à 02:00 à Lisses",
+    "fichier": "la-noche-01-annonce.html",
+    "octets": 4765
+  },
+  {
+    "nom": "LĀ NOCHE · 2 · Rappel J-1",
+    "objet": "Demain soir, c'est LĀ NOCHE",
+    "preheader": "Vendredi 4 décembre · 22:00 – 02:00 · Villa Beach, Lisses",
+    "fichier": "la-noche-02-rappel-veille.html",
+    "octets": 4703
+  },
+  {
+    "nom": "LĀ NOCHE · 3 · Jour J",
+    "objet": "Ce soir 22:00 · LĀ NOCHE à la Villa Beach",
+    "preheader": "Latino vibes, reggaeton, brazilian jusqu'à 02:00",
+    "fichier": "la-noche-03-ce-soir.html",
+    "octets": 4671
+  }
+]
