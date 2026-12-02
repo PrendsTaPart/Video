@@ -48,3 +48,13 @@ Ajoute ces 3 visuels v2 à la page /soiree-grey-goose (section « Version 2 »),
 
 ### Export texte (important : je ne peux lire que des fichiers texte du dépôt)
 Pour chacun des 7 PNG (les 4 actuels de public/assets/grey-goose/ et les 3 nouveaux v2), écris dans export/base64/ une copie JPEG qualité 90 à la taille d'origine, encodée en base64 (une seule ligne, sans préfixe data:), découpée en morceaux de 300 000 caractères maximum : export/base64/<nom-sans-extension>.part01.txt, .part02.txt, etc. Ajoute export/base64/manifest.txt listant pour chaque image : nom, dimensions, nombre de morceaux, sha256 du JPEG. Ne publie pas le site.
+
+---
+
+## Mise à jour (02/12/2026, 14h45)
+
+- Projet mis en production (deployment `ed8197dd-e71b-4797-a3c1-0ef6499b20ac`) sur https://noche-reggaeton-banque-images.lovable.app
+- Les 4 visuels v1 ont été récupérés depuis le site publié et enregistrés dans ce dossier.
+- Le message v2 ci-dessus n'a pas encore été reçu par Lovable. Il reste utile pour avoir « GREY GOOSE » lisible
+  sur l'étiquette (sur les visuels v1, la bouteille illustrée est vierge). La partie « Export texte » n'est plus nécessaire :
+  après la v2, une nouvelle mise en production suffit pour récupérer les fichiers.
