@@ -1,0 +1,87 @@
+1
+00:00:00,500 --> 00:00:03,220
+Les factures fournisseurs ?
+
+2
+00:00:03,220 --> 00:00:04,780
+Dans un tiroir,
+
+3
+00:00:04,780 --> 00:00:05,820
+froissées,
+
+4
+00:00:05,820 --> 00:00:07,640
+parfois perdues.
+
+5
+00:00:07,640 --> 00:00:10,900
+Alors j'ai créé FoodEatUp Dépense.
+
+6
+00:00:10,900 --> 00:00:13,620
+Je photographie la facture.
+
+7
+00:00:13,620 --> 00:00:16,160
+FoodEatUp lit le fournisseur,
+
+8
+00:00:16,160 --> 00:00:18,620
+les lignes et la TVA.
+
+9
+00:00:18,620 --> 00:00:21,880
+Il propose la catégorie comptable.
+
+10
+00:00:21,880 --> 00:00:23,090
+Je vérifie,
+
+11
+00:00:23,090 --> 00:00:24,480
+j'enregistre :
+
+12
+00:00:24,480 --> 00:00:27,020
+la facture reste jointe.
+
+13
+00:00:27,020 --> 00:00:29,230
+Mes dépenses du mois :
+
+14
+00:00:29,230 --> 00:00:30,440
+en attente,
+
+15
+00:00:30,440 --> 00:00:31,300
+payées,
+
+16
+00:00:31,300 --> 00:00:32,810
+sans pièce.
+
+17
+00:00:32,810 --> 00:00:34,390
+Mes fournisseurs,
+
+18
+00:00:34,390 --> 00:00:36,320
+avec leur SIRET.
+
+19
+00:00:36,320 --> 00:00:38,530
+Et pour le comptable :
+
+20
+00:00:38,530 --> 00:00:40,040
+ce qui manque,
+
+21
+00:00:40,040 --> 00:00:42,570
+avant d'envoyer le mois.
+
+22
+00:00:42,570 --> 00:00:44,750
+Écris DÉPENSE en commentaire.
