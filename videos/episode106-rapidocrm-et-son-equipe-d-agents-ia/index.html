@@ -1,0 +1,121 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Épisode 106 : RapidoCRM et son équipe d'agents IA</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../kit.css">
+<style>
+body{font-family:'Poppins'}
+#stage{background:radial-gradient(1200px 900px at 50% 35%,#16324a 0%,#0F1A23 65%)}
+#cap{font-weight:800;font-size:60px;color:#FCF9E6;text-shadow:0 4px 18px rgba(0,0,0,.85);letter-spacing:-1px}
+#cap i.k{background:#FFA500;color:#0F1A23;padding:0 12px;border-radius:10px;text-shadow:none}
+.shot{width:980px;border-radius:28px;overflow:hidden;background:#16242F;box-shadow:0 24px 60px rgba(0,0,0,.55);border:4px solid #22c55e}
+.shot img{display:block;width:100%}
+.shot.s{width:880px}
+.titre{font-weight:900;font-size:70px;color:#FCF9E6;text-align:center;white-space:nowrap;line-height:1.05}
+.titre small{display:block;font-size:34px;font-weight:700;color:#AEB8C2;letter-spacing:4px;margin-bottom:6px}
+.chip{font-weight:800;font-size:44px;color:#0F1A23;background:#FFA500;padding:12px 30px;border-radius:18px;white-space:nowrap;box-shadow:0 10px 0 #9a6400}
+.chip.b{background:#007BFF;color:#fff;box-shadow:0 10px 0 #003f85}
+.chip.v{background:#22c55e;color:#fff;box-shadow:0 10px 0 #136b33}
+.big{font-weight:900;font-size:104px;color:#FCF9E6;text-align:center;line-height:1.02;text-shadow:0 8px 30px rgba(0,0,0,.7);white-space:nowrap}
+.big b{background:#007BFF;color:#fff;padding:0 18px;border-radius:14px}
+.brand{display:flex;flex-direction:column;align-items:center;gap:26px}
+.brand img{width:420px;filter:drop-shadow(0 18px 40px rgba(0,123,255,.45))}
+.brand small{font-weight:800;font-size:56px;color:#FCF9E6;text-align:center;line-height:1.1}
+.av{border-radius:50%;overflow:hidden;border:8px solid #22c55e;box-shadow:0 16px 40px rgba(0,0,0,.55);background:#fff}
+.av img{width:100%;display:block}
+.nom{font-weight:900;font-size:50px;color:#fff;background:#22c55e;padding:8px 30px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.ici{font-weight:800;font-size:30px;color:#0F1A23;background:#FCF9E6;padding:6px 20px;border-radius:999px;white-space:nowrap;letter-spacing:1px}
+.pill{background:#fff;border-radius:26px;padding:22px 34px;box-shadow:0 14px 40px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center}
+.pill img{height:70px;display:block}
+.bulle{background:#fff;color:#0F1A23;font-weight:700;font-size:40px;padding:22px 30px;border-radius:30px 30px 30px 6px;box-shadow:0 14px 40px rgba(0,0,0,.45);white-space:nowrap}
+.mini{width:480px;border-radius:20px;overflow:hidden;border:4px solid #22c55e;box-shadow:0 14px 40px rgba(0,0,0,.5)}.mini img{width:100%;display:block}
+.cta{font-weight:900;font-size:120px;color:#0F1A23;background:#FFA500;border-radius:30px;padding:14px 50px;box-shadow:0 14px 0 #9a6400;text-align:center;line-height:1}
+.cta small{display:block;font-size:36px;font-weight:800;margin-bottom:8px}
+.ep{font-weight:800;font-size:34px;color:#AEB8C2;letter-spacing:3px}
+.ag{display:flex;flex-direction:column;align-items:center;text-align:center;transition:none}
+.ag .ph{border-radius:50%;overflow:hidden;border:5px solid #2a3b48;background:#fff}.ag .ph img{width:100%;display:block}
+.ag b{font-weight:800;font-size:28px;color:#FCF9E6;margin-top:8px}.ag span{font-weight:600;font-size:16px;color:#AEB8C2;line-height:1.15;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ag.on .ph{border-color:#FFA500;box-shadow:0 0 0 6px rgba(255,165,0,.35),0 0 40px rgba(255,165,0,.6);transform:scale(1.12)}.ag.on b{color:#FFA500}
+.tiny{width:108px;height:108px;border-radius:50%;overflow:hidden;border:4px solid #22c55e;background:#fff;box-shadow:0 8px 20px rgba(0,0,0,.5)}.tiny img{width:100%;display:block}
+.honnete{font-weight:700;font-size:24px;color:#AEB8C2}
+</style></head><body><div id="stage"><div id="scenes"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="agents.js"></script><script src="../kit.js"></script>
+<script>
+CAP.top=1660;CAP.group=4;CAP.kw=new Set(['entreprise.','IA.','seconde.','rentrer.','ligne.','oublié.','boîte.','logiciel.','l\'équipe.','prospection','ventes','devis','relance','vocal','Claude','ChatGPT.','phrase,','ÉQUIPE.']);
+const IMG='img/';
+const av=(a,w)=>`<div class="av" style="width:${w}px;height:${w}px"><img src="${IMG}agent-${a}.jpg"></div>`;
+const shot=(f,c)=>`<div class="shot ${c||''}"><img src="${IMG}${f}"></div>`;
+// 1. accroche
+let s=scene(0,M('D\'abord, ce'),{});
+s.el(`<div class="brand"><img src="${IMG}logo-rapidocrm.png"><small>le logiciel qui gère<br>mon entreprise</small></div>`,{x:540,y:640,fx:'slam',at:.05});
+['chasseur-local','teleprospecteur-ia','redacteur-devis','chef-campagnes-email','standardiste-ia'].forEach((a,i)=>s.el(`<div class="tiny" style="width:180px;height:180px"><img src="${IMG}agents/${a}.jpg"></div>`,{x:140+i*200,y:1230,fx:'pop',at:M('Et il a')+.25+i*.12}));
+s.el('<div class="chip v">+ UNE ÉQUIPE D\'AGENTS IA</div>',{x:540,y:1430,fx:'slam',at:M('un pour chaque')});
+// 2. fonctionnalités
+function fonc(t0,t1,titre,sous,img,chip,tChip,cls){
+  const s=scene(t0,t1,{tr:'cut'});
+  s.el(`<div class="titre"><small>${sous}</small>${titre}</div>`,{x:540,y:300,fx:'pop',at:t0});
+  s.el(shot(img),{x:540,y:830,fx:'up',at:t0+.1});
+  s.el(`<div class="chip ${cls||''}">${chip}</div>`,{x:540,y:1290,fx:'slam',at:tChip,z:6});
+  return s;
+}
+s=scene(M('D\'abord, ce'),M('Mes clients'),{tr:'cut'});
+s.el('<div class="big">CE QU\'IL <b>FAIT</b></div>',{x:540,y:820,fx:'slam',at:M('D\'abord, ce')});
+fonc(M('Mes clients'),M('Mes ventes'),'Clients et contacts','TOUT AU MÊME ENDROIT','clients.jpg','EN UNE SECONDE',M('je retrouve'));
+fonc(M('Mes ventes'),M('Mes devis'),'Ventes en cours','ÉTAPE PAR ÉTAPE','pipeline.jpg','JE SAIS CE QUI VA RENTRER',M('je sais'),'b');
+fonc(M('Mes devis'),M('Les relances'),'Devis et factures','SIGNÉS EN LIGNE','factures.jpg','SIGNÉ ET PAYÉ EN LIGNE',M('le client'));
+fonc(M('Les relances'),M('Mes e-mails,'),'Relances automatiques','TOUTES SEULES','relances.jpg','PLUS AUCUN DEVIS OUBLIÉ',M('toutes seules.'),'b');
+fonc(M('Mes e-mails,'),M('Et mes campagnes,'),'Boîte de réception','E-MAILS · SMS · CHAT','boite.jpg','UNE SEULE BOÎTE',M('arrivent dans'));
+s=scene(M('Et mes campagnes,'),M('Maintenant, l\'équipe.'),{tr:'cut'});
+s.el('<div class="titre"><small>DANS LE MÊME LOGICIEL</small>Et tout le reste</div>',{x:540,y:300,fx:'pop',at:M('Et mes campagnes,')});
+[['campagnes.jpg','Campagnes',290,620,M('Et mes campagnes,')],['sites.jpg','Site',790,620,M('mon site')],['telephonie.jpg','Téléphone',540,1000,M('mon téléphone')]].forEach(([f,t,x,y,at])=>{
+  s.el(`<div class="mini"><img src="${IMG}${f}"></div>`,{x,y,fx:'pop',at});
+  s.el(`<div class="ici">${t}</div>`,{x,y:y-170,fx:'pop',at:at+.1,z:5});});
+s.el('<div class="chip v">TOUT AU MÊME ENDROIT</div>',{x:540,y:1320,fx:'slam',at:M('même logiciel.')});
+// 3. l'équipe sur l'accueil
+s=scene(M('Maintenant, l\'équipe.'),M('Pour vendre'),{tr:'cut'});
+s.el('<div class="big">SON <b>ÉQUIPE</b><br>D\'AGENTS IA</div>',{x:540,y:420,fx:'slam',at:M('Maintenant, l\'équipe.')});
+s.el(shot('accueil-hub.jpg'),{x:540,y:1030,fx:'up',at:M('Elle m\'attend')});
+s.el('<div class="ici">SUR L\'ACCUEIL DE RAPIDOCRM</div>',{x:540,y:700,fx:'pop',at:M('Elle m\'attend')+.2,z:6});
+// 4. chaque famille : tous les agents, ceux qu'on nomme en grand, l'écran où ils travaillent
+const AGS=window.AGENTS;
+function famille(t0,t1,fam,titre,img,cites){
+  const s=scene(t0,t1,{tr:'cut'});
+  const L=AGS.filter(a=>a.famille===fam), n=L.length, cols=n>8?5:(n>6?4:Math.min(n,5)), cw=1000/cols, ph=Math.min(132,cw-50);
+  s.el(`<div class="titre" style="font-size:62px"><small>L'ÉQUIPE</small>${titre}</div>`,{x:540,y:200,fx:'pop',at:t0});
+  L.forEach((a,i)=>{const r=Math.floor(i/cols),c=i%cols,rowN=Math.min(cols,n-r*cols);const x=540+(c-(rowN-1)/2)*cw,y=400+r*212;
+    const ci=cites.find(z=>z[0]===a.slug);
+    s.el(`<div class="ag${ci?' cite':''}" id="ag-${a.slug}"><div class="ph" style="width:${ph}px;height:${ph}px"><img src="${IMG}agents/${a.slug}.jpg"></div><b>${a.prenom}</b><span>${a.metier}</span></div>`,{x,y,w:cw-8,fx:'pop',at:t0+.15+i*.04});
+    if(ci) s.fn(t=>{const d=document.getElementById('ag-'+a.slug);if(d)d.classList.toggle('on',t>=ci[1]-.1);});
+  });
+  const rows=Math.ceil(n/cols), ys=400+rows*212+110;
+  s.el('<div class="ici">ILS TRAVAILLENT ICI</div>',{x:540,y:ys-20,fx:'pop',at:t0+.6,z:5});
+  s.el(`<div class="shot" style="width:${Math.min(900,(1600-ys)*1190/760)}px"><img src="${IMG}${img}"></div>`,{x:540,y:ys+((1600-ys)/2)+20,fx:'up',at:t0+.5});
+}
+famille(M('Pour vendre'),M('Pour mes clients'),'Prospection & ventes','Pour vendre','pipeline.jpg',[['chasseur-local',M('Léo trouve')],['teleprospecteur-ia',M('Camille les')],['closer',M('Sarah conclut.')]]);
+famille(M('Pour mes clients'),M('Pour l\'argent'),'Relation client','Pour mes clients','boite.jpg',[['accueil-client',M('Emma les')],['agent-support',M('Sofia leur')],['standardiste-ia',M('Victor décroche')]]);
+famille(M('Pour l\'argent'),M('Pour le marketing'),'Devis, factures & finance','Pour l\'argent','factures.jpg',[['redacteur-devis',M('Manon écrit')],['facturier',M('Lina fait')],['recouvreur',M('Romain récupère')]]);
+famille(M('Pour le marketing'),M('Pour la fidélité'),'Marketing & campagnes','Pour le marketing','campagnes.jpg',[['chef-campagnes-email',M('Océane lance')],['expert-sms',M('Kevin envoie')],['createur-formulaires',M('Jade crée')]]);
+famille(M('Pour la fidélité'),M('Nicolas suit'),'Fidélité & engagement','Pour la fidélité','fidelite.jpg',[['chef-fidelite',M('Nathan gère')],['maitre-jeu',M('Jules anime')]]);
+famille(M('Nicolas suit'),M('Et au-dessus,'),'Projets & opérations','Pour s\'organiser','taches.jpg',[['gestionnaire-taches',M('Nicolas suit')]]);
+famille(M('Et au-dessus,'),M('Chacun travaille'),'Direction & pilotage','Pour diriger','accueil.jpg',[['directeur-commercial',M('Patrick,')],['directeur-marketing',M('Valérie et')],['chef-orchestre',M('Aurore pilotent')]]);
+s=scene(M('Chacun travaille'),M('Et je les'),{tr:'cut'});
+s.el('<div class="titre"><small>LES AGENTS DE L\'ACCUEIL</small>Chacun son écran</div>',{x:540,y:220,fx:'pop',at:M('Chacun travaille')});
+AGS.forEach((a,i)=>{const c=i%8,r=Math.floor(i/8);s.el(`<div class="tiny"><img src="${IMG}agents/${a.slug}.jpg"></div>`,{x:120+c*120,y:420+r*130,fx:'pop',at:M('Chacun travaille')+i*.012});});
+// 5. piloté depuis Claude ou ChatGPT
+s=scene(M('Et je les'),M('Tu veux la'),{tr:'cut'});
+s.el('<div class="titre"><small>JE LES PILOTE DEPUIS</small>mon assistant IA</div>',{x:540,y:260,fx:'pop',at:M('Et je les')});
+s.el(`<div class="pill"><img src="${IMG}logo-claude.png"></div>`,{x:300,y:470,fx:'slam',at:M('depuis Claude')});
+s.el(`<div class="pill"><img src="${IMG}logo-openai.png"></div>`,{x:780,y:470,fx:'slam',at:M('ou ChatGPT')});
+s.el(shot('connexion-ia.jpg','s'),{x:540,y:900,fx:'up',at:M('depuis Claude')+.3,out:M('une phrase,')});
+s.el('<div class="bulle">« Relance les devis de la semaine »</div>',{x:540,y:760,fx:'pop',at:M('une phrase,')+.2,z:6});
+['chasseur-local','closer','redacteur-devis','chef-campagnes-email','standardiste-ia'].forEach((a,i)=>s.el(`<div class="tiny" style="width:150px;height:150px"><img src="${IMG}agents/${a}.jpg"></div>`,{x:140+i*200,y:1010,fx:'pop',at:M('ils se')+i*.08}));
+s.el('<div class="chip v">ILS SE METTENT AU TRAVAIL</div>',{x:540,y:1250,fx:'slam',at:M('ils se')+.5});
+// 6. appel
+s=scene(M('Tu veux la'),C.dur+1,{tr:'cut'});
+s.el(`<img src="${IMG}logo-rapidocrm.png" style="width:220px;display:block">`,{x:540,y:330,fx:'pop',at:M('Tu veux la')});
+AGS.slice(0,24).forEach((a,i)=>{const c=i%8,r=Math.floor(i/8);s.el(`<div class="tiny"><img src="${IMG}agents/${a.slug}.jpg"></div>`,{x:120+c*120,y:520+r*125,fx:'pop',at:M('Tu veux la')+.1+i*.02});});
+s.el(`<div class="pill" style="gap:40px;padding:16px 30px"><img src="${IMG}logo-claude.png" style="height:50px"><img src="${IMG}logo-openai.png" style="height:50px"></div>`,{x:540,y:860,fx:'pop',at:M('pour ton')});
+s.el('<div class="cta"><small>Écris en commentaire</small>ÉQUIPE</div>',{x:540,y:1160,fx:'slam',at:M('Commente ÉQUIPE.'),anim:'pulse'});
+s.el('<div class="ep">ÉPISODE 106/365</div>',{x:540,y:1400,fx:'fade',at:M('Commente ÉQUIPE.')+.8});
+CAP.show=t=>t<M('Commente ÉQUIPE.');
+thumbAt(M('Sarah conclut.')+.6,'<i>RapidoCRM</i><br><i class="k">et son équipe IA</i>');
+render(0);
+</script></body></html>

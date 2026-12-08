@@ -1,0 +1,219 @@
+1
+00:00:00,300 --> 00:00:01,860
+Voici RapidoCRM,
+
+2
+00:00:01,860 --> 00:00:03,800
+le logiciel qui gère mon entreprise.
+
+3
+00:00:03,800 --> 00:00:04,980
+Et il a toute une équipe d'agents
+
+4
+00:00:04,980 --> 00:00:05,440
+IA,
+
+5
+00:00:05,440 --> 00:00:06,650
+un pour chaque métier.
+
+6
+00:00:06,650 --> 00:00:07,260
+D'abord,
+
+7
+00:00:07,260 --> 00:00:08,020
+ce qu'il fait.
+
+8
+00:00:08,020 --> 00:00:09,480
+Mes clients et mes contacts sont au
+
+9
+00:00:09,480 --> 00:00:10,200
+même endroit :
+
+10
+00:00:10,200 --> 00:00:12,420
+je retrouve n'importe qui en une seconde.
+
+11
+00:00:12,420 --> 00:00:13,400
+Mes ventes en cours,
+
+12
+00:00:13,400 --> 00:00:14,480
+étape par étape :
+
+13
+00:00:14,480 --> 00:00:15,740
+je sais ce qui va rentrer.
+
+14
+00:00:15,740 --> 00:00:17,120
+Mes devis et mes factures :
+
+15
+00:00:17,120 --> 00:00:18,900
+le client signe et paie en ligne.
+
+16
+00:00:18,900 --> 00:00:20,440
+Les relances partent toutes seules.
+
+17
+00:00:20,440 --> 00:00:21,200
+Mes e-mails,
+
+18
+00:00:21,200 --> 00:00:22,560
+mes SMS et le chat de mon
+
+19
+00:00:22,560 --> 00:00:24,280
+site arrivent dans une seule boîte.
+
+20
+00:00:24,280 --> 00:00:25,120
+Et mes campagnes,
+
+21
+00:00:25,120 --> 00:00:26,860
+ma fidélité et mon téléphone sont dans
+
+22
+00:00:26,860 --> 00:00:28,000
+le même logiciel.
+
+23
+00:00:28,000 --> 00:00:28,510
+Maintenant,
+
+24
+00:00:28,510 --> 00:00:29,020
+l'équipe.
+
+25
+00:00:29,020 --> 00:00:30,460
+Elle m'attend sur l'accueil.
+
+26
+00:00:30,460 --> 00:00:31,220
+Pour vendre :
+
+27
+00:00:31,220 --> 00:00:32,460
+Léo trouve les prospects,
+
+28
+00:00:32,460 --> 00:00:34,460
+Camille les appelle et Sarah conclut.
+
+29
+00:00:34,460 --> 00:00:35,260
+Pour mes clients :
+
+30
+00:00:35,260 --> 00:00:35,980
+Emma les accueille,
+
+31
+00:00:35,980 --> 00:00:38,220
+Sofia leur répond et Victor décroche le
+
+32
+00:00:38,220 --> 00:00:38,960
+téléphone.
+
+33
+00:00:38,960 --> 00:00:39,680
+Pour l'argent :
+
+34
+00:00:39,680 --> 00:00:40,980
+Manon écrit les devis,
+
+35
+00:00:40,980 --> 00:00:42,980
+Lina fait les factures et Romain récupère
+
+36
+00:00:42,980 --> 00:00:43,720
+les impayés.
+
+37
+00:00:43,720 --> 00:00:44,720
+Pour le marketing :
+
+38
+00:00:44,720 --> 00:00:46,140
+Océane lance les campagnes,
+
+39
+00:00:46,140 --> 00:00:48,120
+Kevin envoie les SMS et Jade crée
+
+40
+00:00:48,120 --> 00:00:48,960
+les formulaires.
+
+41
+00:00:48,960 --> 00:00:50,040
+Pour la fidélité :
+
+42
+00:00:50,040 --> 00:00:51,900
+Nathan gère le programme et Jules anime
+
+43
+00:00:51,900 --> 00:00:52,540
+les jeux.
+
+44
+00:00:52,540 --> 00:00:53,880
+Nicolas suit mes tâches.
+
+45
+00:00:53,880 --> 00:00:54,640
+Et au-dessus,
+
+46
+00:00:54,640 --> 00:00:54,920
+Patrick,
+
+47
+00:00:54,920 --> 00:00:56,660
+Valérie et Aurore pilotent tout.
+
+48
+00:00:56,660 --> 00:00:57,880
+Chacun travaille dans son écran.
+
+49
+00:00:57,880 --> 00:00:59,500
+Et je les pilote depuis Claude ou
+
+50
+00:00:59,500 --> 00:01:00,300
+ChatGPT :
+
+51
+00:01:00,300 --> 00:01:00,760
+une phrase,
+
+52
+00:01:00,760 --> 00:01:02,120
+et ils se mettent au travail.
+
+53
+00:01:02,120 --> 00:01:03,100
+Tu veux la même équipe pour ton
+
+54
+00:01:03,100 --> 00:01:03,860
+entreprise ?
+
+55
+00:01:03,860 --> 00:01:04,980
+Commente ÉQUIPE.
