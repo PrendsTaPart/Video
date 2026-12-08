@@ -1,0 +1,199 @@
+1
+00:00:00,300 --> 00:00:01,460
+Dans l'épisode d'hier,
+
+2
+00:00:01,460 --> 00:00:03,820
+je t'ai montré RapidoCRM et son équipe.
+
+3
+00:00:03,820 --> 00:00:05,440
+Mais il en fait encore bien plus.
+
+4
+00:00:05,440 --> 00:00:05,920
+Regarde.
+
+5
+00:00:05,920 --> 00:00:08,100
+L'agent vocal décroche mon téléphone,
+
+6
+00:00:08,100 --> 00:00:09,100
+appelle mes prospects,
+
+7
+00:00:09,100 --> 00:00:10,920
+présente mes produits et prend les rendez-vous
+
+8
+00:00:10,920 --> 00:00:11,900
+dans mon agenda.
+
+9
+00:00:11,900 --> 00:00:12,900
+Pour trouver des clients,
+
+10
+00:00:12,900 --> 00:00:14,400
+je donne un métier et une ville
+
+11
+00:00:14,400 --> 00:00:14,860
+:
+
+12
+00:00:14,860 --> 00:00:16,640
+RapidoCRM me sort les entreprises.
+
+13
+00:00:16,640 --> 00:00:18,100
+Inès complète chaque fiche,
+
+14
+00:00:18,100 --> 00:00:19,960
+et les séquences relancent toutes seules jusqu'à
+
+15
+00:00:19,960 --> 00:00:21,100
+ce que le prospect réponde.
+
+16
+00:00:21,100 --> 00:00:21,720
+Mon site,
+
+17
+00:00:21,720 --> 00:00:22,830
+je le crée moi-même :
+
+18
+00:00:22,830 --> 00:00:24,220
+soixante-dix modèles gratuits,
+
+19
+00:00:24,220 --> 00:00:24,860
+mon nom de domaine,
+
+20
+00:00:24,860 --> 00:00:26,340
+et une note pour être bien vu
+
+21
+00:00:26,340 --> 00:00:27,080
+sur Google.
+
+22
+00:00:27,080 --> 00:00:28,660
+Le blog note aussi chaque article.
+
+23
+00:00:28,660 --> 00:00:29,610
+Le lead magnet,
+
+24
+00:00:29,610 --> 00:00:31,400
+c'est un guide gratuit qui m'apporte des
+
+25
+00:00:31,400 --> 00:00:32,100
+contacts.
+
+26
+00:00:32,100 --> 00:00:33,330
+En une phrase à Claude,
+
+27
+00:00:33,330 --> 00:00:35,160
+RapidoCRM monte tout le tunnel :
+
+28
+00:00:35,160 --> 00:00:35,840
+la page,
+
+29
+00:00:35,840 --> 00:00:36,460
+le guide,
+
+30
+00:00:36,460 --> 00:00:38,180
+les e-mails et la page de vente.
+
+31
+00:00:38,180 --> 00:00:39,240
+La Marketing Map :
+
+32
+00:00:39,240 --> 00:00:41,220
+je dessine ma stratégie bloc par bloc,
+
+33
+00:00:41,220 --> 00:00:42,720
+et je vois mes contacts avancer.
+
+34
+00:00:42,720 --> 00:00:43,720
+Même en relief.
+
+35
+00:00:43,720 --> 00:00:44,460
+Sur mon site,
+
+36
+00:00:44,460 --> 00:00:46,220
+un agent répond aux visiteurs avec mes
+
+37
+00:00:46,220 --> 00:00:47,400
+propres informations.
+
+38
+00:00:47,400 --> 00:00:48,840
+Les demandes deviennent des tickets,
+
+39
+00:00:48,840 --> 00:00:50,500
+et chaque client a son espace.
+
+40
+00:00:50,500 --> 00:00:51,180
+Et aussi :
+
+41
+00:00:51,180 --> 00:00:52,100
+les jeux concours,
+
+42
+00:00:52,100 --> 00:00:52,920
+les sondages,
+
+43
+00:00:52,920 --> 00:00:54,440
+les cartes de visite digitales,
+
+44
+00:00:54,440 --> 00:00:55,750
+les contrats signés en ligne,
+
+45
+00:00:55,750 --> 00:00:57,860
+l'analyse de mes réunions et les automatisations.
+
+46
+00:00:57,860 --> 00:00:59,740
+Tout ça dans un seul logiciel,
+
+47
+00:00:59,740 --> 00:01:01,660
+avec un agent IA pour chaque module.
+
+48
+00:01:01,660 --> 00:01:02,440
+Tu veux que je te montre un
+
+49
+00:01:02,440 --> 00:01:03,320
+module en détail ?
+
+50
+00:01:03,320 --> 00:01:04,520
+Commente MODULE.

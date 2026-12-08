@@ -1,0 +1,144 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Épisode 107 : les autres modules de RapidoCRM</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../kit.css">
+<style>
+body{font-family:'Poppins'}
+#stage{background:radial-gradient(1200px 900px at 50% 35%,#16324a 0%,#0F1A23 65%)}
+#cap{font-weight:800;font-size:60px;color:#FCF9E6;text-shadow:0 4px 18px rgba(0,0,0,.85);letter-spacing:-1px}
+#cap i.k{background:#FFA500;color:#0F1A23;padding:0 12px;border-radius:10px;text-shadow:none}
+.shot{width:980px;border-radius:28px;overflow:hidden;background:#16242F;box-shadow:0 24px 60px rgba(0,0,0,.55);border:4px solid #22c55e}
+.shot img{display:block;width:100%}
+.shot.s{width:880px}
+.titre{font-weight:900;font-size:70px;color:#FCF9E6;text-align:center;white-space:nowrap;line-height:1.05}
+.titre small{display:block;font-size:34px;font-weight:700;color:#AEB8C2;letter-spacing:4px;margin-bottom:6px}
+.chip{font-weight:800;font-size:44px;color:#0F1A23;background:#FFA500;padding:12px 30px;border-radius:18px;white-space:nowrap;box-shadow:0 10px 0 #9a6400}
+.chip.b{background:#007BFF;color:#fff;box-shadow:0 10px 0 #003f85}
+.chip.v{background:#22c55e;color:#fff;box-shadow:0 10px 0 #136b33}
+.big{font-weight:900;font-size:104px;color:#FCF9E6;text-align:center;line-height:1.02;text-shadow:0 8px 30px rgba(0,0,0,.7);white-space:nowrap}
+.big b{background:#007BFF;color:#fff;padding:0 18px;border-radius:14px}
+.brand{display:flex;flex-direction:column;align-items:center;gap:26px}
+.brand img{width:420px;filter:drop-shadow(0 18px 40px rgba(0,123,255,.45))}
+.brand small{font-weight:800;font-size:56px;color:#FCF9E6;text-align:center;line-height:1.1}
+.av{border-radius:50%;overflow:hidden;border:8px solid #22c55e;box-shadow:0 16px 40px rgba(0,0,0,.55);background:#fff}
+.av img{width:100%;display:block}
+.nom{font-weight:900;font-size:50px;color:#fff;background:#22c55e;padding:8px 30px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.ici{font-weight:800;font-size:30px;color:#0F1A23;background:#FCF9E6;padding:6px 20px;border-radius:999px;white-space:nowrap;letter-spacing:1px}
+.pill{background:#fff;border-radius:26px;padding:22px 34px;box-shadow:0 14px 40px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center}
+.pill img{height:70px;display:block}
+.bulle{background:#fff;color:#0F1A23;font-weight:700;font-size:40px;padding:22px 30px;border-radius:30px 30px 30px 6px;box-shadow:0 14px 40px rgba(0,0,0,.45);white-space:nowrap}
+.mini{width:480px;border-radius:20px;overflow:hidden;border:4px solid #22c55e;box-shadow:0 14px 40px rgba(0,0,0,.5)}.mini img{width:100%;display:block}
+.cta{font-weight:900;font-size:120px;color:#0F1A23;background:#FFA500;border-radius:30px;padding:14px 50px;box-shadow:0 14px 0 #9a6400;text-align:center;line-height:1}
+.cta small{display:block;font-size:36px;font-weight:800;margin-bottom:8px}
+.ep{font-weight:800;font-size:34px;color:#AEB8C2;letter-spacing:3px}
+.ag{display:flex;flex-direction:column;align-items:center;text-align:center;transition:none}
+.ag .ph{border-radius:50%;overflow:hidden;border:5px solid #2a3b48;background:#fff}.ag .ph img{width:100%;display:block}
+.ag b{font-weight:800;font-size:28px;color:#FCF9E6;margin-top:8px}.ag span{font-weight:600;font-size:16px;color:#AEB8C2;line-height:1.15;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ag.on .ph{border-color:#FFA500;box-shadow:0 0 0 6px rgba(255,165,0,.35),0 0 40px rgba(255,165,0,.6);transform:scale(1.12)}.ag.on b{color:#FFA500}
+.tiny{width:108px;height:108px;border-radius:50%;overflow:hidden;border:4px solid #22c55e;background:#fff;box-shadow:0 8px 20px rgba(0,0,0,.5)}.tiny img{width:100%;display:block}
+.honnete{font-weight:700;font-size:24px;color:#AEB8C2}
+
+.agc{display:flex;align-items:center;gap:18px;background:rgba(15,26,35,.92);border:3px solid #22c55e;border-radius:999px;padding:10px 30px 10px 10px;box-shadow:0 12px 30px rgba(0,0,0,.5);white-space:nowrap}
+.agc .ph{width:110px;height:110px;border-radius:50%;overflow:hidden;background:#fff}.agc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.agc b{display:block;font-weight:900;font-size:40px;color:#FCF9E6;line-height:1}.agc span{display:block;font-weight:600;font-size:24px;color:#AEB8C2;margin-top:4px}
+.dessin{width:300px;height:300px;border-radius:50%;overflow:hidden;border:6px solid #FFA500;background:#fff;box-shadow:0 16px 40px rgba(0,0,0,.55)}.dessin img{width:100%;height:100%;object-fit:cover;display:block}
+.step{font-weight:800;font-size:36px;color:#fff;background:#007BFF;padding:12px 26px;border-radius:16px;white-space:nowrap;box-shadow:0 8px 0 #003f85}
+.arrow{font-weight:900;font-size:50px;color:#FFA500}
+.mini.m{width:440px}
+</style></head><body><div id="stage"><div id="scenes"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="agents.js"></script><script src="../kit.js"></script>
+<script>
+CAP.top=1660;CAP.group=4;CAP.kw=new Set(['plus.','vocal','rendez-vous','métier','ville','entreprises.','séquences','soixante-dix','Google.','blog','lead','magnet,','Claude,','tunnel','Marketing','Map','relief.','agent','tickets,','espace.','logiciel,','module.','MODULE.']);
+const IMG='img/';
+const shot=(f,c,w)=>`<div class="shot ${c||''}"${w?` style="width:${w}px"`:''}><img src="${IMG}${f}"></div>`;
+const agc=(slug,p,m)=>`<div class="agc"><div class="ph"><img src="${IMG}agents/${slug}.jpg"></div><div><b>${p}</b><span>${m}</span></div></div>`;
+function titre(s,at,sous,t,y){s.el(`<div class="titre"><small>${sous}</small>${t}</div>`,{x:540,y:y||230,fx:'pop',at});}
+// 1. accroche
+let s=scene(0,M('L\'agent vocal'),{});
+s.el(`<div class="brand"><img src="${IMG}logo-rapidocrm.png"></div>`,{x:540,y:400,fx:'slam',at:.05});
+s.el('<div class="ici">HIER : RAPIDOCRM ET SON ÉQUIPE</div>',{x:540,y:720,fx:'pop',at:.4});
+const A=window.AGENTS;
+A.slice(0,16).forEach((a,i)=>{const c=i%8,r=Math.floor(i/8);s.el(`<div class="tiny"><img src="${IMG}agents/${a.slug}.jpg"></div>`,{x:120+c*120,y:880+r*130,fx:'pop',at:.5+i*.03});});
+s.el('<div class="big">ENCORE<br><b>BIEN PLUS</b></div>',{x:540,y:1250,fx:'slam',at:M('Mais il')});
+s.el('<div class="chip">REGARDE 👇</div>',{x:540,y:1490,fx:'pop',at:M('Regarde.')});
+// 2. agent vocal
+s=scene(M('L\'agent vocal'),M('Pour trouver'),{tr:'cut'});
+titre(s,M('L\'agent vocal'),'MODULE','Agent vocal IA');
+s.el(shot('vocal.jpg'),{x:540,y:740,fx:'up',at:M('L\'agent vocal')+.1,out:M('présente mes')});
+s.el(shot('telephonie.jpg'),{x:540,y:740,fx:'up',at:M('présente mes')});
+[['DÉCROCHE',M('décroche mon'),'v'],['APPELLE MES PROSPECTS',M('appelle mes'),'b'],['PRÉSENTE MES PRODUITS',M('présente mes'),''],['PREND LES RENDEZ-VOUS',M('prend les'),'v']].forEach(([t,at,c],i)=>s.el(`<div class="chip ${c}">${t}</div>`,{x:540,y:1170+i*0,fx:'slam',at,out:i<3?[M('appelle mes'),M('présente mes'),M('prend les')][i]:undefined,z:6}));
+s.el(agc('standardiste-ia','Victor','Standardiste IA'),{x:540,y:1340,fx:'pop',at:M('décroche mon')+.2,out:M('appelle mes')+.6});
+s.el(agc('teleprospecteur-ia','Camille','Téléprospectrice IA'),{x:540,y:1340,fx:'pop',at:M('appelle mes')+.6});
+// 3. prospection
+s=scene(M('Pour trouver'),M('Mon site,'),{tr:'cut'});
+titre(s,M('Pour trouver'),'MODULE','Prospection');
+s.el(shot('ecran-prospecter.jpg'),{x:540,y:740,fx:'up',at:M('Pour trouver')+.1,out:M('et les séquences')});
+s.el('<div class="chip">UN MÉTIER + UNE VILLE</div>',{x:540,y:1170,fx:'slam',at:M('je donne'),out:M('RapidoCRM me'),z:6});
+s.el('<div class="chip v">→ LES ENTREPRISES</div>',{x:540,y:1170,fx:'slam',at:M('RapidoCRM me'),out:M('et les séquences'),z:6});
+s.el(agc('enqueteur-siret','Inès','Enquêtrice SIRET'),{x:540,y:1340,fx:'pop',at:M('Inès complète')});
+s.el(shot('sequences.jpg'),{x:540,y:740,fx:'up',at:M('et les séquences')});
+s.el('<div class="chip b">RELANCE JUSQU\'À LA RÉPONSE</div>',{x:540,y:1170,fx:'slam',at:M('jusqu\'à ce'),z:6});
+// 4. site + blog
+s=scene(M('Mon site,'),M('Le lead magnet,'),{tr:'cut'});
+titre(s,M('Mon site,'),'MODULE','Site web');
+s.el(shot('modeles.jpg'),{x:540,y:740,fx:'up',at:M('Mon site,')+.1,out:M('mon nom')});
+s.el(shot('site1.jpg'),{x:540,y:740,fx:'up',at:M('mon nom'),out:M('Le blog')});
+s.el(shot('blog.jpg'),{x:540,y:740,fx:'up',at:M('Le blog')});
+s.el('<div class="chip">70 MODÈLES GRATUITS</div>',{x:540,y:1170,fx:'slam',at:M('soixante-dix'),out:M('mon nom'),z:6});
+s.el('<div class="chip b">MON NOM DE DOMAINE</div>',{x:540,y:1170,fx:'slam',at:M('mon nom'),out:M('une note'),z:6});
+s.el('<div class="chip v">UNE NOTE POUR GOOGLE</div>',{x:540,y:1170,fx:'slam',at:M('une note'),out:M('Le blog'),z:6});
+s.el('<div class="chip v">CHAQUE ARTICLE NOTÉ</div>',{x:540,y:1170,fx:'slam',at:M('Le blog')+.3,z:6});
+s.el(agc('blogueur','Félix','Rédacteur de blog'),{x:540,y:1340,fx:'pop',at:M('Le blog')+.2});
+// 5. lead magnet + tunnel
+s=scene(M('Le lead magnet,'),M('La Marketing Map'),{tr:'cut'});
+titre(s,M('Le lead magnet,'),'MODULE','Lead magnet');
+s.el(shot('lead-magnet1.jpg','',880),{x:540,y:700,fx:'up',at:M('Le lead magnet,')+.1,out:M('En une')});
+s.el('<div class="chip">UN GUIDE GRATUIT = DES CONTACTS</div>',{x:540,y:1110,fx:'slam',at:M('c\'est un'),out:M('En une'),z:6});
+s.el(agc('bibliothecaire','Iris','Bibliothécaire des contenus'),{x:540,y:1320,fx:'pop',at:M('c\'est un')+.3,out:M('En une')});
+s.el(`<div class="pill"><img src="${IMG}logo-claude.png"></div>`,{x:540,y:470,fx:'slam',at:M('En une')});
+s.el('<div class="bulle">« Crée mon tunnel de vente »</div>',{x:540,y:660,fx:'pop',at:M('En une')+.3,z:6});
+s.el('<div class="chip v">RAPIDOCRM MONTE TOUT LE TUNNEL</div>',{x:540,y:850,fx:'slam',at:M('monte tout')});
+[['LA PAGE',M('la page,')],['LE GUIDE',M('le guide,')],['LES E-MAILS',M('les e-mails')],['LA PAGE DE VENTE',M('page de vente.')]].forEach(([t,at],i)=>{s.el(`<div class="step">${t}</div>`,{x:540,y:990+i*112,fx:'pop',at});if(i)s.el('<div class="arrow">↓</div>',{x:540,y:990+i*112-56,fx:'fade',at});});
+s.el(agc('directeur-marketing','Valérie','Directrice marketing IA'),{x:540,y:1500,fx:'pop',at:M('monte tout')+.3});
+// 6. marketing map
+s=scene(M('La Marketing Map'),M('Sur mon site,'),{tr:'cut'});
+titre(s,M('La Marketing Map'),'MODULE','Marketing Map');
+s.el(shot('mm.jpg'),{x:540,y:740,fx:'up',at:M('La Marketing Map')+.1,out:M('Même en')});
+s.el('<div class="chip">BLOC PAR BLOC</div>',{x:540,y:1170,fx:'slam',at:M('bloc par'),out:M('je vois'),z:6});
+s.el('<div class="chip v">MES CONTACTS AVANCENT</div>',{x:540,y:1170,fx:'slam',at:M('je vois'),out:M('Même en'),z:6});
+s.el(shot('mm-3d.jpg'),{x:540,y:740,fx:'pop',at:M('Même en')});
+s.el('<div class="chip b">MÊME EN RELIEF</div>',{x:540,y:1170,fx:'slam',at:M('Même en'),z:6});
+s.el(agc('planificateur-marketing','Léna','Planificatrice marketing'),{x:540,y:1340,fx:'pop',at:M('La Marketing Map')+.6});
+// 7. agent du site, tickets, portail
+s=scene(M('Sur mon site,'),M('Et aussi'),{tr:'cut'});
+titre(s,M('Sur mon site,'),'RELATION CLIENT','Agent du site');
+s.el(shot('agents-site.jpg'),{x:540,y:740,fx:'up',at:M('Sur mon site,')+.1,out:M('Les demandes')});
+s.el('<div class="chip v">AVEC MES PROPRES INFOS</div>',{x:540,y:1170,fx:'slam',at:M('avec mes'),out:M('Les demandes'),z:6});
+s.el(shot('tickets.jpg'),{x:540,y:740,fx:'up',at:M('Les demandes'),out:M('et chaque client')});
+s.el('<div class="chip b">DES TICKETS</div>',{x:540,y:1170,fx:'slam',at:M('deviennent des'),out:M('et chaque client'),z:6});
+s.el(shot('portail.jpg'),{x:540,y:740,fx:'up',at:M('et chaque client')});
+s.el('<div class="chip">UN ESPACE PAR CLIENT</div>',{x:540,y:1170,fx:'slam',at:M('son espace.'),z:6});
+s.el(agc('gardien-avis','Noah','Gardien des avis'),{x:540,y:1340,fx:'pop',at:M('Les demandes')+.2,out:M('et chaque client')+.5});
+s.el(agc('qualite','Juliette','Responsable qualité'),{x:540,y:1340,fx:'pop',at:M('et chaque client')+.5});
+// 8. et aussi
+s=scene(M('Et aussi'),M('Tout ça'),{tr:'cut'});
+s.el('<div class="titre"><small>ET AUSSI</small>Tout le reste</div>',{x:540,y:210,fx:'pop',at:M('Et aussi')});
+[['jeux.jpg','Jeux concours',M('les jeux')],['sondages.jpg','Sondages',M('les sondages,')],['cartes.jpg','Cartes digitales',M('les cartes')],['contrats.jpg','Contrats en ligne',M('les contrats')],['analyse.jpg','Analyse de réunion',M('l\'analyse')],['workflows.jpg','Automatisations',M('et les automatisations.')]].forEach(([f,t,at],i)=>{
+  const x=i%2?790:290,y=520+Math.floor(i/2)*370;
+  s.el(`<div class="mini m"><img src="${IMG}${f}"></div>`,{x,y,fx:'pop',at});
+  s.el(`<div class="ici">${t}</div>`,{x,y:y-165,fx:'pop',at:at+.1,z:5});});
+// 9. un agent par module
+s=scene(M('Tout ça'),M('Tu veux'),{tr:'cut'});
+s.el(`<img src="${IMG}logo-rapidocrm.png" style="width:300px;display:block">`,{x:540,y:340,fx:'pop',at:M('Tout ça')});
+s.el('<div class="big" style="font-size:86px">UN SEUL<br><b>LOGICIEL</b></div>',{x:540,y:620,fx:'slam',at:M('un seul')});
+['standardiste-ia','teleprospecteur-ia','enqueteur-siret','blogueur','gardien-avis','qualite','sondeur','carte-visite','gestionnaire-contrats','automaticien','planificateur-marketing','bibliothecaire'].forEach((a,i)=>{const c=i%4,r=Math.floor(i/4);s.el(`<div class="tiny" style="width:150px;height:150px"><img src="${IMG}agents/${a}.jpg"></div>`,{x:240+c*200,y:900+r*190,fx:'pop',at:M('avec un')+i*.05});});
+s.el('<div class="chip v">UN AGENT IA PAR MODULE</div>',{x:540,y:1500,fx:'slam',at:M('pour chaque')});
+// 10. appel
+s=scene(M('Tu veux'),C.dur+1,{tr:'cut'});
+s.el(`<img src="${IMG}logo-rapidocrm.png" style="width:240px;display:block">`,{x:540,y:340,fx:'pop',at:M('Tu veux')});
+s.el('<div class="titre" style="font-size:62px"><small>TU VEUX VOIR</small>un module en détail ?</div>',{x:540,y:620,fx:'pop',at:M('Tu veux')+.2});
+s.el('<div class="cta"><small>Écris en commentaire</small>MODULE</div>',{x:540,y:1000,fx:'slam',at:M('Commente MODULE.'),anim:'pulse'});
+s.el('<div class="ep">ÉPISODE 107/365</div>',{x:540,y:1300,fx:'fade',at:M('Commente MODULE.')+.8});
+CAP.show=t=>t<M('Commente MODULE.');
+thumbAt(M('Même en')+.6,'<i>RapidoCRM</i><br><i class="k">fait encore plus</i>');
+render(0);
+</script></body></html>
