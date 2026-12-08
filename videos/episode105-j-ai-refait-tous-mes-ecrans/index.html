@@ -1,0 +1,105 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Épisode 105 : j'ai refait tous les écrans de RapidoCRM</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../kit.css">
+<style>
+body{font-family:'Poppins'}
+#stage{background:radial-gradient(1200px 900px at 50% 35%,#16324a 0%,#0F1A23 65%)}
+#cap{font-weight:800;font-size:62px;color:#FCF9E6;text-shadow:0 4px 18px rgba(0,0,0,.85);letter-spacing:-1px}
+#cap i.k{background:#FFA500;color:#0F1A23;padding:0 12px;border-radius:10px;text-shadow:none}
+.shot{width:980px;border-radius:28px;overflow:hidden;background:#16242F;box-shadow:0 24px 60px rgba(0,0,0,.55);border:4px solid #16242F}
+.shot img{display:block;width:100%}
+.shot.av{border-color:#E8452C}.shot.ap{border-color:#22c55e}
+.shot.dim{filter:grayscale(.6) brightness(.75)}
+.tag{font-weight:900;font-size:40px;color:#fff;padding:8px 26px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.45);letter-spacing:1px}
+.tag.av{background:#E8452C}.tag.ap{background:#22c55e}
+.chip{font-weight:800;font-size:40px;color:#0F1A23;background:#FFA500;padding:10px 28px;border-radius:18px;white-space:nowrap;box-shadow:0 10px 0 #9a6400}
+.chip.b{background:#007BFF;color:#fff;box-shadow:0 10px 0 #003f85}
+.big{font-weight:900;font-size:104px;color:#FCF9E6;text-align:center;line-height:1.02;text-shadow:0 8px 30px rgba(0,0,0,.7);white-space:nowrap}
+.big b{background:#007BFF;color:#fff;padding:0 18px;border-radius:14px}
+.big em{font-style:normal;color:#FFA500}
+.stamp{font-weight:900;font-size:120px;color:#E8452C;border:12px solid #E8452C;border-radius:24px;padding:0 34px;background:rgba(15,26,35,.75)}
+.brand{display:flex;flex-direction:column;align-items:center;gap:26px}
+.brand img{width:420px;filter:drop-shadow(0 18px 40px rgba(0,123,255,.45))}
+.brand span{font-weight:900;font-size:110px;color:#FCF9E6;letter-spacing:-2px}
+.brand small{font-weight:700;font-size:44px;color:#AEB8C2}
+.phone{width:600px;border-radius:70px;background:#05090d;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 4px #2a3b48}
+.phone img{width:100%;display:block;border-radius:50px}
+.ring{width:1000px;height:640px;border:8px solid #FFA500;border-radius:34px;box-shadow:0 0 50px rgba(255,165,0,.6)}
+.mini{width:470px;border-radius:20px;overflow:hidden;border:4px solid #22c55e;box-shadow:0 14px 40px rgba(0,0,0,.5)}.mini img{width:100%;display:block}
+.cta{font-weight:900;font-size:120px;color:#0F1A23;background:#FFA500;border-radius:30px;padding:14px 50px;box-shadow:0 14px 0 #9a6400;text-align:center;line-height:1}
+.cta small{display:block;font-size:36px;font-weight:800;margin-bottom:8px}
+.ep{font-weight:800;font-size:34px;color:#AEB8C2;letter-spacing:3px}
+</style></head><body><div id="stage"><div id="scenes"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../kit.js"></script>
+<script>
+CAP.top=1650;CAP.group=4;CAP.kw=new Set(['moche.','refait.','Regarde.','vides','couleur.','suite.','gris.','simple,','retard','étape.','journée','téléphone','anglais,','clic.','mail.','adresse.','fait.','matin.','RAPIDO.']);
+const IMG='img/';
+const shot=(f,c)=>`<div class="shot ${c||''}"><img src="${IMG}${f}"></div>`;
+const tag=(t,c)=>`<div class="tag ${c}">${t}</div>`;
+// paire avant / après empilée
+function paire(s,f1,f2,tAp,o={}){
+  s.el(shot(f1,'av'),{x:540,y:560,fx:'left',at:s.t0+.05,z:2});
+  s.el(tag('AVANT','av'),{x:170,y:280,fx:'pop',at:s.t0+.2,z:5});
+  s.el(shot(f2,'ap'),{x:540,y:1230,fx:'right',at:tAp,z:3});
+  s.el(tag('APRÈS','ap'),{x:170,y:950,fx:'pop',at:tAp+.15,z:5});
+  s.fn(t=>{const d=s.node.querySelector('.shot.av');if(d)d.classList.toggle('dim',t>tAp+.3);});
+}
+// 1. accroche
+let s=scene(0,M('Mais franchement,'),{});
+s.el(`<div class="brand"><img src="${IMG}logo-rapidocrm.png"><small>mon logiciel pour gérer mes clients</small></div>`,{x:540,y:820,fx:'slam',at:.05});
+// 2. il était moche
+s=scene(M('Mais franchement,'),M('Avant, ma liste'),{tr:'cut'});
+s.el(shot('accueil-avant.jpg','av'),{x:540,y:760,fx:'up',at:M('Mais franchement,'),rot:-3,out:M('Alors j\'ai')});
+s.el('<div class="stamp">MOCHE</div>',{x:540,y:760,fx:'slam',at:M('il était moche.'),rot:-12,z:6,out:M('Alors j\'ai')});
+s.el('<div class="big">J\'AI <b>TOUT</b><br>REFAIT</div>',{x:540,y:620,fx:'slam',at:M('Alors j\'ai')+.15});
+s.el('<div class="chip">Regarde</div>',{x:540,y:1000,fx:'pop',at:M('Regarde.'),anim:'pulse'});
+// 3. clients
+s=scene(M('Avant, ma liste'),M('Avant, mes tâches'),{tr:'cut'});
+paire(s,'clients-avant.jpg','clients-apres.jpg',M('un nom,'));
+s.el('<div class="ring"></div>',{x:540,y:1230,fx:'pop',at:M('Je trouve'),anim:'pulse',z:4});
+s.el('<div class="chip">TOUT DE SUITE</div>',{x:800,y:950,fx:'slam',at:M('Je trouve')+.3,z:6,rot:-4});
+// 4. tâches
+s=scene(M('Avant, mes tâches'),M('Mes ventes'),{tr:'cut'});
+paire(s,'taches-avant.jpg','taches-apres.jpg',M('une liste simple,'));
+s.el('<div class="chip" style="background:#E8452C;color:#fff;box-shadow:0 10px 0 #7a1d10">EN RETARD = VISIBLE</div>',{x:640,y:950,fx:'slam',at:M('et ce qui')+.4,z:6,rot:-3});
+// 5. ventes en cours
+s=scene(M('Mes ventes'),M('Et le matin,'),{tr:'cut'});
+paire(s,'pipeline-avant.jpg','pipeline-apres.jpg',M('toutes côte'));
+s.el('<div class="chip b">LE TOTAL DE CHAQUE ÉTAPE</div>',{x:600,y:950,fx:'slam',at:M('avec le total'),z:6,rot:-3});
+// 6. l'accueil du matin
+s=scene(M('Et le matin,'),M('Sur le téléphone'),{tr:'cut'});
+s.el(shot('accueil-apres.jpg','ap'),{x:540,y:760,fx:'up',at:M('Et le matin,'),z:2});
+s.el(tag('BONJOUR MICHAEL','ap'),{x:540,y:400,fx:'pop',at:M('me dit bonjour')});
+s.el('<div class="chip">À FAIRE</div>',{x:260,y:1200,fx:'slam',at:M('à faire,')-.3,z:6});
+s.el('<div class="chip">ENCAISSÉ</div>',{x:720,y:1200,fx:'slam',at:M('l\'argent encaissé,'),z:6});
+s.el('<div class="chip b">DEVIS SIGNÉS</div>',{x:540,y:1340,fx:'slam',at:M('les devis'),z:6});
+// 7. téléphone
+s=scene(M('Sur le téléphone'),M('Et en anglais,'),{tr:'cut'});
+s.el(`<div class="phone"><img src="${IMG}telephone-accueil.jpg"></div>`,{x:540,y:860,fx:'up',at:M('Sur le téléphone'),anim:'float'});
+// 8. anglais
+s=scene(M('Et en anglais,'),M('Dernière chose'),{tr:'cut'});
+s.el(shot('accueil-apres.jpg','ap'),{x:540,y:560,fx:'none',at:M('Et en anglais,'),z:2});
+s.el(shot('accueil-anglais.jpg','ap'),{x:540,y:1230,fx:'right',at:M('Et en anglais,')+.2,z:3});
+s.el(tag('FRANÇAIS','ap'),{x:200,y:280,fx:'pop',at:M('Et en anglais,')});
+s.el(tag('ENGLISH','ap'),{x:200,y:950,fx:'pop',at:M('Et en anglais,')+.3});
+s.el('<div class="chip">EN UN CLIC</div>',{x:780,y:950,fx:'slam',at:M('en un clic.'),z:6,rot:-3});
+// 9. boîte mail
+s=scene(M('Dernière chose'),M('Un logiciel,'),{tr:'cut'});
+s.el(shot('boite-mail.jpg','ap').replace('class="shot ap"','class="shot ap" style="width:780px"'),{x:540,y:840,fx:'up',at:M('Dernière chose'),z:2});
+s.el('<div class="big" style="font-size:72px">TA <em>BOÎTE MAIL</em> D\'ABORD</div>',{x:540,y:270,fx:'slam',at:M('tu connectes')});
+s.el('<div class="chip b">TES DEVIS PARTENT DE TA VRAIE ADRESSE</div>',{x:540,y:1420,fx:'slam',at:M('Comme ça,'),z:6});
+// 10. la phrase
+s=scene(M('Un logiciel,'),M('Tu veux voir'),{tr:'cut'});
+s.el('<div class="big" style="font-size:84px">PAS SEULEMENT<br>CE QU\'IL FAIT</div>',{x:540,y:620,fx:'slam',at:M('Un logiciel,')+.3});
+s.el('<div class="big" style="font-size:96px">L\'ENVIE<br>DE <b>L\'OUVRIR</b><br><em>LE MATIN</em></div>',{x:540,y:1120,fx:'slam',at:M('C\'est aussi')+.3});
+// 11. appel
+s=scene(M('Tu veux voir'),C.dur+1,{tr:'cut'});
+[['clients-apres.jpg',290,420],['taches-apres.jpg',790,420],['pipeline-apres.jpg',290,760],['accueil-apres.jpg',790,760]].forEach(([f,x,y],i)=>
+  s.el(`<div class="mini"><img src="${IMG}${f}"></div>`,{x,y,fx:'pop',at:M('Tu veux voir')+i*.15}));
+s.el(`<img src="${IMG}logo-rapidocrm.png" style="width:150px;display:block">`,{x:540,y:1010,fx:'pop',at:M('avant et')});
+s.el('<div class="cta"><small>Écris en commentaire</small>RAPIDO</div>',{x:540,y:1290,fx:'slam',at:M('Commente RAPIDO.'),anim:'pulse'});
+s.el('<div class="ep">ÉPISODE 105/365</div>',{x:540,y:1520,fx:'fade',at:M('Commente RAPIDO.')+.8});
+CAP.show=t=>t<M('Commente RAPIDO.');
+thumbAt(M('Je trouve')+1.2,'<i>J\'ai refait</i><br><i class="k">tous mes écrans</i>');
+render(0);
+</script></body></html>
