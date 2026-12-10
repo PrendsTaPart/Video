@@ -1,0 +1,151 @@
+1
+00:00:00,300 --> 00:00:00,860
+Lundi,
+
+2
+00:00:00,860 --> 00:00:02,810
+je vous montrais FoodEatUp Livraison,
+
+3
+00:00:02,810 --> 00:00:04,900
+l'application des chauffeurs du restaurant.
+
+4
+00:00:04,900 --> 00:00:05,580
+Aujourd'hui,
+
+5
+00:00:05,580 --> 00:00:07,380
+je vous montre tout le chemin.
+
+6
+00:00:07,380 --> 00:00:07,940
+D'abord,
+
+7
+00:00:07,940 --> 00:00:10,020
+j'ai dessiné chaque écran dans Figma.
+
+8
+00:00:10,020 --> 00:00:10,820
+L'accueil,
+
+9
+00:00:10,820 --> 00:00:11,620
+la course,
+
+10
+00:00:11,620 --> 00:00:12,860
+le code du client.
+
+11
+00:00:12,860 --> 00:00:13,420
+Ensuite,
+
+12
+00:00:13,420 --> 00:00:15,860
+mon assistant IA a construit l'application,
+
+13
+00:00:15,860 --> 00:00:17,580
+avec mes mascottes et les couleurs du
+
+14
+00:00:17,580 --> 00:00:18,180
+restaurant.
+
+15
+00:00:18,180 --> 00:00:19,610
+Puis le tutoriel :
+
+16
+00:00:19,610 --> 00:00:20,860
+des écrans de bienvenue,
+
+17
+00:00:20,860 --> 00:00:22,540
+et une page d'aide avec les vraies
+
+18
+00:00:22,540 --> 00:00:23,820
+questions des chauffeurs.
+
+19
+00:00:23,820 --> 00:00:24,340
+Ensuite,
+
+20
+00:00:24,340 --> 00:00:26,420
+j'ai préparé la fiche pour Google Play.
+
+21
+00:00:26,420 --> 00:00:27,580
+Un texte simple,
+
+22
+00:00:27,580 --> 00:00:29,180
+et des visuels avec une phrase qui
+
+23
+00:00:29,180 --> 00:00:30,020
+accroche.
+
+24
+00:00:30,020 --> 00:00:30,980
+Et pour les réseaux,
+
+25
+00:00:30,980 --> 00:00:32,090
+des modèles prêts :
+
+26
+00:00:32,090 --> 00:00:33,140
+une publication,
+
+27
+00:00:33,140 --> 00:00:33,940
+une story,
+
+28
+00:00:33,940 --> 00:00:34,980
+une bannière.
+
+29
+00:00:34,980 --> 00:00:36,110
+Et le meilleur :
+
+30
+00:00:36,110 --> 00:00:37,980
+la livraison tourne déjà dans un vrai
+
+31
+00:00:37,980 --> 00:00:38,820
+restaurant.
+
+32
+00:00:38,820 --> 00:00:40,020
+Un chauffeur est relié,
+
+33
+00:00:40,020 --> 00:00:40,890
+en service,
+
+34
+00:00:40,890 --> 00:00:42,420
+l'application dans la poche.
+
+35
+00:00:42,420 --> 00:00:43,460
+Tu as besoin de mettre en place
+
+36
+00:00:43,460 --> 00:00:45,070
+la livraison dans ton restaurant ?
+
+37
+00:00:45,070 --> 00:00:46,100
+Tape LIVREURS,
+
+38
+00:00:46,100 --> 00:00:47,660
+et je t'envoie le lien de l'application.

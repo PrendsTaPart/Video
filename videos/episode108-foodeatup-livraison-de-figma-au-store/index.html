@@ -1,0 +1,110 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Épisode 108 : FoodEatUp Livraison, de Figma au store</title>
+<style>
+@font-face{font-family:M;font-weight:500;src:url(../_shared/fonts/Manrope-500.ttf)}
+@font-face{font-family:M;font-weight:700;src:url(../_shared/fonts/Manrope-700.ttf)}
+@font-face{font-family:S;font-weight:800;src:url(../_shared/fonts/Sora-800.ttf)}
+</style>
+<link rel="stylesheet" href="../_moteur/kit.css">
+<style>
+body{font-family:M}#stage{background:#FCF9E6}
+#cap{font-family:S;font-weight:800;font-size:70px;color:#0F1A23;line-height:1.1}#cap i.k{color:#007BFF}#cap i.cur{text-decoration:underline 8px #FFA500;text-underline-offset:10px}
+.h{font-family:S;font-weight:800;color:#0F1A23;text-align:center;line-height:1.02;white-space:nowrap}
+.h b{color:#007BFF}
+.tag{font-family:M;font-weight:700;font-size:40px;color:#fff;background:#007BFF;border-radius:999px;padding:14px 34px;white-space:nowrap}
+.tag.o{background:#FFA500;color:#0F1A23}.tag.n{background:#0F1A23}.tag.g{background:#1E9E55}
+.card{background:#fff;border-radius:44px;box-shadow:0 26px 60px rgba(15,26,35,.18);overflow:hidden}
+.card img{display:block;width:100%}
+.ph{background:#0F1A23;border-radius:56px;padding:14px;box-shadow:0 30px 60px rgba(15,26,35,.28)}
+.ph img{display:block;width:100%;border-radius:44px}
+.ep{background:#0F1A23;border-radius:36px;padding:18px;box-shadow:0 26px 60px rgba(0,0,0,.3)}
+.ep img{display:block;width:100%;border-radius:22px}
+.ep span{position:absolute;left:36px;top:-30px;font-family:S;font-weight:800;font-size:42px;background:#FFA500;color:#0F1A23;border-radius:16px;padding:6px 22px}
+.road{width:960px;display:flex;justify-content:space-between}
+.road div{width:176px;text-align:center;font-weight:700;font-size:30px;color:#0F1A23}
+.road div i{display:flex;align-items:center;justify-content:center;width:150px;height:150px;margin:0 auto 12px;border-radius:50%;background:#007BFF;color:#fff;font-style:normal;font-family:S;font-size:64px}
+.reel{width:900px;background:#fff;border-radius:40px;padding:44px 50px;box-shadow:0 26px 60px rgba(15,26,35,.18)}
+.reel h3{font-family:S;font-size:50px;color:#0F1A23;margin-bottom:26px}
+.reel p{display:flex;justify-content:space-between;align-items:center;font-size:40px;font-weight:700;color:#0F1A23;padding:18px 0;border-top:2px solid #EEE9D2}
+.reel p em{font-style:normal;color:#fff;background:#1E9E55;border-radius:999px;padding:6px 24px;font-size:34px}
+.reel small{display:block;margin-top:18px;font-size:28px;color:#6B7785;font-weight:500}
+.cta{font-family:S;font-weight:800;font-size:124px;color:#0F1A23;background:#FFA500;border-radius:40px;padding:22px 60px;box-shadow:0 18px 0 #0F1A23;text-align:center;line-height:1}
+.cta small{display:block;font-family:M;font-weight:700;font-size:38px;margin-bottom:12px}
+.blob{position:absolute;border-radius:50%;background:#007BFF}
+</style></head><body><div id="stage"><div id="scenes"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../_moteur/kit.js"></script>
+<script>
+CAP.top=1600;CAP.group=4;
+CAP.kw=new Set(['FoodEatUp','Livraison','chemin','Figma','IA','mascottes','couleurs','tutoriel','aide','Google','Play','visuels','réseaux','publication','story','bannière','vrai','service','LIVREURS','chauffeur']);
+const I='img/';
+// 1. Rappel épisode 104
+let s=scene(0,M('Aujourd\'hui,'),{bgColor:'#FCF9E6'});
+s.el('<div class="blob" style="width:900px;height:900px;left:-450px;top:-450px"></div>',{x:540,y:620,fx:'fade',at:0});
+s.el('<div class="ep" style="width:900px"><span>ÉPISODE 104</span><img id="e104" src="'+I+'ep104-1.jpg"></div>',{x:540,y:700,fx:'pop',at:.1});
+s.fn(t=>{const e=document.getElementById('e104');if(e){const k=[1,2,3,4][Math.min(3,Math.floor(t/1.15))];e.src=I+'ep104-'+k+'.jpg';}});
+s.img(I+'m-livraisons.webp',{x:830,y:1140,w:320,fx:'up',at:1.4,anim:'bob'});
+s.el('<div class="tag">FoodEatUp Livraison</div>',{x:360,y:1140,fx:'pop',at:1.6});
+// 2. Tout le chemin
+s=scene(M('Aujourd\'hui,'),M('D\'abord,'),{tr:'cut'});
+s.el('<div class="h" style="font-size:96px">TOUT LE<br><b>CHEMIN</b></div>',{x:540,y:520,fx:'slam',at:M('Aujourd\'hui,')+.2});
+s.el('<div class="road"><div><i>1</i>Figma</div><div><i>2</i>L’appli</div><div><i>3</i>Tutoriel</div><div><i>4</i>Store</div><div><i>5</i>Réseaux</div></div>',{x:540,y:980,fx:'up',at:M('Aujourd\'hui,')+.7});
+s.img(I+'chef.png',{x:540,y:1330,w:200,fx:'pop',at:M('Aujourd\'hui,')+1.1,anim:'bob'});
+// 3. Figma
+s=scene(M('D\'abord,'),M('Ensuite, mon'),{tr:'cut'});
+s.el('<div class="tag n">1 · FIGMA</div>',{x:540,y:200,fx:'pop',at:M('D\'abord,')});
+s.el('<div class="card" style="width:980px"><img src="'+I+'figma-s1.png"></div>',{x:540,y:620,fx:'up',at:M('D\'abord,')+.2,out:M('L\'accueil,')});
+s.el('<div class="card" style="width:1000px"><img src="'+I+'figma-s4.png"></div>',{x:540,y:620,fx:'pop',at:M('L\'accueil,')});
+s.el('<div class="ph" style="width:300px"><img src="'+I+'07-accueil-en-service.png"></div>',{x:220,y:1180,fx:'up',at:M('L\'accueil,')+.1,rot:-4});
+s.el('<div class="ph" style="width:300px"><img src="'+I+'11-course.png"></div>',{x:540,y:1200,fx:'up',at:M('la course,')});
+s.el('<div class="ph" style="width:300px"><img src="'+I+'14-livree.png"></div>',{x:860,y:1180,fx:'up',at:M('le code'),rot:4});
+// 4. L'application
+s=scene(M('Ensuite, mon'),M('Puis le'),{tr:'cut'});
+s.el('<div class="tag n">2 · L’APPLICATION</div>',{x:540,y:200,fx:'pop',at:M('Ensuite, mon')});
+s.el('<div class="h" style="font-size:78px">Mon assistant IA<br><b>l’a construite</b></div>',{x:540,y:390,fx:'slam',at:M('Ensuite, mon')+.3});
+s.el('<div class="ph" style="width:420px"><img src="'+I+'07-accueil-en-service.png"></div>',{x:320,y:1020,fx:'left',at:M('Ensuite, mon')+.6,rot:-3});
+s.el('<div class="ph" style="width:420px"><img src="'+I+'10-nouvelle-course.png"></div>',{x:760,y:1060,fx:'right',at:M('Ensuite, mon')+1,rot:3});
+s.img(I+'m-commandes.webp',{x:170,y:1360,w:280,fx:'drop',at:M('mes mascottes'),anim:'bob'});
+s.img(I+'m-livraisons.webp',{x:910,y:1390,w:260,fx:'drop',at:M('mes mascottes')+.25,anim:'bob'});
+s.el('<div class="tag o">À vos couleurs</div>',{x:540,y:545,fx:'pop',at:M('les couleurs')});
+// 5. Tutoriel
+s=scene(M('Puis le'),M('Ensuite, j\'ai'),{tr:'cut'});
+s.el('<div class="tag n">3 · LE TUTORIEL</div>',{x:540,y:200,fx:'pop',at:M('Puis le')});
+s.el('<div class="ph" style="width:340px"><img src="'+I+'01-bienvenue.png"></div>',{x:220,y:830,fx:'up',at:M('des écrans'),rot:-4});
+s.el('<div class="ph" style="width:340px"><img src="'+I+'09-tutoriel.png"></div>',{x:540,y:800,fx:'up',at:M('des écrans')+.4});
+s.el('<div class="ph" style="width:340px"><img src="'+I+'16-aide.png"></div>',{x:860,y:830,fx:'up',at:M('une page'),rot:4});
+s.el('<div class="tag">Bienvenue</div>',{x:300,y:1360,fx:'pop',at:M('de bienvenue,')});
+s.el('<div class="tag o">Aide et questions</div>',{x:740,y:1360,fx:'pop',at:M('une page')+.3});
+s.img(I+'m-tutoriels.webp',{x:540,y:1240,w:220,fx:'pop',at:M('les vraies'),anim:'bob',z:5});
+// 6. Google Play
+s=scene(M('Ensuite, j\'ai'),M('Et pour les'),{tr:'cut'});
+s.el('<div class="tag n">4 · LA FICHE GOOGLE PLAY</div>',{x:540,y:200,fx:'pop',at:M('Ensuite, j\'ai')});
+s.el('<div class="card" style="width:980px"><img src="'+I+'gp-banniere.png"></div>',{x:540,y:530,fx:'up',at:M('Ensuite, j\'ai')+.3});
+s.el('<div class="card" style="width:300px"><img src="'+I+'01-07-accueil-en-service.png"></div>',{x:210,y:1250,fx:'up',at:M('des visuels'),rot:-3});
+s.el('<div class="card" style="width:300px"><img src="'+I+'02-10-nouvelle-course.png"></div>',{x:540,y:1270,fx:'up',at:M('des visuels')+.3});
+s.el('<div class="card" style="width:300px"><img src="'+I+'04-14-livree.png"></div>',{x:870,y:1250,fx:'up',at:M('une phrase'),rot:3});
+s.el('<div class="tag o">Prête pour Google Play</div>',{x:540,y:850,fx:'slam',at:M('Un texte')});
+// 7. Réseaux
+s=scene(M('Et pour les'),M('Et le meilleur'),{tr:'cut'});
+s.el('<div class="tag n">5 · LES RÉSEAUX</div>',{x:540,y:200,fx:'pop',at:M('Et pour les')});
+s.el('<div class="card" style="width:560px"><img src="'+I+'publication-1-1080x1080.png"></div>',{x:330,y:640,fx:'left',at:M('une publication,'),rot:-3});
+s.el('<div class="card" style="width:400px"><img src="'+I+'story-1080x1920.png"></div>',{x:790,y:820,fx:'right',at:M('une story,'),rot:3});
+s.el('<div class="card" style="width:980px"><img src="'+I+'banniere-linkedin-1584x396.png"></div>',{x:540,y:1340,fx:'up',at:M('une bannière.')});
+s.el('<div class="tag o">Modèles prêts</div>',{x:330,y:1020,fx:'pop',at:M('des modèles')});
+// 8. Vrai restaurant
+s=scene(M('Et le meilleur'),M('Tu as'),{tr:'cut'});
+s.el('<div class="h" style="font-size:84px">Dans un<br><b>vrai restaurant</b></div>',{x:540,y:380,fx:'slam',at:M('Et le meilleur')+.3});
+s.el('<div class="reel"><h3>Livraisons · réglages</h3><p>Livraison<em>allumée</em></p><p>Code du client à la porte<em>oui</em></p><p>Chauffeur relié<em id="srv">relié</em></p><small>Réglages réels d’un restaurant client. Nom masqué.</small></div>',{x:540,y:900,fx:'up',at:M('dans un vrai')});
+s.fn(t=>{const e=document.getElementById('srv');if(e)e.textContent=t>=M('en service,')?'en service':'relié';});
+s.img(I+'m-livraisons.webp',{x:820,y:1380,w:300,fx:'drop',at:M('Un chauffeur'),anim:'bob'});
+s.el('<div class="tag g">En service</div>',{x:380,y:1380,fx:'slam',at:M('en service,')});
+// 9. CTA
+s=scene(M('Tu as'),C.dur+1,{tr:'cut',bgColor:'#007BFF'});
+s.img(I+'logo.png',{x:540,y:300,w:520,fx:'pop',at:M('Tu as'),style:'background:#fff;border-radius:40px;padding:30px 50px;box-sizing:content-box'});
+s.el('<div class="h" style="font-size:72px;color:#fff">La livraison<br>dans ton restaurant ?</div>',{x:540,y:620,fx:'slam',at:M('Tu as')+.4});
+s.el('<div class="cta"><small>Tape en commentaire</small>LIVREURS</div>',{x:540,y:1000,fx:'slam',at:M('Tape LIVREURS,'),anim:'pulse'});
+s.el('<div class="tag o" style="background:#fff;color:#0F1A23">Je t’envoie le lien de l’application</div>',{x:540,y:1260,fx:'up',at:M('je t\'envoie')});
+s.img(I+'m-foodeatup.webp',{x:540,y:1530,w:280,fx:'drop',at:M('Tape LIVREURS,')+.4,anim:'bob'});
+s.el('<div class="tag n">ÉPISODE 108/365</div>',{x:540,y:1780,fx:'fade',at:M('je t\'envoie')+.8});
+CAP.show=t=>t<M('Tu as');
+thumbAt(M('une story,')+1.5,'<i>De Figma</i> <i class="k">au store</i>');
+render(0);
+</script></body></html>
