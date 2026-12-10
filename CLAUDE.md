@@ -13,3 +13,9 @@ vidéo est nécessaire :
    nécessaires) pour qu'il le génère lui-même dans l'interface Higgsfield.
 
 Cette règle s'applique à toutes les sessions futures sur ce dépôt.
+
+## Voix : une seule génération
+
+Une voix ElevenLabs = UNE génération (`generations_count: 1`). Jamais de seconde prise,
+jamais de doublon, jamais de génération « de test » avant la vraie. Cette règle passe
+avant la méthode du journal (qui parlait de deux prises).
