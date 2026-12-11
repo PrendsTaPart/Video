@@ -1,0 +1,64 @@
+1
+00:00:00,537 --> 00:00:01,426
+Tu sais quoi ?
+
+2
+00:00:01,253 --> 00:00:02,919
+Je fais même travailler Claude quand je
+
+3
+00:00:02,799 --> 00:00:04,160
+dors. Hier soir,
+
+4
+00:00:04,000 --> 00:00:05,960
+je lui ai donné une seule mission :
+
+5
+00:00:05,840 --> 00:00:08,519
+construire l'application de prospection de FoodEatUp.
+
+6
+00:00:08,400 --> 00:00:09,490
+Et ce matin ?
+
+7
+00:00:09,349 --> 00:00:10,413
+Elle est là.
+
+8
+00:00:10,267 --> 00:00:11,959
+Tu cherches des entreprises autour de ton
+
+9
+00:00:12,160 --> 00:00:14,119
+restaurant. Tu les ranges dans ton pipeline,
+
+10
+00:00:13,960 --> 00:00:15,240
+comme sur un tableau.
+
+11
+00:00:15,120 --> 00:00:16,359
+Un message WhatsApp,
+
+12
+00:00:16,239 --> 00:00:18,359
+une proposition, un acompte…
+
+13
+00:00:18,199 --> 00:00:19,799
+et le repas de groupe est signé.
+
+14
+00:00:19,679 --> 00:00:21,719
+Et rien ne part sans ton accord.
+
+15
+00:00:22,292 --> 00:00:23,719
+Moi, je dormais.
+
+16
+00:00:23,639 --> 00:00:25,719
+Commente PROSPECTION, je t'envoie l'appli.
+
