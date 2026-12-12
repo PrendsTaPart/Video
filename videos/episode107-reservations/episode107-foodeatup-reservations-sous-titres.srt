@@ -1,0 +1,96 @@
+1
+00:00:00,137 --> 00:00:02,800
+Épisode 107. Aujourd'hui, je vous présente
+
+2
+00:00:02,880 --> 00:00:05,520
+ma nouvelle application : FoodEatUp Réservations
+
+3
+00:00:05,920 --> 00:00:07,760
+! Le soir, le téléphone sonne,
+
+4
+00:00:07,800 --> 00:00:09,840
+le carnet déborde… et une table
+
+5
+00:00:09,880 --> 00:00:12,240
+oubliée, c'est une soirée gâchée. Avec
+
+6
+00:00:12,280 --> 00:00:14,160
+l'appli, toutes les réservations arrivent au
+
+7
+00:00:14,240 --> 00:00:16,293
+même endroit. Une nouvelle réservation ?
+
+8
+00:00:16,347 --> 00:00:18,080
+Une fenêtre s'ouvre tout de suite.
+
+9
+00:00:18,160 --> 00:00:19,360
+J'installe les clients sur le plan
+
+10
+00:00:19,400 --> 00:00:20,640
+de salle, je gère la liste
+
+11
+00:00:20,667 --> 00:00:22,240
+d'attente, et je partage mon lien
+
+12
+00:00:22,267 --> 00:00:24,960
+de réservation partout, en un copier-coller.
+
+13
+00:00:25,040 --> 00:00:26,320
+Comment je l'ai construite ? J'ai
+
+14
+00:00:26,400 --> 00:00:28,240
+d'abord dessiné les écrans dans Figma,
+
+15
+00:00:28,360 --> 00:00:30,240
+avec Claude. Puis Claude a codé
+
+16
+00:00:30,267 --> 00:00:33,440
+l'application, branchée directement sur FoodEatUp. Chaque
+
+17
+00:00:33,560 --> 00:00:35,120
+écran est testé, et l'application se
+
+18
+00:00:35,200 --> 00:00:36,560
+fabrique toute seule à chaque mise
+
+19
+00:00:36,640 --> 00:00:37,920
+à jour. Elle est déjà sur
+
+20
+00:00:37,960 --> 00:00:39,680
+le Store FoodEatUp, et bientôt sur
+
+21
+00:00:39,760 --> 00:00:41,360
+Google Play. Si vous voulez mettre
+
+22
+00:00:41,400 --> 00:00:42,720
+en place les réservations dans votre
+
+23
+00:00:42,800 --> 00:00:44,800
+restaurant, tapez « RÉSERVATION » en
+
+24
+00:00:44,880 --> 00:00:45,680
+commentaire !
+
