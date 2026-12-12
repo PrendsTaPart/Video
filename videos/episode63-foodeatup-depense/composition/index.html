@@ -1,0 +1,69 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Épisode 63 : FoodEatUp Dépense</title>
+<link rel="stylesheet" href="../kit.css">
+<style>
+@font-face{font-family:'Manrope';src:url(img/manrope-latin.woff2) format('woff2');font-weight:200 800}
+body{font-family:'Manrope'}#stage{background:#0F1A23}
+#cap{font-weight:800;font-size:64px;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.55)}#cap i.k{color:#FFA500}
+.t{font-weight:800;color:#fff;text-align:center;line-height:1.02;white-space:nowrap;letter-spacing:-1px}
+.o{color:#FFA500}
+.pill{font-weight:800;font-size:44px;color:#0F1A23;background:#FFA500;border-radius:999px;padding:14px 34px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.pill.b{background:#fff;color:#0066FF}.pill.g{background:#22C55E;color:#fff}
+.ph{width:430px;border-radius:64px;background:#0b1118;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 3px #2a3646}
+.ph img{width:100%;border-radius:48px;display:block}
+.tb{width:960px;border-radius:44px;background:#0b1118;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 3px #2a3646}
+.tb img{width:100%;border-radius:26px;display:block}
+.chat{width:820px;background:#FAF9F5;border-radius:34px;padding:30px 34px;box-shadow:0 20px 60px rgba(0,0,0,.4);font-weight:700;color:#1f1f1f}
+.chat .me{margin-left:auto;width:max-content;max-width:640px;background:#F0EEE6;border-radius:26px;padding:18px 26px;font-size:40px}
+.chat .ai{font-size:34px;margin-top:20px;color:#333}.chat .ai b{color:#0066FF}
+.code{font-weight:800;font-size:120px;letter-spacing:22px;color:#fff;background:#0066FF;border-radius:32px;padding:16px 40px 16px 62px}
+.q{font-size:96px}
+.cta{font-weight:800;font-size:120px;color:#0F1A23;background:#FFA500;border-radius:40px;padding:20px 56px;text-align:center;line-height:1;box-shadow:0 18px 50px rgba(0,0,0,.4)}.cta small{display:block;font-size:36px;margin-bottom:10px}
+.logo{background:#fff;border-radius:40px;padding:34px 50px;box-shadow:0 18px 50px rgba(0,0,0,.4)}.logo img{width:480px;display:block}
+.app{display:flex;align-items:center;gap:34px}.app img{width:190px;height:190px;border-radius:46px;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+</style></head><body><div id="stage"><div id="scenes"></div><div id="cap"></div></div>
+
+<script src="cfg.js"></script><script src="../kit.js"></script>
+<script>
+CAP.top=1560;CAP.group=4;CAP.kw=new Set(['perdues.','Dépense.','facture.','TVA.','comptable.','jointe.','pièce.','SIRET.','mois.','DÉPENSE']);
+const BLEU='radial-gradient(circle at 50% 30%,#1a7bff 0%,#0066FF 35%,#0047b3 100%)',NUIT='radial-gradient(circle at 50% 25%,#1d2b3a 0%,#0F1A23 70%)';
+const I='img/';const tel=f=>`<div class="ph"><img src="img/${f}.png"></div>`;
+let s=scene(0,M('Alors j\'ai créé'),{bgColor:NUIT});
+s.img(I+'m-factures.png',{x:540,y:1080,w:500,fx:'up',at:.2,anim:'bob'});
+s.el('<div class="t q" style="font-size:86px">LES FACTURES<br><span class="o">FOURNISSEURS ?</span></div>',{x:540,y:380,fx:'slam',at:.3});
+s.el('<div class="pill">DANS UN TIROIR</div>',{x:300,y:700,fx:'slam',at:M('Dans un tiroir,'),rot:-5});
+s.el('<div class="pill b">FROISSÉES</div>',{x:760,y:780,fx:'slam',at:M('froissées,'),rot:4});
+s.el('<div class="pill" style="background:#ff4d4d;color:#fff">PERDUES</div>',{x:540,y:1420,fx:'slam',at:M('parfois perdues.'),rot:-3});
+s=scene(M('Alors j\'ai créé'),M('Je photographie'),{bgColor:BLEU,tr:'cut'});
+s.el('<div class="app"><img src="img/icone.png"><div class="t" style="text-align:left;font-size:92px">FoodEatUp<br>Dépense</div></div>',{x:540,y:820,fx:'slam',at:M('Alors j\'ai créé')+.4});
+s.img(I+'m-depenses.png',{x:540,y:1250,w:380,fx:'pop',at:M('FoodEatUp Dépense.')+.2,anim:'float'});
+s=scene(M('Je photographie'),M('Il propose'),{bgColor:NUIT,tr:'cut'});
+s.el(tel('04-scanner'),{x:540,y:800,fx:'up',at:M('Je photographie')});
+s.el('<div class="pill">📸 JUSQU\'À 6 PAGES OU UN PDF</div>',{x:540,y:220,fx:'slam',at:M('Je photographie')+.5,out:M('FoodEatUp lit')});
+s.el(tel('05-verification'),{x:540,y:800,fx:'pop',at:M('FoodEatUp lit'),z:2});
+s.el('<div class="pill b">FOURNISSEUR · LIGNES · TVA</div>',{x:540,y:220,fx:'slam',at:M('FoodEatUp lit'),z:3});
+s=scene(M('Il propose'),M('Mes dépenses'),{bgColor:NUIT,tr:'cut'});
+s.el(tel('05b-verification-bas'),{x:540,y:800,fx:'up',at:M('Il propose'),out:M('la facture reste jointe.')});
+s.el('<div class="pill">601000 · DENRÉES</div>',{x:540,y:220,fx:'slam',at:M('la catégorie comptable.'),out:M('Je vérifie,')});
+s.el('<div class="pill g">✓ VÉRIFIÉ · ENREGISTRÉ</div>',{x:540,y:220,fx:'slam',at:M('Je vérifie,'),out:M('la facture reste jointe.'),z:2});
+s.el(tel('06-detail'),{x:540,y:800,fx:'pop',at:M('la facture reste jointe.'),z:3});
+s.el('<div class="pill b">📎 FACTURE JOINTE</div>',{x:540,y:220,fx:'slam',at:M('la facture reste jointe.'),z:4});
+s=scene(M('Mes dépenses'),M('Mes fournisseurs,'),{bgColor:BLEU,tr:'cut'});
+s.el(tel('07-depenses'),{x:540,y:800,fx:'up',at:M('Mes dépenses'),out:M('sans pièce.')});
+s.el('<div class="t" style="font-size:64px">EN ATTENTE · <span class="o">PAYÉES</span></div>',{x:540,y:210,fx:'slam',at:M('en attente,')});
+s.el(tel('07b-sans-piece'),{x:540,y:800,fx:'pop',at:M('sans pièce.'),z:2});
+s.el('<div class="pill" style="background:#ff4d4d;color:#fff">SANS PIÈCE</div>',{x:540,y:330,fx:'slam',at:M('sans pièce.'),z:3,rot:-4});
+s=scene(M('Mes fournisseurs,'),M('Et pour le comptable'),{bgColor:NUIT,tr:'cut'});
+s.el(tel('08-fournisseurs'),{x:540,y:800,fx:'up',at:M('Mes fournisseurs,')});
+s.el('<div class="pill g">SIRET VÉRIFIÉ</div>',{x:540,y:220,fx:'slam',at:M('avec leur SIRET.')});
+s=scene(M('Et pour le comptable'),M('Écris DÉPENSE'),{bgColor:NUIT,tr:'cut'});
+s.el(tel('09-comptable'),{x:540,y:800,fx:'up',at:M('Et pour le comptable')});
+s.el('<div class="pill">CE QUI MANQUE, LISTÉ</div>',{x:540,y:220,fx:'slam',at:M('ce qui manque,')});
+s=scene(M('Écris DÉPENSE'),C.dur+1,{bgColor:BLEU,tr:'cut'});
+s.el('<div class="logo"><img src="img/foodeatup.png"></div>',{x:540,y:420,fx:'slam',at:M('Écris DÉPENSE')});
+s.el('<div class="cta"><small>Écris en commentaire</small>DÉPENSE</div>',{x:540,y:860,fx:'slam',at:M('Écris DÉPENSE')+.3,anim:'pulse'});
+s.img(I+'m-comptabilite.png',{x:540,y:1290,w:340,fx:'up',at:M('Écris DÉPENSE')+.6,anim:'float'});
+s.el('<div class="pill b" style="font-size:32px">ÉPISODE 63/365</div>',{x:540,y:1500,fx:'fade',at:M('Écris DÉPENSE')+1.2});
+CAP.show=t=>t<M('Écris DÉPENSE');
+thumbAt(M('FoodEatUp lit')+1,'<span style="font-size:92px">La facture,<br><i class="k">lue pour vous</i></span>');
+render(0);
+</script></body></html>

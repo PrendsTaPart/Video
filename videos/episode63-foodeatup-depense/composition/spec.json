@@ -1,0 +1,27 @@
+{
+"mode": "narr",
+"offset": 0.3,
+"tail": 2.5,
+"disp": "Les factures fournisseurs ? Dans un tiroir, froissées, parfois perdues. Alors j'ai créé FoodEatUp Dépense. Je photographie la facture. FoodEatUp lit le fournisseur, les lignes et la TVA. Il propose la catégorie comptable. Je vérifie, j'enregistre : la facture reste jointe. Mes dépenses du mois : en attente, payées, sans pièce. Mes fournisseurs, avec leur SIRET. Et pour le comptable : ce qui manque, avant d'envoyer le mois. Écris DÉPENSE en commentaire.",
+"marks": [
+"Alors j'ai créé",
+"Dans un tiroir,",
+"froissées,",
+"parfois perdues.",
+"Je photographie",
+"FoodEatUp Dépense.",
+"Il propose",
+"FoodEatUp lit",
+"Mes dépenses",
+"la facture reste jointe.",
+"la catégorie comptable.",
+"Je vérifie,",
+"Mes fournisseurs,",
+"sans pièce.",
+"en attente,",
+"Et pour le comptable",
+"avec leur SIRET.",
+"Écris DÉPENSE",
+"ce qui manque,"
+]
+}

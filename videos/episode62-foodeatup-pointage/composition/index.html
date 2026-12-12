@@ -1,0 +1,70 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Épisode 62 : FoodEatUp Pointage</title>
+<link rel="stylesheet" href="../kit.css">
+<style>
+@font-face{font-family:'Manrope';src:url(img/manrope-latin.woff2) format('woff2');font-weight:200 800}
+body{font-family:'Manrope'}#stage{background:#0F1A23}
+#cap{font-weight:800;font-size:64px;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.55)}#cap i.k{color:#FFA500}
+.t{font-weight:800;color:#fff;text-align:center;line-height:1.02;white-space:nowrap;letter-spacing:-1px}
+.o{color:#FFA500}
+.pill{font-weight:800;font-size:44px;color:#0F1A23;background:#FFA500;border-radius:999px;padding:14px 34px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.pill.b{background:#fff;color:#0066FF}.pill.g{background:#22C55E;color:#fff}
+.ph{width:430px;border-radius:64px;background:#0b1118;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 3px #2a3646}
+.ph img{width:100%;border-radius:48px;display:block}
+.tb{width:960px;border-radius:44px;background:#0b1118;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 3px #2a3646}
+.tb img{width:100%;border-radius:26px;display:block}
+.chat{width:820px;background:#FAF9F5;border-radius:34px;padding:30px 34px;box-shadow:0 20px 60px rgba(0,0,0,.4);font-weight:700;color:#1f1f1f}
+.chat .me{margin-left:auto;width:max-content;max-width:640px;background:#F0EEE6;border-radius:26px;padding:18px 26px;font-size:40px}
+.chat .ai{font-size:34px;margin-top:20px;color:#333}.chat .ai b{color:#0066FF}
+.code{font-weight:800;font-size:120px;letter-spacing:22px;color:#fff;background:#0066FF;border-radius:32px;padding:16px 40px 16px 62px}
+.q{font-size:96px}
+.cta{font-weight:800;font-size:120px;color:#0F1A23;background:#FFA500;border-radius:40px;padding:20px 56px;text-align:center;line-height:1;box-shadow:0 18px 50px rgba(0,0,0,.4)}.cta small{display:block;font-size:36px;margin-bottom:10px}
+.logo{background:#fff;border-radius:40px;padding:34px 50px;box-shadow:0 18px 50px rgba(0,0,0,.4)}.logo img{width:480px;display:block}
+.app{display:flex;align-items:center;gap:34px}.app img{width:190px;height:190px;border-radius:46px;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+</style></head><body><div id="stage"><div id="scenes"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../kit.js"></script>
+<script>
+CAP.top=1580;CAP.group=3;CAP.kw=new Set(['arrivé','pause','vraiment','Pointage','geste','restaurant','serveur','borne','IA','prêt','noté','tâches','planning','congés','retard','POINTAGE','code']);
+const BLEU='radial-gradient(circle at 50% 30%,#1a7bff 0%,#0066FF 35%,#0047b3 100%)',NUIT='radial-gradient(circle at 50% 25%,#1d2b3a 0%,#0F1A23 70%)';
+const I='img/';
+let s=scene(0,M('Alors j\'ai créé'),{bgColor:NUIT});
+s.img(I+'m-employes.png',{x:540,y:1040,w:520,fx:'up',at:.2,anim:'bob'});
+s.el('<div class="t q">QUI EST<br><span class="o">ARRIVÉ ?</span></div>',{x:540,y:420,fx:'slam',at:M('qui est arrivé?')});
+s.el('<div class="t q" style="font-size:80px">QUI EST<br><span class="o">EN PAUSE ?</span></div>',{x:540,y:680,fx:'slam',at:M('Qui est en pause?'),rot:-3});
+s.el('<div class="pill" style="background:#ff4d4d;color:#fff">PERSONNE NE SAIT</div>',{x:540,y:1380,fx:'slam',at:M('Personne ne sait'),rot:-4});
+s=scene(M('Alors j\'ai créé'),M('Sur son téléphone,'),{bgColor:BLEU,tr:'cut'});
+s.el('<div class="app"><img src="img/icone.png"><div class="t" style="text-align:left;font-size:92px">FoodEatUp<br>Pointage</div></div>',{x:540,y:860,fx:'slam',at:M('Alors j\'ai créé')+.4});
+s.img(I+'m-pointage.png',{x:540,y:1250,w:360,fx:'pop',at:M('FoodEatUp Pointage.')+.3,anim:'float'});
+s=scene(M('Sur son téléphone,'),M('À l\'entrée,'),{bgColor:NUIT,tr:'cut'});
+s.el('<div class="ph"><img src="img/02-aujourdhui.png"></div>',{x:540,y:820,fx:'up',at:M('Sur son téléphone,'),out:M('seulement au restaurant.')});
+s.el('<div class="ph"><img src="img/04-arrivee.png"></div>',{x:540,y:820,fx:'pop',at:M('l\'employé pointe'),out:M('seulement au restaurant.'),z:2});
+s.el('<div class="pill">EN UN GESTE</div>',{x:540,y:250,fx:'slam',at:M('en un geste,'),out:M('seulement au restaurant.')});
+s.el('<div class="ph"><img src="img/03-pas-sur-place.png"></div>',{x:540,y:820,fx:'pop',at:M('seulement au restaurant.'),z:3});
+s.el('<div class="pill b">📍 SEULEMENT SUR PLACE</div>',{x:540,y:250,fx:'slam',at:M('seulement au restaurant.'),out:M('L\'heure vient')});
+s.el('<div class="pill g">🕘 HEURE DU SERVEUR</div>',{x:540,y:250,fx:'slam',at:M('L\'heure vient'),z:4});
+s.el('<div class="pill" style="font-size:36px;background:#fff;color:#0F1A23">pas celle du téléphone</div>',{x:540,y:1420,fx:'pop',at:M('pas du téléphone.'),z:4});
+s=scene(M('À l\'entrée,'),M('Chacun touche'),{bgColor:NUIT,tr:'cut'});
+s.el('<div class="tb"><img src="img/19-borne-equipe.png"></div>',{x:540,y:600,fx:'up',at:M('À l\'entrée,')+.1});
+s.el('<div class="t" style="font-size:76px">LA BORNE<br><span class="o">DE L\'ÉQUIPE</span></div>',{x:540,y:1070,fx:'slam',at:M('la borne de l\'équipe.'),out:M('Je demande')});
+s.el('<div class="chat"><div class="me">Crée un code pour la borne de pointage</div><div class="ai">✳ <b>create_pointage_kiosk_code</b> · code valable 7 jours</div></div>',{x:540,y:1110,fx:'up',at:M('Je demande'),z:3});
+s.el('<div class="code">K7M4P2</div>',{x:540,y:1380,fx:'slam',at:M('crée un code')+.5,z:4});
+s.el('<div class="pill g" style="font-size:54px">✓ PRÊT</div>',{x:540,y:300,fx:'slam',at:M('Et c\'est prêt.'),rot:-4,z:5});
+s=scene(M('Chacun touche'),M('Dans la poche'),{bgColor:NUIT,tr:'cut'});
+s.el('<div class="tb"><img src="img/20-borne-code.png"></div>',{x:540,y:760,fx:'pop',at:M('Chacun touche'),out:M('c\'est noté.')});
+s.el('<div class="tb"><img src="img/21-borne-en-service.png"></div>',{x:540,y:760,fx:'pop',at:M('c\'est noté.'),z:2});
+s.el('<div class="pill">PRÉNOM · CODE · C\'EST NOTÉ</div>',{x:540,y:300,fx:'slam',at:M('Chacun touche')+.2,z:3});
+s=scene(M('Dans la poche'),M('Et moi,'),{bgColor:BLEU,tr:'cut'});
+s.el('<div class="t" style="font-size:84px">DANS LA <span class="o">POCHE</span></div>',{x:540,y:230,fx:'slam',at:M('Dans la poche')});
+[['06-taches',M('tâches,'),290,640,-4],['07-mise-en-place',M('mise en place,'),790,640,4],['09-planning',M('planning,'),290,1240,-4],['10-conges',M('congés.'),790,1240,4]].forEach(([f,m,x,y,r])=>{s.el(`<div class="ph" style="width:400px"><img src="img/${f}.png"></div>`,{x,y,fx:'pop',at:m,rot:r,sc:.9});});
+s=scene(M('Et moi,'),M('Écris POINTAGE'),{bgColor:NUIT,tr:'cut'});
+s.el('<div class="ph"><img src="img/16-responsable-maintenant.png"></div>',{x:540,y:840,fx:'up',at:M('Et moi,')});
+s.el('<div class="pill g">QUI EST LÀ</div>',{x:290,y:260,fx:'slam',at:M('qui est là,')});
+s.el('<div class="pill" style="background:#ff4d4d;color:#fff">EN RETARD</div>',{x:800,y:260,fx:'slam',at:M('qui est en retard.')});
+s=scene(M('Écris POINTAGE'),C.dur+1,{bgColor:BLEU,tr:'cut'});
+s.el('<div class="logo"><img src="img/foodeatup.png"></div>',{x:540,y:420,fx:'slam',at:M('Écris POINTAGE')});
+s.el('<div class="cta"><small>Écris en commentaire</small>POINTAGE</div>',{x:540,y:860,fx:'slam',at:M('Écris POINTAGE')+.3,anim:'pulse'});
+s.img(I+'m-pointage.png',{x:540,y:1290,w:340,fx:'up',at:M('Écris POINTAGE')+.6,anim:'float'});
+s.el('<div class="pill b" style="font-size:32px">ÉPISODE 62/365</div>',{x:540,y:1560,fx:'fade',at:M('Écris POINTAGE')+1.2});
+CAP.show=t=>t<M('Écris POINTAGE');
+thumbAt(M('l\'employé pointe')+.8,'<span style="font-size:96px">Pointer<br><i class="k">en un geste</i></span>');
+render(0);
+</script></body></html>

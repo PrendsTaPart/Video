@@ -1,0 +1,91 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(img/manrope-latin.woff2)}
+*{box-sizing:border-box;margin:0}body{font-family:M;background:#333}
+.f{position:relative;overflow:hidden;color:#fff;margin:20px}
+.nuit{background:radial-gradient(circle at 50% 25%,#1d2b3a,#0F1A23 70%)}.bleu{background:radial-gradient(circle at 50% 30%,#1a7bff,#0066FF 40%,#0047b3)}
+.h{font-weight:800;letter-spacing:-1.5px;line-height:1.02}.o{color:#FFA500}
+.ph{position:absolute;border-radius:56px;background:#0b1118;padding:15px;box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 3px #2a3646}.ph img{width:100%;border-radius:42px;display:block}
+.tb{position:absolute;border-radius:36px;background:#0b1118;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 3px #2a3646}.tb img{width:100%;border-radius:20px;display:block}
+.pill{display:inline-block;font-weight:800;background:#FFA500;color:#0F1A23;border-radius:999px;padding:12px 28px}
+.logo{position:absolute;background:#fff;border-radius:22px;padding:16px 24px}.logo img{display:block}
+.app{display:flex;align-items:center;gap:20px}.app img{border-radius:28px}
+.num{position:absolute;top:50px;right:60px;font-weight:800;font-size:30px;opacity:.7}
+.m{position:absolute}
+</style></head><body>
+
+<div id="carre" class="f nuit" style="width:1080px;height:1080px">
+ <div class="app" style="position:absolute;left:70px;top:70px"><img src="img/icone.png" width="96"><div class="h" style="font-size:46px">FoodEatUp<br>Pointage</div></div>
+ <div class="h" style="position:absolute;left:70px;top:300px;font-size:82px">Votre équipe<br>pointe en<br><span class="o">un geste.</span></div>
+ <div style="position:absolute;left:70px;top:680px;font-size:32px;font-weight:700;line-height:1.5;opacity:.9">✓ Seulement au restaurant<br>✓ L'heure vient du serveur<br>✓ Borne à l'entrée</div>
+ <div class="ph" style="left:660px;top:110px;width:330px;transform:rotate(4deg)"><img src="img/04-arrivee.png"></div>
+ <img class="m" src="img/m-pointage.png" style="left:820px;top:820px;width:200px">
+</div>
+
+<div id="story" class="f bleu" style="width:1080px;height:1920px">
+ <div class="app" style="position:absolute;left:0;right:0;top:120px;justify-content:center"><img src="img/icone.png" width="120"><div class="h" style="font-size:60px">FoodEatUp Pointage</div></div>
+ <div class="h" style="position:absolute;left:0;right:0;top:330px;text-align:center;font-size:96px">Qui est arrivé ?<br><span class="o">Vous le savez.</span></div>
+ <div class="ph" style="left:110px;top:640px;width:420px;transform:rotate(-4deg)"><img src="img/02-aujourdhui.png"></div>
+ <div class="ph" style="left:560px;top:600px;width:420px;transform:rotate(4deg)"><img src="img/16-responsable-maintenant.png"></div>
+ <div style="position:absolute;left:0;right:0;bottom:170px;text-align:center"><span class="pill" style="font-size:46px">Écris POINTAGE en commentaire</span></div>
+ <div style="position:absolute;left:0;right:0;bottom:100px;text-align:center;font-weight:800;font-size:28px;opacity:.85">ÉPISODE 62/365</div>
+</div>
+
+<div id="linkedin" class="f nuit" style="width:1200px;height:627px">
+ <div class="app" style="position:absolute;left:60px;top:50px"><img src="img/icone.png" width="80"><div class="h" style="font-size:38px">FoodEatUp Pointage</div></div>
+ <div class="h" style="position:absolute;left:60px;top:190px;font-size:64px">Le pointage<br>de votre équipe,<br><span class="o">enfin simple.</span></div>
+ <div style="position:absolute;left:60px;top:470px;width:560px;font-size:24px;font-weight:700;opacity:.9">Téléphone · Borne à l'entrée · Vue du responsable</div>
+ <div class="tb" style="left:690px;top:70px;width:460px"><img src="img/19-borne-equipe.png"></div>
+ <div class="ph" style="left:720px;top:230px;width:180px;padding:9px;border-radius:30px"><img src="img/04-arrivee.png" style="border-radius:22px"></div>
+</div>
+
+<!-- carrousel 1080x1350 -->
+<div id="c1" class="f bleu" style="width:1080px;height:1350px">
+ <div class="num">1/6</div>
+ <div class="app" style="position:absolute;left:80px;top:110px"><img src="img/icone.png" width="110"><div class="h" style="font-size:52px">FoodEatUp<br>Pointage</div></div>
+ <div class="h" style="position:absolute;left:80px;top:380px;font-size:104px">Qui est<br>arrivé ?<br><span class="o">Qui est<br>en pause ?</span></div>
+ <img class="m" src="img/m-pointage.png" style="right:60px;bottom:100px;width:420px">
+ <div style="position:absolute;left:80px;bottom:120px;font-size:32px;font-weight:700">Glissez pour voir →</div>
+</div>
+<div id="c2" class="f nuit" style="width:1080px;height:1350px">
+ <div class="num">2/6</div>
+ <div class="h" style="position:absolute;left:80px;top:110px;font-size:74px">On pointe<br><span class="o">en un geste.</span></div>
+ <div style="position:absolute;left:80px;top:330px;font-size:32px;font-weight:700;opacity:.9;line-height:1.45">Sur son téléphone, seulement au restaurant.<br>L'heure vient du serveur.</div>
+ <div class="ph" style="left:120px;top:520px;width:380px;transform:rotate(-3deg)"><img src="img/02-aujourdhui.png"></div>
+ <div class="ph" style="left:580px;top:480px;width:380px;transform:rotate(3deg)"><img src="img/04-arrivee.png"></div>
+</div>
+<div id="c3" class="f nuit" style="width:1080px;height:1350px">
+ <div class="num">3/6</div>
+ <div class="h" style="position:absolute;left:80px;top:110px;font-size:74px">Une tablette<br><span class="o">à l'entrée.</span></div>
+ <div style="position:absolute;left:80px;top:330px;font-size:32px;font-weight:700;opacity:.9;line-height:1.45">Chacun touche son prénom, tape son code.<br>C'est noté.</div>
+ <div class="tb" style="left:60px;top:500px;width:960px"><img src="img/19-borne-equipe.png"></div>
+ <div class="tb" style="left:330px;top:900px;width:690px"><img src="img/20-borne-code.png"></div>
+</div>
+<div id="c4" class="f bleu" style="width:1080px;height:1350px">
+ <div class="num">4/6</div>
+ <div class="h" style="position:absolute;left:80px;top:110px;font-size:74px">Installée par<br><span class="o">votre assistant IA.</span></div>
+ <div style="position:absolute;left:80px;top:360px;width:920px;background:#FAF9F5;border-radius:34px;padding:34px;color:#1f1f1f;font-weight:700;box-shadow:0 20px 60px rgba(0,0,0,.35)">
+  <div style="margin-left:auto;width:max-content;max-width:700px;background:#F0EEE6;border-radius:26px;padding:20px 28px;font-size:40px">Crée un code pour la borne de pointage</div>
+  <div style="font-size:30px;margin-top:26px;color:#333">✳ Code créé, valable 7 jours, à usage unique :</div>
+  <div style="margin-top:22px;text-align:center"><span style="display:inline-block;font-weight:800;font-size:110px;letter-spacing:18px;color:#fff;background:#0066FF;border-radius:30px;padding:10px 30px 10px 48px">K7M4P2</span></div>
+ </div>
+ <div style="position:absolute;left:80px;top:860px;font-size:32px;font-weight:700;line-height:1.45">La tablette tape le code : elle devient la borne.<br>Pas de réglage, pas d'installation compliquée.</div>
+ <img class="m" src="img/m-borne-pointage.png" style="right:70px;bottom:70px;width:300px">
+</div>
+<div id="c5" class="f nuit" style="width:1080px;height:1350px">
+ <div class="num">5/6</div>
+ <div class="h" style="position:absolute;left:80px;top:110px;font-size:74px">Tout est<br><span class="o">dans la poche.</span></div>
+ <div style="position:absolute;left:80px;top:330px;font-size:32px;font-weight:700;opacity:.9">Tâches · Mise en place · Planning · Congés</div>
+ <div class="ph" style="left:40px;top:470px;width:300px;padding:12px;transform:rotate(-4deg)"><img src="img/06-taches.png"></div>
+ <div class="ph" style="left:290px;top:520px;width:300px;padding:12px;transform:rotate(-1deg)"><img src="img/07-mise-en-place.png"></div>
+ <div class="ph" style="left:540px;top:480px;width:300px;padding:12px;transform:rotate(2deg)"><img src="img/09-planning.png"></div>
+ <div class="ph" style="left:780px;top:540px;width:280px;padding:12px;transform:rotate(5deg)"><img src="img/10-conges.png"></div>
+</div>
+<div id="c6" class="f bleu" style="width:1080px;height:1350px">
+ <div class="num">6/6</div>
+ <div class="h" style="position:absolute;left:80px;top:110px;font-size:74px">Et vous, vous voyez<br><span class="o">qui est là.</span></div>
+ <div class="ph" style="left:80px;top:400px;width:400px"><img src="img/16-responsable-maintenant.png"></div>
+ <div style="position:absolute;left:540px;top:470px;width:470px;font-size:34px;font-weight:700;line-height:1.5">Présents, en pause, en retard.<br><br>Les pointages à vérifier.<br><br>Une sortie oubliée ? Vous la corrigez.</div>
+ <div style="position:absolute;left:540px;top:1000px"><span class="pill" style="font-size:38px">Écris POINTAGE</span></div>
+ <div class="logo" style="left:540px;top:1140px"><img src="img/foodeatup.png" width="300"></div>
+</div>
+</body></html>
