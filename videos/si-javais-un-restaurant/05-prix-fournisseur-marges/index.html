@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 5/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=5;const KW=["restaurant", "FoodEatUp", "foodeatup", "coûte", "fiches.", "fiches", "recalculent.", "marge", "seuil", "valide.", "avant"];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"COMBIEN ME COÛTE<br>CE PLAT ?",c:"o",size:84,x:540,y:310,at:'je saurais'}]},
+{at:'Le prix du bœuf',items:[{k:"card",h:"Fournisseur",key:"depense",t:"Bœuf",tag:"3 hausses / an",tc:"o",y:560,at:0},{k:"card",h:"Fournisseur",key:"depense",t:"Pain",tag:"+ en janvier",tc:"o",y:800,at:'Le pain augmente'},{k:"big",text:"FICHES PAS À JOUR",c:"r",size:84,y:1100,at:'Personne ne rouvre',rot:-4}]},
+{at:'Avec FoodEatUp, je change',items:[{k:"card",h:"Dépense · prix fournisseur",key:"depense",t:"Bœuf haché",tag:"16,20 €/kg",tc:"o",s:"avant : 14,90 €/kg",y:520,at:.2},{k:"badge",text:"Une seule fois",c:"b",x:540,y:780,at:'une seule fois.'}]},
+{type:"chain",at:'L\'ingrédient se met',y0:470,steps:[{key:"depense",b:"Prix fournisseur",at:0},{key:"recettes",b:"Ingrédient à jour",at:'L\'ingrédient se met'},{key:"recettes",b:"Fiches recalculées",s:"Toutes, d'un coup",at:'Toutes les fiches'},{key:"caisse-mobile",b:"Food cost et marge",s:"par plat",at:'Le food cost'}]},
+{at:'Trois plats passent',items:[{k:"card",h:"Marge par plat",key:"recettes",t:"Burger maison",tag:"sous le seuil",tc:"r",y:460,at:0},{k:"card",h:"Marge par plat",key:"recettes",t:"Tartare",tag:"sous le seuil",tc:"r",y:660,at:.2},{k:"card",h:"Marge par plat",key:"recettes",t:"Bavette frites",tag:"sous le seuil",tc:"r",y:860,at:.4},{k:"card",h:"Proposition",key:"recettes",t:"Ajuster le prix ou le grammage",tag:"à valider",tc:"o",y:1110,at:'et me propose'}]},
+{at:'C\'est moi qui',items:[{k:"badge",text:"C'est moi qui valide ✓",c:"g",x:540,y:560,at:0},{k:"big",text:"AVANT<br>LE SERVICE",c:"o",size:140,y:880,at:'Et je le sais'}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

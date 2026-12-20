@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 1/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=1;const KW=["restaurant", "FoodEatUp", "foodeatup", "dix", "applications", "boucle", "système", "mots"];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"10 APPLIS ?",c:"o",size:120,x:540,y:300,at:'je n\'aurais pas',rot:-4}]},
+{type:"grid",at:'Une pour la caisse.',tiles:[["Caisse",'Une pour la caisse.'],["Résa",'Une pour les réservations.'],["Hygiène",'Une pour l\'hygiène.'],["Fidélité",'Une pour la fidélité.'],["Stock",'Dix mots de passe,'],["Planning",['Dix mots de passe,',.1]],["Compta",['Dix mots de passe,',.2]],["Promo",['Dix mots de passe,',.3]]],shake:true,stamp:{y:330,text:"10 MOTS DE PASSE",at:'Dix mots de passe,',size:86},items:[{k:"big",text:"AUCUNE NE PARLE<br>AUX AUTRES",c:"r",size:84,y:1300,at:'et aucune qui',z:6}]},
+{at:'Moi, je prendrais',items:[{k:"big",text:"1 SEUL SYSTÈME",c:"o",size:110,y:330,at:.2},{k:"step",key:"menu-digital",b:"Commande à table",s:"Menu digital",y:560,at:'La commande prise',on:'La commande prise',off:'arrive en cuisine.'},{k:"step",key:"kds",b:"Arrive en cuisine",s:"KDS Cuisine",y:750,at:'arrive en cuisine.',on:'arrive en cuisine.',off:'La vente encaissée'},{k:"step",key:"caisse-mobile",b:"Vente encaissée",s:"Caisse mobile",y:940,at:'La vente encaissée',on:'La vente encaissée',off:'Le client fidèle'},{k:"step",key:"fidelite",b:"Nourrit la fidélité",s:"Fidélité",y:1130,at:'nourrit la fidélité.',on:'nourrit la fidélité.',off:'Le client fidèle'},{k:"step",key:"marketing",b:"Le bon message",s:"Marketing",y:1320,at:'Le client fidèle',on:'Le client fidèle'}]},
+{type:"loop",at:'Et tout revient',text:"MÊMES<br>CHIFFRES"},
+{type:"versus",at:'Ce n\'est pas dix',a:"10 OUTILS",b:"1 BOUCLE",bAt:'C\'est une seule boucle.',c:"o"},
+{type:"loop",at:'Ça s\'appelle FoodEatUp.'},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

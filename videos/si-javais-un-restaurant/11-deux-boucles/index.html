@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 11/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=11;const KW=["restaurant", "FoodEatUp", "foodeatup", "deux", "boucles.", "première", "deuxième", "commande,", "trésorerie.", "tunnels.", "base,"];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"2 BOUCLES",c:"o",size:130,x:540,y:300,at:'je le verrais'}]},
+{type:"loop",at:'La première :',keys:["depense","production","haccp","pointage","recettes"],text:"OUVRIR<br>DEMAIN",r:330},
+{type:"loop",at:'La deuxième :',keys:["menu-digital","caisse-mobile","fidelite","marketing","sms"],text:"FAIRE<br>REVENIR",r:330},
+{at:'Elles se croisent',items:[{k:"ring",x:330,y:760,w:500,fx:"fade",at:0},{k:"ring",x:750,y:760,w:500,fx:"fade",at:0},{k:"lbl",text:"Ouvrir demain",x:250,y:440,at:.1},{k:"lbl",text:"Faire revenir",x:830,y:440,at:.1},{k:"badge",text:"La commande",c:"b",x:540,y:640,at:'la commande,'},{k:"badge",text:"La trésorerie",x:540,y:900,at:'et la trésorerie.'}]},
+{at:'Dans un restaurant,',items:[{k:"big",text:"RIEN N'ARRIVE SEUL",c:"o",size:90,y:420,at:'rien n\'arrive'},{k:"card",h:"Effet domino",key:"depense",t:"Un prix bouge",tag:"→ une marge",tc:"o",y:720,at:'Un prix qui'},{k:"card",h:"Effet domino",key:"caisse-mobile",t:"Une vente",tag:"→ un stock",tc:"o",y:960,at:'Une vente vide'}]},
+{type:"grid",at:'Huit logiciels séparés,',tiles:[["Caisse",0],["Stock",.1],["HACCP",.2],["Planning",.3],["Compta",.4],["Résa",.5],["Fidélité",.6],["Promo",.7]],shake:true,stamp:{text:"8 TUNNELS",at:'c\'est huit tunnels.',size:110}},
+{type:"loop",at:'FoodEatUp, c\'est une',text:"1 SEULE<br>BASE"},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

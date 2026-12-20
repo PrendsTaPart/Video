@@ -1,0 +1,87 @@
+1
+00:00:00,300 --> 00:00:01,520
+Si j'avais un restaurant,
+
+2
+00:00:01,520 --> 00:00:02,660
+je ne louerais plus mes clients à
+
+3
+00:00:02,660 --> 00:00:03,030
+une plateforme.
+
+4
+00:00:03,030 --> 00:00:04,920
+Trente pour cent de commission sur chaque
+
+5
+00:00:04,920 --> 00:00:05,570
+commande ?
+
+6
+00:00:05,570 --> 00:00:06,340
+Non merci.
+
+7
+00:00:06,340 --> 00:00:07,680
+Ma carte serait en ligne,
+
+8
+00:00:07,680 --> 00:00:09,120
+mise à jour d'un seul endroit :
+
+9
+00:00:09,120 --> 00:00:10,500
+le plat du jour apparaît sur le
+
+10
+00:00:10,500 --> 00:00:11,020
+site,
+
+11
+00:00:11,020 --> 00:00:11,920
+sur le QR de table,
+
+12
+00:00:11,920 --> 00:00:13,280
+et dans la commande en ligne.
+
+13
+00:00:13,280 --> 00:00:14,780
+La commande arrive en cuisine.
+
+14
+00:00:14,780 --> 00:00:16,160
+Le livreur voit sa tournée,
+
+15
+00:00:16,160 --> 00:00:17,620
+ses courses et ses gains en temps
+
+16
+00:00:17,620 --> 00:00:18,180
+réel.
+
+17
+00:00:18,180 --> 00:00:19,660
+Et le client qui commande chez moi,
+
+18
+00:00:19,660 --> 00:00:20,700
+je sais qui il est.
+
+19
+00:00:20,700 --> 00:00:21,320
+La prochaine fois,
+
+20
+00:00:21,320 --> 00:00:23,160
+c'est la fidélité qui le fait revenir.
+
+21
+00:00:23,160 --> 00:00:24,750
+Toutes les applis sont sur store point
+
+22
+00:00:24,750 --> 00:00:26,140
+foodeatup point fr.

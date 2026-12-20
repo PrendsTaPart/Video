@@ -1,0 +1,83 @@
+1
+00:00:00,300 --> 00:00:01,520
+Si j'avais un restaurant,
+
+2
+00:00:01,520 --> 00:00:02,740
+je saurais ce que me coûte vraiment
+
+3
+00:00:02,740 --> 00:00:03,620
+chaque plat.
+
+4
+00:00:03,620 --> 00:00:04,920
+Le prix du bœuf bouge trois fois
+
+5
+00:00:04,920 --> 00:00:05,620
+dans l'année ?
+
+6
+00:00:05,620 --> 00:00:07,100
+Le pain augmente en janvier ?
+
+7
+00:00:07,100 --> 00:00:08,640
+Personne ne rouvre les fiches.
+
+8
+00:00:08,640 --> 00:00:09,600
+Avec FoodEatUp,
+
+9
+00:00:09,600 --> 00:00:10,840
+je change un prix fournisseur,
+
+10
+00:00:10,840 --> 00:00:11,790
+une seule fois.
+
+11
+00:00:11,790 --> 00:00:13,180
+L'ingrédient se met à jour.
+
+12
+00:00:13,180 --> 00:00:15,360
+Toutes les fiches qui l'utilisent se recalculent.
+
+13
+00:00:15,360 --> 00:00:16,460
+Le food cost bouge,
+
+14
+00:00:16,460 --> 00:00:17,800
+la marge par plat aussi.
+
+15
+00:00:17,800 --> 00:00:19,240
+Trois plats passent sous mon seuil ?
+
+16
+00:00:19,240 --> 00:00:19,760
+Il me le dit,
+
+17
+00:00:19,760 --> 00:00:20,970
+et me propose l'ajustement.
+
+18
+00:00:20,970 --> 00:00:22,280
+C'est moi qui valide.
+
+19
+00:00:22,280 --> 00:00:23,900
+Et je le sais avant le service.
+
+20
+00:00:23,900 --> 00:00:25,450
+Toutes les applis sont sur store point
+
+21
+00:00:25,450 --> 00:00:26,840
+foodeatup point fr.

@@ -1,0 +1,79 @@
+1
+00:00:00,300 --> 00:00:01,520
+Si j'avais un restaurant,
+
+2
+00:00:01,520 --> 00:00:03,080
+je ne retirerais plus jamais un plat
+
+3
+00:00:03,080 --> 00:00:04,440
+de la carte un vendredi soir.
+
+4
+00:00:04,440 --> 00:00:05,850
+Le saumon fini à dix-huit heures,
+
+5
+00:00:05,850 --> 00:00:07,780
+c'est trente couverts qui prennent autre chose.
+
+6
+00:00:07,780 --> 00:00:09,100
+Ou qui ne reviennent pas.
+
+7
+00:00:09,100 --> 00:00:10,100
+Avec FoodEatUp,
+
+8
+00:00:10,100 --> 00:00:11,520
+chaque vente consomme le stock,
+
+9
+00:00:11,520 --> 00:00:12,700
+grâce aux fiches techniques.
+
+10
+00:00:12,700 --> 00:00:13,860
+Il lit l'historique,
+
+11
+00:00:13,860 --> 00:00:15,020
+voit ce qui va manquer ce week-end,
+
+12
+00:00:15,020 --> 00:00:16,900
+et prépare la commande fournisseur.
+
+13
+00:00:16,900 --> 00:00:18,040
+Je valide avant l'envoi.
+
+14
+00:00:18,040 --> 00:00:19,160
+À la réception,
+
+15
+00:00:19,160 --> 00:00:21,060
+le contrôle HACCP se déclenche,
+
+16
+00:00:21,060 --> 00:00:22,480
+et la production se cale sur ce
+
+17
+00:00:22,480 --> 00:00:23,740
+qui s'est vraiment vendu.
+
+18
+00:00:23,740 --> 00:00:25,140
+Fini la rupture du samedi.
+
+19
+00:00:25,140 --> 00:00:26,720
+Toutes les applis sont sur store point
+
+20
+00:00:26,720 --> 00:00:28,100
+foodeatup point fr.

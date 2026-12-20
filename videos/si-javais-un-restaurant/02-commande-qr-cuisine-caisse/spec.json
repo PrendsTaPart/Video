@@ -1,0 +1,21 @@
+{
+"mode": "narr",
+"tail": 3.0,
+"disp": "Si j'avais un restaurant, mes serveurs ne courraient plus après les commandes. Le client scanne le QR code sur sa table. La carte s'ouvre, il commande. Le ticket part direct à l'écran cuisine. Le cuisinier voit quel plat attend depuis trop longtemps. Et le serveur encaisse à table, sur son téléphone. Personne n'a recopié une seule ligne. Menu digital, KDS Cuisine, Caisse mobile. Trois applis, une seule commande, qui circule toute seule. C'est FoodEatUp. Toutes les applis sont sur store point foodeatup point fr.",
+"marks": [
+"mes serveurs",
+"Le client scanne",
+"La carte s'ouvre,",
+"il commande.",
+"Le ticket part",
+"Le cuisinier voit",
+"Et le serveur encaisse",
+"sur son téléphone.",
+"Personne n'a recopié",
+"Menu digital,",
+"KDS Cuisine,",
+"Caisse mobile.",
+"Trois applis,",
+"Toutes les applis"
+]
+}

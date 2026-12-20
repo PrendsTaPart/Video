@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 6/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=6;const KW=["restaurant", "FoodEatUp", "foodeatup", "vendredi", "soir.", "trente", "stock,", "stock", "commande", "valide", "rupture"];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"PLAT RETIRÉ<br>VENDREDI SOIR",c:"r",size:90,x:540,y:310,at:'je ne retirerais'}]},
+{at:'Le saumon fini',items:[{k:"big",text:"18 H",c:"o",size:200,y:450,at:0},{k:"card",h:"Carte du soir",key:"menu-digital",t:"Saumon grillé",tag:"Épuisé",tc:"r",y:720,at:.4},{k:"big",text:"30 COUVERTS<small>qui prennent autre chose</small>",size:110,y:1040,at:'c\'est trente couverts'},{k:"badge",text:"… ou qui ne reviennent pas",c:"r",x:540,y:1300,at:'Ou qui ne'}]},
+{type:"chain",at:'Avec FoodEatUp, chaque',y0:440,steps:[{key:"caisse-mobile",b:"Chaque vente",s:"consomme le stock",at:0},{key:"recettes",b:"Fiches techniques",s:"le bon grammage",at:'grâce aux fiches'},{key:"production",b:"Ce qui va manquer",s:"ce week-end",at:'Il lit l\'historique,'},{key:"depense",b:"Commande fournisseur",s:"préparée",at:'et prépare la'}]},
+{at:'Je valide avant',items:[{k:"badge",text:"Je valide avant l'envoi ✓",c:"g",x:540,y:760,at:0}]},
+{type:"chain",at:'À la réception,',y0:560,steps:[{key:"haccp",b:"Contrôle à la réception",s:"HACCP",at:0},{key:"production",b:"Production calée",s:"sur les ventes réelles",at:'et la production'}]},
+{at:'Fini la rupture',items:[{k:"big",text:"RUPTURE<br>DU SAMEDI",c:"r",size:130,y:760,at:0,strike:.5}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

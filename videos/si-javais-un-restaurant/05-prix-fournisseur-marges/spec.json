@@ -1,0 +1,21 @@
+{
+"mode": "narr",
+"tail": 3.0,
+"disp": "Si j'avais un restaurant, je saurais ce que me coûte vraiment chaque plat. Le prix du bœuf bouge trois fois dans l'année ? Le pain augmente en janvier ? Personne ne rouvre les fiches. Avec FoodEatUp, je change un prix fournisseur, une seule fois. L'ingrédient se met à jour. Toutes les fiches qui l'utilisent se recalculent. Le food cost bouge, la marge par plat aussi. Trois plats passent sous mon seuil ? Il me le dit, et me propose l'ajustement. C'est moi qui valide. Et je le sais avant le service. Toutes les applis sont sur store point foodeatup point fr.",
+"marks": [
+"je saurais",
+"Le prix du bœuf",
+"Le pain augmente",
+"Personne ne rouvre",
+"Avec FoodEatUp, je change",
+"une seule fois.",
+"L'ingrédient se met",
+"Toutes les fiches",
+"Le food cost",
+"Trois plats passent",
+"et me propose",
+"C'est moi qui",
+"Et je le sais",
+"Toutes les applis"
+]
+}

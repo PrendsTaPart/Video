@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 12/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=12;const KW=["restaurant", "FoodEatUp", "foodeatup", "matin", "saumon", "habitués", "accord.", "mesure", "campagne.", "boucle."];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"CE MATIN,<br>C'EST BON ?",c:"o",size:100,x:540,y:310,at:'mes clients sauraient'}]},
+{at:'Il me reste',items:[{k:"card",h:"Stock",key:"production",t:"Saumon · 12 kg",tag:"DLC vendredi",tc:"o",y:500,at:0,anim:"pulse"},{k:"person",x:300,y:1010,w:240,at:'Mes clients qui',shirt:"#007BFF"},{k:"person",x:540,y:1030,w:240,at:['Mes clients qui',.15],shirt:"#FFA500",hair:"#5a3a22"},{k:"person",x:780,y:1010,w:240,at:['Mes clients qui',.3],shirt:"#2ecc71",hair:"#1d1d1d"},{k:"badge",text:"… ne le savent pas",c:"r",x:540,y:1290,at:'ne le savent'}]},
+{at:'Alors je dis',items:[{k:"card",h:"À la voix",key:"marketing",t:"« Préviens les habitués : saumon frais ce midi »",y:620,at:.3}]},
+{type:"chain",at:'Le segment est',y0:500,steps:[{key:"marketing",b:"Segment constitué",s:"amateurs de poisson",at:0},{key:"sms",b:"Message écrit",at:'le message écrit,'},{key:"marketing",b:"Visuel de la maison",at:'le visuel aux'},{key:"marketing",b:"Rien ne part sans moi",s:"je valide",at:'Et rien ne'}]},
+{at:'Ensuite, on mesure',items:[{k:"phone",shot:"marketing-3",x:350,y:800,w:430,at:0},{k:"badge",text:"Envois",c:"b",x:820,y:600,at:'envois,',fx:"right"},{k:"badge",text:"Clics",c:"b",x:820,y:800,at:'clics,',fx:"right"},{k:"badge",text:"Commandes",c:"g",x:820,y:1000,at:'commandes.',fx:"right"}]},
+{at:'Le stock qui',items:[{k:"big",text:"STOCK QUI PRESSE<br>= CAMPAGNE",c:"o",size:96,y:760,at:0}]},
+{type:"loop",at:'Marketing, SMS, stock',keys:["marketing","sms","production","caisse-mobile"],text:"1 SEULE<br>BOUCLE",iw:180},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

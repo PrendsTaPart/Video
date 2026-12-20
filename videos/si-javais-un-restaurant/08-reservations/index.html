@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 8/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=8;const KW=["restaurant", "FoodEatUp", "foodeatup", "téléphone", "service.", "geste.", "couverts", "planning", "carnet.", "soirée.", "parle."];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"LE TÉLÉPHONE<br>EN PLEIN SERVICE",c:"o",size:84,x:540,y:310,at:'le téléphone',anim:"shiver"}]},
+{at:'Une réservation arrive',items:[{k:"phone",shot:"reservations-1",x:380,y:780,w:440,at:0},{k:"chip",key:"reservations",y:290,at:.2},{k:"badge",text:"✓ Confirmée",c:"g",x:820,y:560,at:'je la confirme,',fx:"right"},{k:"badge",text:"✓ Table placée",c:"g",x:820,y:760,at:'je place la',fx:"right"},{k:"badge",text:"✓ Client prévenu",c:"g",x:820,y:960,at:'je préviens le',fx:"right"}]},
+{at:'Combien de couverts',items:[{k:"phone",shot:"reservations-2",y:780,w:460,at:0},{k:"chip",key:"reservations",text:"Ce soir",y:290,at:.2}]},
+{type:"chain",at:'Et le planning',y0:620,steps:[{key:"reservations",b:"Couverts attendus",s:"samedi",at:0},{key:"pointage",b:"Le planning le sait",s:"déjà",at:'sait déjà'}]},
+{type:"versus",at:'La réservation n\'est',a:"UN CARNET",b:"LE DÉBUT<br>DE LA SOIRÉE",bAt:'C\'est le début',c:"o",size:110},
+{type:"loop",at:'Réservations, Pointage,',keys:["reservations","pointage","caisse-mobile"],text:"TOUT SE<br>PARLE",iw:190},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

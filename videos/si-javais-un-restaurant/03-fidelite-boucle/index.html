@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 3/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=3;const KW=["restaurant", "FoodEatUp", "foodeatup", "rachèterais", "points.", "points", "dessert.", "valide.", "revient,", "boucle", "moins"];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"NE PLUS RACHETER<br>SES CLIENTS",c:"o",size:84,x:540,y:310,at:'je ne rachèterais'}]},
+{at:'Chaque client servi',items:[{k:"person",x:540,y:700,w:380,at:0,shirt:"#FFA500",hair:"#5a3a22",anim:"bob"},{k:"badge",text:"Une trace",c:"b",x:540,y:1080,at:'laisserait une trace.'}]},
+{at:'Il paie,',items:[{k:"tab",shot:"fidelite-L6",y:760,at:0},{k:"chip",key:"fidelite",y:380,at:.2},{k:"badge",text:"+ points",c:"g",x:800,y:1100,at:'il gagne ses points.',rot:-5}]},
+{at:'La roue cadeaux',items:[{k:"tab",shot:"fidelite-L5",y:760,at:0,out:'un dessert.'},{k:"tab",shot:"fidelite-L1",y:760,at:'un dessert.'},{k:"badge",text:"Dessert offert",x:540,y:1110,at:['un dessert.',.3]}]},
+{at:'Trois mois sans',items:[{k:"big",text:"3 MOIS<small>sans le voir</small>",c:"o",size:150,y:420,at:0},{k:"card",h:"Fidélité · clients absents",key:"fidelite",t:"Sarah",tag:"94 jours",tc:"o",y:760,at:'et la liste arrive.'},{k:"card",h:"Fidélité · clients absents",key:"fidelite",t:"Karim",tag:"101 jours",tc:"o",y:960,at:['et la liste arrive.',.2]},{k:"card",h:"Fidélité · clients absents",key:"fidelite",t:"Julie",tag:"97 jours",tc:"o",y:1160,at:['et la liste arrive.',.4]}]},
+{at:'Un message part,',items:[{k:"phone",shot:"sms-0",y:780,w:460,at:0},{k:"chip",key:"sms",y:290,at:.2},{k:"badge",text:"Je valide ✓",c:"g",x:540,y:1250,at:'quand je valide.'}]},
+{at:'Il revient,',items:[{k:"person",x:540,y:700,w:380,at:0,shirt:"#FFA500",hair:"#5a3a22",anim:"talk"},{k:"badge",text:"Les points repartent",c:"b",x:540,y:1080,at:'et ses points repartent.'}]},
+{at:'Faire revenir coûte',items:[{k:"big",text:"5 à 7×",c:"o",size:220,y:640,at:0},{k:"big",text:"moins cher<small>que d'acquérir un nouveau client</small>",size:90,y:920,at:'moins cher'}]},
+{type:"loop",at:'Fidélité, Marketing,',keys:["caisse-mobile","fidelite","marketing","sms"],text:"BOUCLE<br>FERMÉE",iw:180},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 9/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=9;const KW=["restaurant", "FoodEatUp", "foodeatup", "louerais", "commission", "merci.", "endroit", "cuisine.", "livreur", "fidélité", "qui"];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"MES CLIENTS<br>EN LOCATION ?",c:"o",size:90,x:540,y:310,at:'je ne louerais'}]},
+{at:'Trente pour cent',items:[{k:"big",text:"30 %<small>de commission</small>",c:"r",size:220,y:640,at:0},{k:"badge",text:"Non merci",c:"g",x:540,y:1040,at:'Non merci.',rot:-5}]},
+{at:'Ma carte serait',items:[{k:"card",h:"Carte · un seul endroit",key:"menu-digital",t:"Plat du jour",tag:"Mis à jour",tc:"g",y:420,at:'le plat du'},{k:"chip",key:"menu-digital",text:"Sur le site",x:540,y:660,at:'sur le site,'},{k:"chip",key:"menu-digital",text:"Sur le QR de table",x:540,y:830,at:'sur le QR'},{k:"chip",key:"livraison",text:"Dans la commande en ligne",x:540,y:1000,at:'et dans la'}]},
+{at:'La commande arrive',items:[{k:"phone",shot:"kds-0",y:800,w:460,at:0},{k:"chip",key:"kds",y:290,at:.2}]},
+{at:'Le livreur voit',items:[{k:"phone",shot:"livraison-1",y:800,w:460,at:0,out:'ses courses'},{k:"phone",shot:"livraison-4",y:800,w:460,at:'ses courses'},{k:"chip",key:"livraison",y:290,at:.2}]},
+{at:'Et le client qui',items:[{k:"person",x:540,y:700,w:340,at:0,shirt:"#2ecc71",hair:"#1d1d1d",anim:"bob"},{k:"card",h:"Commande en direct",key:"livraison",t:"Je sais qui il est",tag:"0 % commission",tc:"g",y:1100,at:'je sais qui'}]},
+{type:"loop",at:'La prochaine fois,',keys:["livraison","kds","fidelite","marketing"],text:"IL<br>REVIENT",iw:180},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

@@ -1,0 +1,91 @@
+1
+00:00:00,300 --> 00:00:01,480
+Si j'avais un restaurant,
+
+2
+00:00:01,480 --> 00:00:02,980
+le téléphone ne me ferait plus lâcher
+
+3
+00:00:02,980 --> 00:00:03,740
+le service.
+
+4
+00:00:03,740 --> 00:00:04,940
+Une réservation arrive :
+
+5
+00:00:04,940 --> 00:00:05,840
+je la confirme,
+
+6
+00:00:05,840 --> 00:00:06,800
+je place la table,
+
+7
+00:00:06,800 --> 00:00:07,640
+je préviens le client,
+
+8
+00:00:07,640 --> 00:00:08,840
+en un geste.
+
+9
+00:00:08,840 --> 00:00:10,060
+Combien de couverts ce soir ?
+
+10
+00:00:10,060 --> 00:00:11,080
+Les réservations,
+
+11
+00:00:11,080 --> 00:00:12,180
+le taux de remplissage,
+
+12
+00:00:12,180 --> 00:00:13,220
+les tables encore libres.
+
+13
+00:00:13,220 --> 00:00:14,700
+Et le planning de samedi sait déjà
+
+14
+00:00:14,700 --> 00:00:16,240
+combien de couverts sont attendus.
+
+15
+00:00:16,240 --> 00:00:17,800
+La réservation n'est pas une ligne dans
+
+16
+00:00:17,800 --> 00:00:18,280
+un carnet.
+
+17
+00:00:18,280 --> 00:00:20,230
+C'est le début de toute la soirée.
+
+18
+00:00:20,230 --> 00:00:20,920
+Réservations,
+
+19
+00:00:20,920 --> 00:00:21,660
+Pointage,
+
+20
+00:00:21,660 --> 00:00:22,500
+Caisse mobile :
+
+21
+00:00:22,500 --> 00:00:23,050
+tout se parle.
+
+22
+00:00:23,050 --> 00:00:24,710
+Toutes les applis sont sur store point
+
+23
+00:00:24,710 --> 00:00:26,080
+foodeatup point fr.

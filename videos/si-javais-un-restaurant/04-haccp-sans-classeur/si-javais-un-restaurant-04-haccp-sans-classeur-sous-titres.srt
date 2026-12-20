@@ -1,0 +1,95 @@
+1
+00:00:00,300 --> 00:00:01,560
+Si j'avais un restaurant,
+
+2
+00:00:01,560 --> 00:00:03,400
+je ne chercherais plus jamais le classeur
+
+3
+00:00:03,400 --> 00:00:04,580
+HACCP.
+
+4
+00:00:04,580 --> 00:00:05,940
+Le contrôleur pousse la porte un mardi
+
+5
+00:00:05,940 --> 00:00:06,600
+matin ?
+
+6
+00:00:06,600 --> 00:00:07,460
+Pas de panique.
+
+7
+00:00:07,460 --> 00:00:08,040
+Frigo un,
+
+8
+00:00:08,040 --> 00:00:08,920
+trois degrés :
+
+9
+00:00:08,920 --> 00:00:10,060
+je le dis à voix haute,
+
+10
+00:00:10,060 --> 00:00:10,620
+les mains prises.
+
+11
+00:00:10,620 --> 00:00:11,960
+C'est enregistré,
+
+12
+00:00:11,960 --> 00:00:12,780
+horodaté,
+
+13
+00:00:12,780 --> 00:00:13,780
+rattaché au frigo.
+
+14
+00:00:13,780 --> 00:00:15,110
+Si une valeur sort des limites,
+
+15
+00:00:15,110 --> 00:00:16,500
+l'alerte arrive tout de suite,
+
+16
+00:00:16,500 --> 00:00:17,680
+avec l'action à faire.
+
+17
+00:00:17,680 --> 00:00:19,660
+Les étiquettes DLC s'impriment.
+
+18
+00:00:19,660 --> 00:00:21,100
+Le nettoyage est coché.
+
+19
+00:00:21,100 --> 00:00:22,780
+Et le dossier se construit tout seul,
+
+20
+00:00:22,780 --> 00:00:23,600
+chaque jour.
+
+21
+00:00:23,600 --> 00:00:25,230
+Les autres boucles coûtent de la marge.
+
+22
+00:00:25,230 --> 00:00:27,100
+Celle-ci peut coûter la fermeture.
+
+23
+00:00:27,100 --> 00:00:28,640
+Toutes les applis sont sur store point
+
+24
+00:00:28,640 --> 00:00:30,020
+foodeatup point fr.

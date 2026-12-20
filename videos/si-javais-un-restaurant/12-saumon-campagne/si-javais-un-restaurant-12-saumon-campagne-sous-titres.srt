@@ -1,0 +1,103 @@
+1
+00:00:00,300 --> 00:00:01,480
+Si j'avais un restaurant,
+
+2
+00:00:01,480 --> 00:00:03,020
+mes clients sauraient le matin même ce
+
+3
+00:00:03,020 --> 00:00:03,760
+qu'il y a de bon.
+
+4
+00:00:03,760 --> 00:00:05,360
+Il me reste douze kilos de saumon,
+
+5
+00:00:05,360 --> 00:00:06,680
+date limite vendredi.
+
+6
+00:00:06,680 --> 00:00:08,160
+Mes clients qui adorent le poisson ne
+
+7
+00:00:08,160 --> 00:00:08,880
+le savent pas.
+
+8
+00:00:08,880 --> 00:00:09,700
+Alors je dis :
+
+9
+00:00:09,700 --> 00:00:11,200
+préviens les habitués qu'on a du saumon
+
+10
+00:00:11,200 --> 00:00:12,080
+frais ce midi.
+
+11
+00:00:12,080 --> 00:00:13,380
+Le segment est constitué,
+
+12
+00:00:13,380 --> 00:00:14,480
+le message écrit,
+
+13
+00:00:14,480 --> 00:00:16,260
+le visuel aux couleurs de la maison.
+
+14
+00:00:16,260 --> 00:00:17,900
+Et rien ne part sans mon accord.
+
+15
+00:00:17,900 --> 00:00:18,200
+Ensuite,
+
+16
+00:00:18,200 --> 00:00:19,490
+on mesure :
+
+17
+00:00:19,490 --> 00:00:19,970
+envois,
+
+18
+00:00:19,970 --> 00:00:20,460
+clics,
+
+19
+00:00:20,460 --> 00:00:20,940
+commandes.
+
+20
+00:00:20,940 --> 00:00:22,900
+Le stock qui presse devient une campagne.
+
+21
+00:00:22,900 --> 00:00:23,720
+Marketing,
+
+22
+00:00:23,720 --> 00:00:24,440
+SMS,
+
+23
+00:00:24,440 --> 00:00:25,040
+stock :
+
+24
+00:00:25,040 --> 00:00:25,880
+une seule boucle.
+
+25
+00:00:25,880 --> 00:00:27,460
+Toutes les applis sont sur store point
+
+26
+00:00:27,460 --> 00:00:28,860
+foodeatup point fr.

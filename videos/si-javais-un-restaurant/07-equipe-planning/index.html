@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 7/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=7;const KW=["restaurant", "FoodEatUp", "foodeatup", "samedi", "mardi.", "pointe", "planning", "trou,", "renfort,", "valide,", "réelle."];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"3 EN SALLE ?",c:"o",size:120,x:540,y:300,at:'je ne serais'}]},
+{at:'Le mardi, douze',items:[{k:"big",text:"MARDI<small>12 couverts</small>",size:140,y:500,at:0},{k:"big",text:"SAMEDI<small>60 couverts</small>",c:"o",size:140,y:860,at:'Le samedi, soixante.'},{k:"badge",text:"Même équipe ?",c:"r",x:540,y:1180,at:'Et on fait',rot:-4}]},
+{at:'Avec FoodEatUp, l\'équipe',items:[{k:"phone",shot:"pointage-1",y:780,w:460,at:0},{k:"chip",key:"pointage",y:290,at:.2},{k:"badge",text:"Heures calculées",c:"g",x:540,y:1280,at:'et les heures'}]},
+{type:"chain",at:'Le planning croise',y0:520,steps:[{key:"pointage",b:"Pointages réels",at:'les pointages réels,'},{key:"pointage",b:"Contrats",at:'les contrats,'},{key:"reservations",b:"Réservations prises",at:'et les réservations'}]},
+{at:'Soixante couverts attendus,',items:[{k:"card",h:"Samedi soir",key:"reservations",t:"60 couverts attendus",tag:"Cuisine : 2",tc:"r",y:480,at:0},{k:"card",h:"Planning",key:"pointage",t:"Renfort 18 h – 23 h",tag:"proposé",tc:"o",y:720,at:'propose un renfort,'},{k:"card",h:"Planning",key:"pointage",t:"Coût du renfort",tag:"affiché",tc:"g",y:960,at:'et montre ce'},{k:"badge",text:"Je valide… ou pas",c:"g",x:540,y:1220,at:'Je valide,'}]},
+{at:'Un planning fait',items:[{k:"big",text:"10 MIN<small>sur l'activité réelle</small>",c:"o",size:200,y:760,at:0}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

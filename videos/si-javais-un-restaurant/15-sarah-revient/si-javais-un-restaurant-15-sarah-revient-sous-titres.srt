@@ -1,0 +1,91 @@
+1
+00:00:00,300 --> 00:00:01,540
+Si j'avais un restaurant,
+
+2
+00:00:01,540 --> 00:00:03,560
+je suivrais chaque client du premier repas
+
+3
+00:00:03,560 --> 00:00:04,640
+au dixième.
+
+4
+00:00:04,640 --> 00:00:05,320
+Mardi,
+
+5
+00:00:05,320 --> 00:00:06,580
+Sarah réserve en ligne.
+
+6
+00:00:06,580 --> 00:00:07,920
+Elle scanne le QR de sa table,
+
+7
+00:00:07,920 --> 00:00:09,020
+et commande.
+
+8
+00:00:09,020 --> 00:00:09,740
+En cuisine,
+
+9
+00:00:09,740 --> 00:00:11,180
+le ticket arrive tout seul.
+
+10
+00:00:11,180 --> 00:00:11,860
+Elle paie à table,
+
+11
+00:00:11,860 --> 00:00:13,020
+et gagne ses points.
+
+12
+00:00:13,020 --> 00:00:13,940
+Un mois plus tard,
+
+13
+00:00:13,940 --> 00:00:14,860
+elle n'est pas revenue ?
+
+14
+00:00:14,860 --> 00:00:16,280
+Je demande qui n'est pas revenu,
+
+15
+00:00:16,280 --> 00:00:17,240
+son nom sort.
+
+16
+00:00:17,240 --> 00:00:18,320
+Je valide une offre.
+
+17
+00:00:18,320 --> 00:00:19,000
+Elle revient,
+
+18
+00:00:19,000 --> 00:00:19,940
+avec deux amis.
+
+19
+00:00:19,940 --> 00:00:21,880
+Sarah n'a vu qu'un restaurant fluide.
+
+20
+00:00:21,880 --> 00:00:22,160
+Moi,
+
+21
+00:00:22,160 --> 00:00:23,960
+j'ai vu huit applis qui se parlent.
+
+22
+00:00:23,960 --> 00:00:25,540
+Toutes les applis sont sur store point
+
+23
+00:00:25,540 --> 00:00:26,940
+foodeatup point fr.

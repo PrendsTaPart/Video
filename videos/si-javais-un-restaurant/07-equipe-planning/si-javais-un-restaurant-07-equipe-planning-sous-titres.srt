@@ -1,0 +1,99 @@
+1
+00:00:00,300 --> 00:00:01,500
+Si j'avais un restaurant,
+
+2
+00:00:01,500 --> 00:00:02,720
+je ne serais plus trois en salle
+
+3
+00:00:02,720 --> 00:00:04,160
+le samedi comme le mardi.
+
+4
+00:00:04,160 --> 00:00:04,660
+Le mardi,
+
+5
+00:00:04,660 --> 00:00:05,740
+douze couverts.
+
+6
+00:00:05,740 --> 00:00:06,500
+Le samedi,
+
+7
+00:00:06,500 --> 00:00:07,160
+soixante.
+
+8
+00:00:07,160 --> 00:00:08,400
+Et on fait comme d'habitude.
+
+9
+00:00:08,400 --> 00:00:09,240
+Avec FoodEatUp,
+
+10
+00:00:09,240 --> 00:00:10,560
+l'équipe pointe en un geste,
+
+11
+00:00:10,560 --> 00:00:12,180
+et les heures se calculent seules.
+
+12
+00:00:12,180 --> 00:00:14,060
+Le planning croise les pointages réels,
+
+13
+00:00:14,060 --> 00:00:14,560
+les contrats,
+
+14
+00:00:14,560 --> 00:00:15,960
+et les réservations déjà prises.
+
+15
+00:00:15,960 --> 00:00:17,140
+Soixante couverts attendus,
+
+16
+00:00:17,140 --> 00:00:18,370
+deux personnes en cuisine ?
+
+17
+00:00:18,370 --> 00:00:19,370
+Il voit le trou,
+
+18
+00:00:19,370 --> 00:00:20,120
+propose un renfort,
+
+19
+00:00:20,120 --> 00:00:21,580
+et montre ce qu'il coûte.
+
+20
+00:00:21,580 --> 00:00:22,100
+Je valide,
+
+21
+00:00:22,100 --> 00:00:22,900
+ou pas.
+
+22
+00:00:22,900 --> 00:00:24,480
+Un planning fait en dix minutes,
+
+23
+00:00:24,480 --> 00:00:25,740
+sur l'activité réelle.
+
+24
+00:00:25,740 --> 00:00:27,160
+Toutes les applis sont sur store point
+
+25
+00:00:27,160 --> 00:00:28,480
+foodeatup point fr.

@@ -1,0 +1,87 @@
+1
+00:00:00,300 --> 00:00:01,580
+Si j'avais un restaurant,
+
+2
+00:00:01,580 --> 00:00:02,900
+je ne rachèterais plus mes clients à
+
+3
+00:00:02,900 --> 00:00:03,460
+chaque fois.
+
+4
+00:00:03,460 --> 00:00:05,440
+Chaque client servi laisserait une trace.
+
+5
+00:00:05,440 --> 00:00:06,160
+Il paie,
+
+6
+00:00:06,160 --> 00:00:07,100
+il gagne ses points.
+
+7
+00:00:07,100 --> 00:00:08,490
+La roue cadeaux lui offre un dessert.
+
+8
+00:00:08,490 --> 00:00:09,800
+Trois mois sans le voir ?
+
+9
+00:00:09,800 --> 00:00:11,080
+Je demande qui n'est pas revenu,
+
+10
+00:00:11,080 --> 00:00:12,140
+et la liste arrive.
+
+11
+00:00:12,140 --> 00:00:13,120
+Un message part,
+
+12
+00:00:13,120 --> 00:00:14,400
+mais seulement quand je valide.
+
+13
+00:00:14,400 --> 00:00:15,220
+Il revient,
+
+14
+00:00:15,220 --> 00:00:16,240
+et ses points repartent.
+
+15
+00:00:16,240 --> 00:00:17,960
+Faire revenir coûte cinq à sept fois
+
+16
+00:00:17,960 --> 00:00:19,280
+moins cher qu'acquérir.
+
+17
+00:00:19,280 --> 00:00:19,920
+Fidélité,
+
+18
+00:00:19,920 --> 00:00:20,540
+Marketing,
+
+19
+00:00:20,540 --> 00:00:21,920
+FoodEatUp SMS :
+
+20
+00:00:21,920 --> 00:00:23,300
+une boucle qui se referme.
+
+21
+00:00:23,300 --> 00:00:24,790
+Toutes les applis sont sur store point
+
+22
+00:00:24,790 --> 00:00:26,160
+foodeatup point fr.

@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 2/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=2;const KW=["restaurant", "FoodEatUp", "foodeatup", "QR", "cuisine,", "cuisine", "table,", "commande,", "commande", "toute"];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"PLUS DE COURSE",c:"o",size:110,x:540,y:300,at:'mes serveurs',rot:-4}]},
+{at:'Le client scanne',items:[{k:"qr",x:540,y:780,w:560,at:0},{k:"chip",key:"menu-digital",x:540,y:330,at:.3}]},
+{at:'La carte s\'ouvre,',items:[{k:"tab",shot:"menu-digital-L5",y:760,at:0,out:'il commande.'},{k:"tab",shot:"menu-digital-L2",y:760,at:'il commande.'},{k:"chip",key:"menu-digital",y:380,at:.2}]},
+{at:'Le ticket part',items:[{k:"phone",shot:"kds-0",x:540,y:820,w:470,at:0},{k:"chip",key:"kds",y:300,at:.2},{k:"card",h:"KDS Cuisine",key:"kds",t:"Table 7",tag:"En attente",tc:"r",s:"attend depuis trop longtemps",x:540,y:1180,at:'Le cuisinier voit',anim:"pulse"}]},
+{at:'Et le serveur encaisse',items:[{k:"phone",shot:"caisse-mobile-6",y:820,w:470,at:0},{k:"chip",key:"caisse-mobile",y:300,at:.2},{k:"badge",text:"Encaissé à table ✓",c:"g",x:540,y:1240,at:'sur son téléphone.'}]},
+{at:'Personne n\'a recopié',items:[{k:"big",text:"0 LIGNE<br>RECOPIÉE",c:"b",size:140,y:780,at:.1}]},
+{type:"chain",at:'Menu digital,',y0:520,steps:[{key:"menu-digital",b:"Le client commande",at:'Menu digital,'},{key:"kds",b:"La cuisine prépare",at:'KDS Cuisine,'},{key:"caisse-mobile",b:"Le serveur encaisse",at:'Caisse mobile.'}]},
+{type:"loop",at:'Trois applis,',keys:["menu-digital","kds","caisse-mobile"],text:"1 SEULE<br>COMMANDE",iw:190},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

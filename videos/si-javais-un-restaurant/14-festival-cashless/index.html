@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 14/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=14;const KW=["restaurant", "FoodEatUp", "foodeatup", "festivals.", "jetons.", "borne.", "téléphone.", "payé.", "serveur", "festival."];
+const SPEC=[
+{type:"hook",at:0,sign:"FESTIVAL",items:[{k:"big",text:"+ LES FESTIVALS",c:"o",size:110,x:540,y:300,at:'je ferais aussi'}]},
+{at:'Et là, plus',items:[{k:"big",text:"LA QUEUE<br>AUX JETONS",c:"r",size:130,y:760,at:0,strike:'aux jetons.'}]},
+{at:'Le festivalier recharge',items:[{k:"phone",shot:"live-borne-1",y:800,w:460,at:0},{k:"chip",key:"live-borne",y:290,at:.2}]},
+{at:'Son portefeuille cashless',items:[{k:"phone",shot:"live-clients-3",y:800,w:460,at:0},{k:"chip",key:"live-clients",y:290,at:.2}]},
+{at:'Au bar, il',items:[{k:"phone",shot:"live-clients-4",y:800,w:460,at:0},{k:"badge",text:"Payé ✓",c:"g",x:800,y:1180,at:'et c\'est payé.',rot:-6}]},
+{at:'Pas de monnaie,',items:[{k:"big",text:"MONNAIE",c:"r",size:130,y:560,at:0,strike:.4},{k:"big",text:"JETONS PERDUS",c:"r",size:110,y:860,at:'pas de jetons',strike:['pas de jetons',.4]}]},
+{at:'Et chaque euro',items:[{k:"card",h:"Serveur FoodEatUp",key:"live-clients",t:"Chaque euro enregistré",tag:"sécurisé",tc:"g",y:620,at:0},{k:"badge",text:"Jamais seulement dans le téléphone",c:"b",x:540,y:900,at:'jamais seulement'}]},
+{at:'Live Clients pour',items:[{k:"chip",key:"live-clients",text:"Live Clients · portefeuille",x:540,y:620,at:0},{k:"chip",key:"live-borne",text:"Live Borne · recharge",x:540,y:860,at:'Live Borne pour'}]},
+{type:"loop",at:'Le même système',keys:["live-clients","live-borne","caisse-mobile","kds"],text:"MÊME<br>SYSTÈME",iw:180},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

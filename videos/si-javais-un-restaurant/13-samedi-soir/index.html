@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 13/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=13;const KW=["restaurant", "FoodEatUp", "foodeatup", "samedi", "guerre.", "seul", "système.", "Dix-neuf"];
+const SPEC=[
+{type:"hook",at:0,sign:"SAMEDI SOIR",items:[{k:"big",text:"PLUS LA GUERRE",c:"o",size:110,x:540,y:300,at:'le samedi soir'}]},
+{at:'Dix-neuf heures.',items:[{k:"big",text:"19:00",c:"o",size:260,y:760,at:0}]},
+{type:"chain",at:'Les réservations sont',y0:330,steps:[{key:"reservations",b:"Réservations confirmées",at:0},{key:"menu-digital",b:"Commande au QR code",at:'Les tables commandent'},{key:"kds",b:"Tickets en cuisine",s:"dans l'ordre",at:'Les tickets tombent'},{key:"caisse-mobile",b:"Encaissé à table",at:'Le serveur encaisse'},{key:"fidelite",b:"Points crédités",at:'La fidélité crédite'},{key:"haccp",b:"Températures à la voix",at:'Les relevés de'}]},
+{at:'Et à minuit,',items:[{k:"big",text:"00:00",c:"b",size:220,y:560,at:0},{k:"badge",text:"✓ Z fait",c:"g",x:540,y:860,at:'le Z est'},{k:"badge",text:"✓ Compta à jour",c:"g",x:540,y:1060,at:'la compta est'}]},
+{at:'Une soirée, dix',items:[{k:"big",text:"1 SOIRÉE",size:130,y:460,at:0},{k:"big",text:"10 MÉTIERS",c:"b",size:130,y:720,at:'dix métiers,'},{k:"big",text:"1 SYSTÈME",c:"o",size:130,y:980,at:'un seul système.'}]},
+{type:"loop",at:'C\'est ça, FoodEatUp.'},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 15/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=15;const KW=["restaurant", "FoodEatUp", "foodeatup", "Sarah", "dixième.", "points.", "revient,", "fluide.", "huit", "parlent."];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"DU 1<sup>er</sup> AU 10<sup>e</sup> REPAS",c:"o",size:84,x:540,y:300,at:'je suivrais chaque'}]},
+{at:'Mardi, Sarah réserve',items:[{k:"person",x:300,y:760,w:330,at:0,shirt:"#FFA500",hair:"#5a3a22",anim:"bob"},{k:"lbl",text:"Sarah",x:300,y:1000,at:.2},{k:"phone",shot:"reservations-1",x:760,y:780,w:380,at:'réserve en ligne.'}]},
+{at:'Elle scanne le',items:[{k:"tab",shot:"menu-digital-L5",y:760,at:0,out:'et commande.'},{k:"tab",shot:"menu-digital-L2",y:760,at:'et commande.'},{k:"chip",key:"menu-digital",y:380,at:.2}]},
+{at:'En cuisine, le',items:[{k:"phone",shot:"kds-0",y:800,w:460,at:0},{k:"chip",key:"kds",y:290,at:.2}]},
+{at:'Elle paie à',items:[{k:"tab",shot:"menu-digital-L6",y:760,at:0,out:'et gagne ses'},{k:"tab",shot:"fidelite-L6",y:760,at:'et gagne ses'},{k:"badge",text:"+ points",c:"g",x:800,y:1110,at:['et gagne ses',.3],rot:-5}]},
+{at:'Un mois plus',items:[{k:"big",text:"1 MOIS<small>plus tard</small>",c:"o",size:180,y:460,at:0},{k:"card",h:"Fidélité · clients absents",key:"fidelite",t:"Sarah",tag:"32 jours",tc:"o",y:840,at:'son nom sort.'}]},
+{at:'Je valide une',items:[{k:"phone",shot:"sms-0",y:780,w:440,at:0},{k:"badge",text:"Offre validée ✓",c:"g",x:540,y:1270,at:.3}]},
+{at:'Elle revient, avec',items:[{k:"person",x:540,y:760,w:330,at:0,shirt:"#FFA500",hair:"#5a3a22",anim:"bob"},{k:"person",x:260,y:800,w:280,at:'deux amis.',shirt:"#007BFF"},{k:"person",x:820,y:800,w:280,at:['deux amis.',.15],shirt:"#2ecc71",hair:"#1d1d1d"},{k:"badge",text:"+ 2 nouveaux clients",c:"b",x:540,y:1120,at:['deux amis.',.4]}]},
+{at:'Sarah n\'a vu',items:[{k:"person",x:540,y:700,w:330,at:0,shirt:"#FFA500",hair:"#5a3a22",anim:"bob"},{k:"lbl",text:"Un restaurant fluide",x:540,y:960,at:'qu\'un restaurant fluide.'}]},
+{type:"loop",at:'Moi, j\'ai vu',text:"8 APPLIS<br>QUI SE<br>PARLENT"},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

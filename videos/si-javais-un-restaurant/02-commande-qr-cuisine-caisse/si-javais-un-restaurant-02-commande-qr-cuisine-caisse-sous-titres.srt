@@ -1,0 +1,87 @@
+1
+00:00:00,300 --> 00:00:01,560
+Si j'avais un restaurant,
+
+2
+00:00:01,560 --> 00:00:02,980
+mes serveurs ne courraient plus après les
+
+3
+00:00:02,980 --> 00:00:03,620
+commandes.
+
+4
+00:00:03,620 --> 00:00:05,020
+Le client scanne le QR code sur
+
+5
+00:00:05,020 --> 00:00:05,720
+sa table.
+
+6
+00:00:05,720 --> 00:00:06,680
+La carte s'ouvre,
+
+7
+00:00:06,680 --> 00:00:07,380
+il commande.
+
+8
+00:00:07,380 --> 00:00:09,440
+Le ticket part direct à l'écran cuisine.
+
+9
+00:00:09,440 --> 00:00:11,100
+Le cuisinier voit quel plat attend depuis
+
+10
+00:00:11,100 --> 00:00:11,900
+trop longtemps.
+
+11
+00:00:11,900 --> 00:00:13,360
+Et le serveur encaisse à table,
+
+12
+00:00:13,360 --> 00:00:14,500
+sur son téléphone.
+
+13
+00:00:14,500 --> 00:00:16,520
+Personne n'a recopié une seule ligne.
+
+14
+00:00:16,520 --> 00:00:17,560
+Menu digital,
+
+15
+00:00:17,560 --> 00:00:18,410
+KDS Cuisine,
+
+16
+00:00:18,410 --> 00:00:19,480
+Caisse mobile.
+
+17
+00:00:19,480 --> 00:00:20,320
+Trois applis,
+
+18
+00:00:20,320 --> 00:00:21,280
+une seule commande,
+
+19
+00:00:21,280 --> 00:00:22,460
+qui circule toute seule.
+
+20
+00:00:22,460 --> 00:00:23,500
+C'est FoodEatUp.
+
+21
+00:00:23,500 --> 00:00:25,010
+Toutes les applis sont sur store point
+
+22
+00:00:25,010 --> 00:00:26,400
+foodeatup point fr.

@@ -1,0 +1,79 @@
+1
+00:00:00,300 --> 00:00:01,480
+Si j'avais un restaurant,
+
+2
+00:00:01,480 --> 00:00:02,900
+je ferais aussi les festivals.
+
+3
+00:00:02,900 --> 00:00:03,400
+Et là,
+
+4
+00:00:03,400 --> 00:00:04,980
+plus jamais la queue aux jetons.
+
+5
+00:00:04,980 --> 00:00:06,800
+Le festivalier recharge à la borne.
+
+6
+00:00:06,800 --> 00:00:08,960
+Son portefeuille cashless est dans son téléphone.
+
+7
+00:00:08,960 --> 00:00:09,460
+Au bar,
+
+8
+00:00:09,460 --> 00:00:10,500
+il montre son QR code,
+
+9
+00:00:10,500 --> 00:00:11,500
+et c'est payé.
+
+10
+00:00:11,500 --> 00:00:12,240
+Pas de monnaie,
+
+11
+00:00:12,240 --> 00:00:13,280
+pas de jetons perdus.
+
+12
+00:00:13,280 --> 00:00:14,780
+Et chaque euro est enregistré sur le
+
+13
+00:00:14,780 --> 00:00:15,900
+serveur FoodEatUp,
+
+14
+00:00:15,900 --> 00:00:17,520
+jamais seulement dans le téléphone.
+
+15
+00:00:17,520 --> 00:00:18,900
+Live Clients pour le portefeuille,
+
+16
+00:00:18,900 --> 00:00:20,660
+Live Borne pour la recharge.
+
+17
+00:00:20,660 --> 00:00:22,140
+Le même système qu'au restaurant,
+
+18
+00:00:22,140 --> 00:00:22,900
+en version festival.
+
+19
+00:00:22,900 --> 00:00:24,720
+Toutes les applis sont sur store point
+
+20
+00:00:24,720 --> 00:00:26,100
+foodeatup point fr.

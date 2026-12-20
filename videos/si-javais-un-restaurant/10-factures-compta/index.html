@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 10/15</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=10;const KW=["restaurant", "FoodEatUp", "foodeatup", "semaines", "photographie,", "compta", "Z.", "stock", "cuisine", "combien", "jour,"];
+const SPEC=[
+{type:"hook",at:0,items:[{k:"big",text:"6 SEMAINES<br>D'ATTENTE ?",c:"o",size:100,x:540,y:310,at:'je n\'attendrais'}]},
+{at:'Chaque facture fournisseur,',items:[{k:"phone",shot:"depense-0",y:800,w:460,at:0,out:'et la compta'},{k:"phone",shot:"depense-1",y:800,w:460,at:'et la compta'},{k:"chip",key:"depense",y:290,at:.2}]},
+{at:'Le soir, je',items:[{k:"card",h:"À la voix",key:"caisse-mobile",t:"« Fais le Z »",y:440,at:'fais le Z.'},{k:"badge",text:"✓ Caisse clôturée",c:"g",x:540,y:700,at:'La caisse est',fx:"left"},{k:"badge",text:"✓ Rapport prêt",c:"g",x:540,y:900,at:'le rapport est',fx:"left"},{k:"badge",text:"✓ Écart calculé",c:"g",x:540,y:1100,at:'l\'écart calculé.',fx:"left"}]},
+{type:"chain",at:'Et le stock',y0:560,steps:[{key:"production",b:"Stock déjà à jour",at:0},{key:"kds",b:"Chaque vente passe en cuisine",at:'parce que chaque'},{key:"caisse-mobile",b:"… avant la caisse",at:'avant la caisse.'}]},
+{at:'J\'ai fait combien',items:[{k:"card",h:"Cette semaine",key:"caisse-mobile",t:"Chiffre d'affaires",tag:"✓",tc:"g",y:440,at:'Chiffre d\'affaires,'},{k:"card",h:"Cette semaine",key:"caisse-mobile",t:"Ticket moyen",tag:"✓",tc:"g",y:640,at:'ticket moyen,'},{k:"card",h:"Cette semaine",key:"reservations",t:"Couverts",tag:"✓",tc:"g",y:840,at:'couverts, marge.'},{k:"card",h:"Cette semaine",key:"recettes",t:"Marge",tag:"✓",tc:"g",y:1040,at:'marge.'}]},
+{at:'Le chiffre du',items:[{k:"big",text:"LE CHIFFRE DU JOUR<small>avant d'éteindre la lumière</small>",c:"o",size:100,y:760,at:0}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>
