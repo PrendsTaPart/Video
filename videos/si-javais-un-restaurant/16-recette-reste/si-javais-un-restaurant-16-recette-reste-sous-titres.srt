@@ -1,0 +1,95 @@
+1
+00:00:00,300 --> 00:00:01,520
+Si j'avais un restaurant,
+
+2
+00:00:01,520 --> 00:00:03,340
+ma recette ne partirait jamais avec mon
+
+3
+00:00:03,340 --> 00:00:03,770
+chef.
+
+4
+00:00:03,770 --> 00:00:04,620
+Chez Lina,
+
+5
+00:00:04,620 --> 00:00:05,190
+la blanquette,
+
+6
+00:00:05,190 --> 00:00:06,220
+c'est Malik.
+
+7
+00:00:06,220 --> 00:00:06,920
+Un jour,
+
+8
+00:00:06,920 --> 00:00:07,840
+Malik part.
+
+9
+00:00:07,840 --> 00:00:09,320
+Et la recette part avec lui.
+
+10
+00:00:09,320 --> 00:00:10,380
+Sauf que chez Lina,
+
+11
+00:00:10,380 --> 00:00:11,780
+la recette est dans Recettes.
+
+12
+00:00:11,780 --> 00:00:12,700
+Chaque étape,
+
+13
+00:00:12,700 --> 00:00:13,380
+pas à pas.
+
+14
+00:00:13,380 --> 00:00:14,300
+Les quantités,
+
+15
+00:00:14,300 --> 00:00:14,940
+le temps,
+
+16
+00:00:14,940 --> 00:00:15,740
+le geste.
+
+17
+00:00:15,740 --> 00:00:17,000
+Et l'appli la lit à voix haute,
+
+18
+00:00:17,000 --> 00:00:18,300
+pendant que les mains travaillent.
+
+19
+00:00:18,300 --> 00:00:19,900
+Le nouveau commis la réussit dès le
+
+20
+00:00:19,900 --> 00:00:20,880
+premier service.
+
+21
+00:00:20,880 --> 00:00:21,860
+Le goût reste.
+
+22
+00:00:21,860 --> 00:00:23,060
+Même quand l'équipe change.
+
+23
+00:00:23,060 --> 00:00:24,510
+Toutes les applis sont sur store point
+
+24
+00:00:24,510 --> 00:00:25,840
+foodeatup point fr.

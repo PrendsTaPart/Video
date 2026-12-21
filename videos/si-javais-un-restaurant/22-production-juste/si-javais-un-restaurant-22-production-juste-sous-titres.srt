@@ -1,0 +1,83 @@
+1
+00:00:00,300 --> 00:00:01,540
+Si j'avais un restaurant,
+
+2
+00:00:01,540 --> 00:00:03,020
+je ne jetterais plus des bacs entiers
+
+3
+00:00:03,020 --> 00:00:03,660
+le soir.
+
+4
+00:00:03,660 --> 00:00:04,780
+Trop de purée lundi,
+
+5
+00:00:04,780 --> 00:00:06,120
+pas assez de sauce samedi.
+
+6
+00:00:06,120 --> 00:00:07,060
+On prépare à l'œil,
+
+7
+00:00:07,060 --> 00:00:08,840
+et la poubelle paie la différence.
+
+8
+00:00:08,840 --> 00:00:09,840
+Avec Production,
+
+9
+00:00:09,840 --> 00:00:11,720
+le chef planifie les productions du jour.
+
+10
+00:00:11,720 --> 00:00:12,860
+Il sait quoi préparer,
+
+11
+00:00:12,860 --> 00:00:13,660
+en quelle quantité,
+
+12
+00:00:13,660 --> 00:00:14,500
+et pour quand.
+
+13
+00:00:14,500 --> 00:00:15,640
+Et si un ingrédient manque,
+
+14
+00:00:15,640 --> 00:00:17,160
+il le voit avant de commencer,
+
+15
+00:00:17,160 --> 00:00:18,440
+pas au milieu du service.
+
+16
+00:00:18,440 --> 00:00:19,160
+Préparer juste,
+
+17
+00:00:19,160 --> 00:00:20,240
+c'est moins jeter.
+
+18
+00:00:20,240 --> 00:00:21,580
+Et ne plus jamais dire :
+
+19
+00:00:21,580 --> 00:00:22,140
+il n'y en a plus.
+
+20
+00:00:22,140 --> 00:00:23,740
+Toutes les applis sont sur store point
+
+21
+00:00:23,740 --> 00:00:25,100
+foodeatup point fr.

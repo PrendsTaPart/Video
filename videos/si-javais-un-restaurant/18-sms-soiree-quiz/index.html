@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 18/25</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=18;const TOT=25;const KW=["restaurant", "FoodEatUp", "foodeatup", "sauraient", "quiz.", "sait.", "SMS.", "WhatsApp", "pleine."];
+const SPEC=[
+{at:0,items:[{k:"ill",src:"telephone-messages",y:860,w:900,at:0,anim:"float"},{k:"big",text:"AVANT TOUT LE MONDE",c:"o",size:88,y:300,at:'mes clients sauraient',rot:-3}]},
+{at:'Mardi soir, salle',items:[{k:"big",text:"MARDI SOIR",size:120,y:300,at:0},{k:"ill",src:"salle-vide",y:880,w:880,at:'salle vide.'}]},
+{at:'Pourtant, ce soir,',items:[{k:"big",text:"SOIRÉE QUIZ",c:"o",size:150,y:330,at:'soirée quiz.'},{k:"big",text:"PERSONNE NE LE SAIT",c:"r",size:84,y:560,at:'personne ne le'},{k:"ill",src:"lina-stress",y:1060,w:700,at:'Le problème :'}]},
+{at:'Alors j\'ouvre FoodEatUp',items:[{k:"chip",key:"sms",y:290,at:0},{k:"phone",shot:"sms-4",y:850,w:470,at:.2}]},
+{at:'J\'écris une seule',items:[{k:"phone",shot:"sms-4",y:830,w:470,at:0,fx:'fade'},{k:"badge",text:"1 seule fois",c:"b",x:830,y:420,at:'une seule fois',rot:5},{k:"card",h:"Votre message",key:"sms",t:"Ce soir : soirée quiz",s:"Venez en équipe !",y:1180,at:'soirée quiz, venez',z:6}]},
+{at:'Le message part',items:[{k:"phone",shot:"sms-6",y:830,w:470,at:0},{k:"badge",text:"Par SMS",c:"b",x:220,y:520,at:'par SMS à',rot:-5},{k:"badge",text:"Tous mes clients",x:860,y:760,at:'tous mes clients,',rot:5},{k:"badge",text:"Groupe WhatsApp",c:"g",x:240,y:1060,at:'dans le groupe',rot:-4}]},
+{at:'À vingt et',items:[{k:"big",text:"21:00",c:"o",size:200,y:330,at:0},{k:"ill",src:"salle-pleine",y:930,w:860,at:'la salle est'}]},
+{at:'Un message, écrit',items:[{k:"big",text:"1 MESSAGE",size:130,y:460,at:0},{k:"big",text:"1 SOIRÉE PLEINE",c:"o",size:110,y:700,at:'qui remplit une'},{k:"chip",key:"sms",y:1000,at:.3}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

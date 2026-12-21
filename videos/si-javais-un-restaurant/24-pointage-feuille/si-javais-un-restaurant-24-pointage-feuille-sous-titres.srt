@@ -1,0 +1,71 @@
+1
+00:00:00,300 --> 00:00:01,500
+Si j'avais un restaurant,
+
+2
+00:00:01,500 --> 00:00:02,940
+je ne recompterais plus les heures sur
+
+3
+00:00:02,940 --> 00:00:03,900
+une feuille raturée.
+
+4
+00:00:03,900 --> 00:00:04,640
+Arrivé à neuf heures ?
+
+5
+00:00:04,640 --> 00:00:06,080
+Ou neuf heures et demie ?
+
+6
+00:00:06,080 --> 00:00:06,820
+Sur papier,
+
+7
+00:00:06,820 --> 00:00:08,020
+personne n'est d'accord.
+
+8
+00:00:08,020 --> 00:00:08,570
+Chez Lina,
+
+9
+00:00:08,570 --> 00:00:10,140
+l'équipe pointe en un geste,
+
+10
+00:00:10,140 --> 00:00:11,600
+en arrivant et en partant.
+
+11
+00:00:11,600 --> 00:00:13,100
+Les heures se calculent toutes seules.
+
+12
+00:00:13,100 --> 00:00:13,800
+En fin de mois,
+
+13
+00:00:13,800 --> 00:00:14,760
+plus de discussion :
+
+14
+00:00:14,760 --> 00:00:16,040
+tout le monde voit les mêmes chiffres.
+
+15
+00:00:16,040 --> 00:00:17,560
+L'équipe est payée juste.
+
+16
+00:00:17,560 --> 00:00:18,960
+Et Lina garde son dimanche.
+
+17
+00:00:18,960 --> 00:00:20,570
+Toutes les applis sont sur store point
+
+18
+00:00:20,570 --> 00:00:21,980
+foodeatup point fr.

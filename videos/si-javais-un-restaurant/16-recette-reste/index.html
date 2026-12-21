@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 16/25</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=16;const TOT=25;const KW=["restaurant", "FoodEatUp", "foodeatup", "recette", "Malik.", "Recettes.", "haute,", "reste."];
+const SPEC=[
+{at:0,items:[{k:"ill",src:"facade-chez-lina",y:860,w:900,at:0},{k:"big",text:"MA RECETTE RESTE",c:"o",size:104,y:300,at:'ma recette ne',rot:-3}]},
+{at:'Chez Lina, la',items:[{k:"ill",src:"malik-portrait",y:800,w:880,at:0},{k:"lbl",text:"Malik · la blanquette",y:1300,at:'c\'est Malik.'}]},
+{at:'Un jour, Malik',items:[{k:"ill",src:"malik-depart",y:860,w:880,at:0},{k:"big",text:"LA RECETTE PART",c:"r",size:100,y:300,at:'Et la recette',rot:-3}]},
+{at:'Sauf que chez',items:[{k:"chip",key:"recettes",y:290,at:'est dans Recettes.'},{k:"phone",shot:"recettes-2",y:850,w:470,at:0}]},
+{at:'Chaque étape, pas',items:[{k:"phone",shot:"recettes-4",y:830,w:470,at:0},{k:"badge",text:"Pas à pas",c:"b",x:220,y:420,at:'pas à pas.',rot:-5},{k:"badge",text:"Quantités",x:860,y:640,at:'Les quantités,',rot:5},{k:"badge",text:"Temps",x:220,y:900,at:'le temps,',rot:-4},{k:"badge",text:"Geste",c:"g",x:860,y:1140,at:'le geste.',rot:4}]},
+{at:'Et l\'appli la',items:[{k:"phone",shot:"recettes-0",y:830,w:470,at:0},{k:"badge",text:"Lu à voix haute",c:"b",x:540,y:1290,at:'à voix haute,'},{k:"big",text:"LES MAINS<br>TRAVAILLENT",c:"o",size:80,y:320,at:'pendant que les'}]},
+{at:'Le nouveau commis',items:[{k:"ill",src:"commis-perdu",y:820,w:880,at:0,out:'la réussit dès'},{k:"ill",src:"commis-reussite",y:820,w:880,at:'la réussit dès'},{k:"badge",text:"1er service ✓",c:"g",x:540,y:1320,at:'premier service.'}]},
+{at:'Le goût reste.',items:[{k:"big",text:"LE GOÛT RESTE",c:"o",size:110,y:300,at:0},{k:"ill",src:"lina-portrait",y:900,w:820,at:.3},{k:"lbl",text:"même quand l'équipe change",y:1330,at:'Même quand l\'équipe'}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

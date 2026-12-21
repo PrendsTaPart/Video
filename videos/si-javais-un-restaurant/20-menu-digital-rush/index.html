@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 20/25</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=20;const TOT=25;const KW=["restaurant", "FoodEatUp", "foodeatup", "vingt", "rush.", "QR", "photos", "commande,", "plus"];
+const SPEC=[
+{at:0,items:[{k:"ill",src:"client-attend",y:860,w:900,at:0},{k:"big",text:"20 MIN POUR LA CARTE ?",c:"r",size:80,y:300,at:'vingt minutes pour',rot:-3}]},
+{at:'Midi, le rush.',items:[{k:"big",text:"MIDI",c:"o",size:200,y:330,at:0},{k:"ill",src:"client-attend",y:920,w:800,at:'Les clients s\'installent,',out:'Le serveur court'},{k:"ill",src:"coup-de-feu",y:920,w:800,at:'Le serveur court',anim:"sway"}]},
+{at:'Chez Lina, il',items:[{k:"ill",src:"chevalet-qr",y:860,w:880,at:0},{k:"chip",key:"menu-digital",y:290,at:'un QR code'}]},
+{at:'Le client le',items:[{k:"chip",key:"menu-digital",y:300,at:0},{k:"tab",shot:"menu-digital-L8",y:760,w:960,at:0,out:'avec les photos'},{k:"tab",shot:"menu-digital-L9",y:760,w:960,at:'avec les photos'}]},
+{at:'Il choisit, il',items:[{k:"tab",shot:"menu-digital-L13",y:760,w:960,at:0},{k:"badge",text:"Envoyé en cuisine ✓",c:"g",x:540,y:1150,at:'sans attendre personne.'}]},
+{at:'Et le serveur',items:[{k:"ill",src:"plat-burger",y:860,w:860,at:0},{k:"badge",text:"Conseiller",c:"b",x:230,y:360,at:'conseiller,',rot:-5},{k:"badge",text:"Sourire",x:540,y:300,at:'sourire,'},{k:"badge",text:"Servir",c:"g",x:850,y:360,at:'servir.',rot:5}]},
+{at:'Une table qui',items:[{k:"big",text:"COMMANDE TOUT DE SUITE",size:76,y:460,at:0},{k:"big",text:"= SE LIBÈRE PLUS TÔT",c:"o",size:84,y:680,at:'c\'est une table'},{k:"chip",key:"menu-digital",y:980,at:.3}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

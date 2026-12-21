@@ -1,0 +1,107 @@
+1
+00:00:00,300 --> 00:00:01,560
+Si j'avais un restaurant,
+
+2
+00:00:01,560 --> 00:00:03,280
+mes clients n'attendraient plus vingt minutes pour
+
+3
+00:00:03,280 --> 00:00:04,300
+avoir la carte.
+
+4
+00:00:04,300 --> 00:00:04,900
+Midi,
+
+5
+00:00:04,900 --> 00:00:05,760
+le rush.
+
+6
+00:00:05,760 --> 00:00:06,820
+Les clients s'installent,
+
+7
+00:00:06,820 --> 00:00:07,700
+et attendent.
+
+8
+00:00:07,700 --> 00:00:09,120
+Le serveur court partout.
+
+9
+00:00:09,120 --> 00:00:09,740
+Chez Lina,
+
+10
+00:00:09,740 --> 00:00:10,720
+il y a un QR code sur
+
+11
+00:00:10,720 --> 00:00:11,520
+chaque table.
+
+12
+00:00:11,520 --> 00:00:12,580
+Le client le scanne,
+
+13
+00:00:12,580 --> 00:00:13,440
+la carte s'ouvre,
+
+14
+00:00:13,440 --> 00:00:14,640
+avec les photos des plats.
+
+15
+00:00:14,640 --> 00:00:15,420
+Il choisit,
+
+16
+00:00:15,420 --> 00:00:16,120
+il commande,
+
+17
+00:00:16,120 --> 00:00:17,500
+sans attendre personne.
+
+18
+00:00:17,500 --> 00:00:18,940
+Et le serveur garde son temps pour
+
+19
+00:00:18,940 --> 00:00:19,800
+ce qui compte :
+
+20
+00:00:19,800 --> 00:00:20,520
+conseiller,
+
+21
+00:00:20,520 --> 00:00:21,100
+sourire,
+
+22
+00:00:21,100 --> 00:00:21,760
+servir.
+
+23
+00:00:21,760 --> 00:00:23,100
+Une table qui commande tout de suite,
+
+24
+00:00:23,100 --> 00:00:24,600
+c'est une table qui se libère plus
+
+25
+00:00:24,600 --> 00:00:24,940
+tôt.
+
+26
+00:00:24,940 --> 00:00:26,440
+Toutes les applis sont sur store point
+
+27
+00:00:26,440 --> 00:00:27,800
+foodeatup point fr.

@@ -34,10 +34,11 @@ const K={
  url:o=>`<div class="url">${o.text||'store.foodeatup.fr'}</div>`,
  step:o=>`<div class="step"><img src="${ICON(o.key)}"><div><b>${o.b}</b><span>${o.s||NAME[o.key]}</span></div></div>`,
  tile:o=>`<div class="tile"><i></i>${o.text}<em>${o.n||((o.text.length*7)%9+1)}</em></div>`,
+ ill:o=>`<div class="ill${o.frame?' fr':''}"><img src="${A}illus/${o.src}.jpg"></div>`,
  ring:o=>`<div class="ring"></div>`,dot:o=>`<div class="dot"></div>`,
  center:o=>o.text?`<div class="center t">${o.text}</div>`:`<div class="center"><img src="${A}brand/chef.png"></div>`,
 };
-const DEF={phone:{w:500,fx:'up'},tab:{w:900,fx:'up'},chip:{fx:'drop'},card:{fx:'right'},badge:{fx:'slam'},big:{fx:'slam'},icon:{w:150,fx:'pop'},person:{w:300,fx:'up'},store:{fx:'drop'},logo:{w:760,fx:'pop'},url:{fx:'up'},step:{fx:'left'},tile:{fx:'pop'},qr:{fx:'pop'},lbl:{fx:'pop'}};
+const DEF={ill:{w:820,fx:'pop'},phone:{w:500,fx:'up'},tab:{w:900,fx:'up'},chip:{fx:'drop'},card:{fx:'right'},badge:{fx:'slam'},big:{fx:'slam'},icon:{w:150,fx:'pop'},person:{w:300,fx:'up'},store:{fx:'drop'},logo:{w:760,fx:'pop'},url:{fx:'up'},step:{fx:'left'},tile:{fx:'pop'},qr:{fx:'pop'},lbl:{fx:'pop'}};
 function put(s,b,o){const d=Object.assign({},DEF[o.k]||{},o);const p={x:d.x??540,y:d.y??800,fx:d.fx||'pop',at:T(d.at,b),dur:d.dur||.45,z:d.z};
  if(d.w)p.w=d.w;if(d.anim)p.anim=d.anim;if(d.rot)p.rot=d.rot;if(d.out!=null)p.out=T(d.out,b);if(d.sc)p.sc=d.sc;
  const it=s.el(K[d.k](d),p);
@@ -58,7 +59,7 @@ const MAC={
 };
 function build(){
  CAP.top=1470;CAP.group=4;CAP.kw=new Set(KW);
- const hud=document.getElementById('hud');hud.innerHTML=`<span>Si j'avais un restaurant · ${EP}/15</span>`;
+ const hud=document.getElementById('hud');hud.innerHTML=`<span>Si j'avais un restaurant · ${EP}/${typeof TOT!=='undefined'?TOT:15}</span>`;
  SPEC.forEach((sc,i)=>{const b=T(sc.at,0),e=i+1<SPEC.length?T(SPEC[i+1].at,0):CFG.dur;const s=scene(b,e,{tr:'fade'});
   const items=(MAC[sc.type]?MAC[sc.type](sc,b):[]).concat(sc.items||[]);
   items.forEach(o=>{const it=put(s,b,o);if(o.loop){const L=o.loop,st=T(o.at,b);s.fn(t=>{const a=-Math.PI/2+(t-st)*L.speed;it.d.style.left=(L.cx+L.R*Math.cos(a))+'px';it.d.style.top=(L.cy+L.R*Math.sin(a))+'px'})}});

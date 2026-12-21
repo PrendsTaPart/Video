@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 19/25</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=19;const TOT=25;const KW=["restaurant", "FoodEatUp", "foodeatup", "tiroir.", "téléphone", "points", "dessert.", "revient.", "carte."];
+const SPEC=[
+{at:0,items:[{k:"ill",src:"carte-tiroir",y:860,w:900,at:0},{k:"big",text:"FINI LE TIROIR",c:"o",size:110,y:300,at:'ne finirait plus',rot:-3}]},
+{at:'La carte en',items:[{k:"big",text:"OUBLIÉE",c:"r",size:130,y:460,at:'on l\'oublie,',strike:['on l\'oublie,',.4]},{k:"big",text:"PERDUE",c:"r",size:130,y:700,at:'on la perd,',strike:['on la perd,',.4]},{k:"big",text:"10<sup>e</sup> TAMPON ?",c:"o",size:120,y:960,at:'et le dixième'}]},
+{at:'Chez Lina, la',items:[{k:"ill",src:"client-heureux",y:860,w:880,at:0},{k:"chip",key:"fidelite",y:290,at:'la fidélité est'}]},
+{at:'Il paie, ses',items:[{k:"tab",shot:"fidelite-L6",y:760,w:960,at:0},{k:"badge",text:"+ points",c:"g",x:800,y:1110,at:'ses points montent',rot:-5}]},
+{at:'Il tourne la',items:[{k:"ill",src:"roue-cadeaux",y:800,w:820,at:0,anim:"pulse",out:'et gagne un'},{k:"tab",shot:"fidelite-L1",y:560,w:900,at:'et gagne un'},{k:"ill",src:"dessert-offert",y:1080,w:560,at:['et gagne un',.3]}]},
+{at:'Il voit ses',items:[{k:"tab",shot:"fidelite-L4",y:760,w:960,at:0},{k:"badge",text:"Encore 60 pts",x:780,y:1120,at:'combien il lui',rot:-5}]},
+{at:'Alors il revient.',items:[{k:"big",text:"IL REVIENT",c:"o",size:130,y:300,at:0},{k:"ill",src:"lina-telephone",y:900,w:820,at:.2},{k:"badge",text:"Pas relancé",c:"r",x:250,y:1320,at:'Pas parce qu\'on',rot:-4},{k:"badge",text:"Envie de finir sa carte",c:"g",x:700,y:1380,at:'Parce qu\'il a',rot:3}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

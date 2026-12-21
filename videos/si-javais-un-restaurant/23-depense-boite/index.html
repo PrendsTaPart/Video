@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 23/25</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=23;const TOT=25;const KW=["restaurant", "FoodEatUp", "foodeatup", "boîte", "froissés,", "Dépense.", "tout.", "recopier.", "chaussures."];
+const SPEC=[
+{at:0,items:[{k:"ill",src:"boite-factures",y:860,w:900,at:0,anim:"shiver"},{k:"big",text:"FINI LA BOÎTE<br>À CHAUSSURES",c:"o",size:88,y:290,at:'mes factures ne',rot:-3}]},
+{at:'Chaque fin de',items:[{k:"big",text:"FIN DU MOIS",size:120,y:300,at:0},{k:"ill",src:"boite-factures",y:880,w:800,at:'des tickets froissés,'},{k:"badge",text:"Le comptable attend",c:"r",x:540,y:1340,at:'et le comptable'}]},
+{at:'Chez Lina, une',items:[{k:"ill",src:"lina-photo-facture",y:860,w:880,at:0},{k:"chip",key:"depense",y:290,at:'avec Dépense.'}]},
+{at:'C\'est tout.',items:[{k:"big",text:"C'EST TOUT.",c:"o",size:150,y:760,at:0}]},
+{at:'La facture est',items:[{k:"phone",shot:"depense-1",y:830,w:470,at:0},{k:"badge",text:"Enregistrée ✓",c:"g",x:220,y:500,at:.2,rot:-5},{k:"badge",text:"Compta à jour",c:"b",x:860,y:1040,at:'et la compta',rot:5}]},
+{at:'Le fournisseur, le',items:[{k:"phone",shot:"depense-0",y:830,w:470,at:0},{k:"badge",text:"Fournisseur",x:220,y:440,at:0,rot:-5},{k:"badge",text:"Montant",c:"b",x:860,y:640,at:'le montant,',rot:5},{k:"badge",text:"Date",c:"g",x:220,y:860,at:'la date :',rot:-4},{k:"big",text:"RIEN À RECOPIER",c:"o",size:84,y:1320,at:'rien à recopier.'}]},
+{at:'La fin de',items:[{k:"ill",src:"lina-telephone",y:820,w:860,at:0},{k:"badge",text:"La fin de mois ne fait plus peur",c:"g",x:540,y:1320,at:'ne fait plus'}]},
+{at:'Et la boîte',items:[{k:"big",text:"LA BOÎTE<br>RETROUVE SES<br>CHAUSSURES",c:"o",size:110,y:740,at:0}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

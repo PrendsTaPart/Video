@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 25/25</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=25;const TOT=25;const KW=["restaurant", "FoodEatUp", "foodeatup", "gourmands.", "réseau.", "Cocuisinage,", "chefs,", "invité.", "elle."];
+const SPEC=[
+{at:0,items:[{k:"ill",src:"carte-gourmands",y:860,w:900,at:0},{k:"big",text:"SUR LA CARTE<br>DES GOURMANDS",c:"o",size:90,y:290,at:'je voudrais qu\'il',rot:-3}]},
+{at:'Pas une plateforme',items:[{k:"big",text:"1 PLATEFORME DE +",c:"r",size:92,y:520,at:0,strike:'Un réseau.'},{k:"big",text:"UN RÉSEAU",c:"o",size:150,y:820,at:'Un réseau.'}]},
+{at:'Avec Cocuisinage, les',items:[{k:"chip",key:"cocuisinage",y:290,at:0},{k:"phone",shot:"cocuisinage-0",y:850,w:470,at:.2}]},
+{at:'Ils découvrent les',items:[{k:"phone",shot:"cocuisinage-7",y:830,w:470,at:0},{k:"badge",text:"Événements",c:"b",x:220,y:480,at:'les événements,',rot:-5},{k:"badge",text:"Chefs",x:860,y:740,at:'les chefs,',rot:5},{k:"badge",text:"Soirées à thème",c:"g",x:230,y:1020,at:'les soirées à',rot:-4}]},
+{at:'Lina y annonce',items:[{k:"ill",src:"chef-invite",y:860,w:880,at:0},{k:"badge",text:"Soirée chef invité",x:540,y:300,at:'avec un chef'}]},
+{at:'Les gourmands la',items:[{k:"phone",shot:"cocuisinage-5",y:830,w:470,at:0},{k:"chip",key:"cocuisinage",y:290,at:0}]},
+{at:'Et ce soir-là,',items:[{k:"big",text:"CLIENTS DE PASSAGE",c:"r",size:80,y:300,at:'pas des clients',strike:'Ce sont des'},{k:"ill",src:"salle-pleine",y:880,w:860,at:0},{k:"badge",text:"Venus pour elle",c:"g",x:540,y:1340,at:'venus pour elle.'}]},
+{at:'Cocuisinage, le réseau',items:[{k:"chip",key:"cocuisinage",y:560,at:0},{k:"big",text:"LE RÉSEAU<br>DES GOURMANDS",c:"o",size:100,y:860,at:'le réseau des'}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

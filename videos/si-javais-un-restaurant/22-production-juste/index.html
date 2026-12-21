@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 22/25</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=22;const TOT=25;const KW=["restaurant", "FoodEatUp", "foodeatup", "bacs", "poubelle", "Production,", "quantité,", "manque,", "jeter."];
+const SPEC=[
+{at:0,items:[{k:"ill",src:"poubelle-bacs",y:860,w:900,at:0},{k:"big",text:"PLUS DE BACS JETÉS",c:"o",size:96,y:300,at:'je ne jetterais',rot:-3}]},
+{at:'Trop de purée',items:[{k:"badge",text:"Trop de purée lundi",c:"r",x:540,y:320,at:0},{k:"badge",text:"Pas assez de sauce samedi",x:540,y:450,at:'pas assez de'},{k:"big",text:"À L'ŒIL",size:100,y:620,at:'On prépare à'},{k:"ill",src:"poubelle-bacs",y:1060,w:700,at:'et la poubelle'}]},
+{at:'Avec Production, le',items:[{k:"chip",key:"production",y:290,at:0},{k:"phone",shot:"production-2",y:850,w:470,at:.2}]},
+{at:'Il sait quoi',items:[{k:"phone",shot:"production-1",y:830,w:470,at:0},{k:"badge",text:"Quoi",c:"b",x:220,y:500,at:'quoi préparer,',rot:-5},{k:"badge",text:"Combien",x:860,y:760,at:'en quelle quantité,',rot:5},{k:"badge",text:"Pour quand",c:"g",x:220,y:1040,at:'et pour quand.',rot:-4}]},
+{at:'Et si un',items:[{k:"phone",shot:"production-4",y:830,w:470,at:0},{k:"badge",text:"Ingrédient manquant",c:"r",x:540,y:330,at:'ingrédient manque,'},{k:"badge",text:"Vu avant le service",c:"g",x:540,y:1320,at:'avant de commencer,'}]},
+{at:'Préparer juste, c\'est',items:[{k:"big",text:"MOINS JETER",c:"g",size:120,y:300,at:'moins jeter.'},{k:"ill",src:"bacs-ranges",y:840,w:820,at:0},{k:"big",text:"« IL N'Y EN A PLUS »",c:"r",size:70,y:1320,at:'Et ne plus',strike:['il n\'y en',.3]}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>

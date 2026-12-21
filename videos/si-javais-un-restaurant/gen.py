@@ -5,7 +5,7 @@ HEAD = '''<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>{tit
 <link rel="stylesheet" href="../fe.css"></head><body>
 <div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
 <script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
-<script>const EP={n};const KW={kw};
+<script>const EP={n};const TOT={tot};const KW={kw};
 const SPEC=[
 {body}
 ];</script>
@@ -150,9 +150,105 @@ V['15-sarah-revient'] = (["Sarah", "dixième.", "points.", "revient,", "fluide."
 {at:'Sarah n\\'a vu',items:[{k:"person",x:540,y:700,w:330,at:0,shirt:"#FFA500",hair:"#5a3a22",anim:"bob"},{k:"lbl",text:"Un restaurant fluide",x:540,y:960,at:'qu\\'un restaurant fluide.'}]},
 {type:"loop",at:'Moi, j\\'ai vu',text:"8 APPLIS<br>QUI SE<br>PARLENT"},
 {type:"cta",at:'Toutes les applis'},''')
+V['16-recette-reste'] = (["recette", "Malik.", "Recettes.", "haute,", "reste."], '''
+{at:0,items:[{k:"ill",src:"facade-chez-lina",y:860,w:900,at:0},{k:"big",text:"MA RECETTE RESTE",c:"o",size:104,y:300,at:'ma recette ne',rot:-3}]},
+{at:'Chez Lina, la',items:[{k:"ill",src:"malik-portrait",y:800,w:880,at:0},{k:"lbl",text:"Malik · la blanquette",y:1300,at:'c\\'est Malik.'}]},
+{at:'Un jour, Malik',items:[{k:"ill",src:"malik-depart",y:860,w:880,at:0},{k:"big",text:"LA RECETTE PART",c:"r",size:100,y:300,at:'Et la recette',rot:-3}]},
+{at:'Sauf que chez',items:[{k:"chip",key:"recettes",y:290,at:'est dans Recettes.'},{k:"phone",shot:"recettes-2",y:850,w:470,at:0}]},
+{at:'Chaque étape, pas',items:[{k:"phone",shot:"recettes-4",y:830,w:470,at:0},{k:"badge",text:"Pas à pas",c:"b",x:220,y:420,at:'pas à pas.',rot:-5},{k:"badge",text:"Quantités",x:860,y:640,at:'Les quantités,',rot:5},{k:"badge",text:"Temps",x:220,y:900,at:'le temps,',rot:-4},{k:"badge",text:"Geste",c:"g",x:860,y:1140,at:'le geste.',rot:4}]},
+{at:'Et l\\'appli la',items:[{k:"phone",shot:"recettes-0",y:830,w:470,at:0},{k:"badge",text:"Lu à voix haute",c:"b",x:540,y:1290,at:'à voix haute,'},{k:"big",text:"LES MAINS<br>TRAVAILLENT",c:"o",size:80,y:320,at:'pendant que les'}]},
+{at:'Le nouveau commis',items:[{k:"ill",src:"commis-perdu",y:820,w:880,at:0,out:'la réussit dès'},{k:"ill",src:"commis-reussite",y:820,w:880,at:'la réussit dès'},{k:"badge",text:"1er service ✓",c:"g",x:540,y:1320,at:'premier service.'}]},
+{at:'Le goût reste.',items:[{k:"big",text:"LE GOÛT RESTE",c:"o",size:110,y:300,at:0},{k:"ill",src:"lina-portrait",y:900,w:820,at:.3},{k:"lbl",text:"même quand l'équipe change",y:1330,at:'Même quand l\\'équipe'}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['17-game-coup-de-feu'] = (["coup", "subit.", "Game,", "score.", "s'amusant.", "peur."], '''
+{at:0,items:[{k:"ill",src:"coup-de-feu",y:860,w:900,at:0,anim:"sway"},{k:"big",text:"AVANT LE SAMEDI",c:"o",size:104,y:300,at:'au coup de',rot:-3}]},
+{at:'Parce qu\\'un samedi,',items:[{k:"big",text:"ON N'APPREND PAS.",size:92,y:330,at:'on n\\'apprend pas.'},{k:"big",text:"ON SUBIT.",c:"r",size:130,y:520,at:'On subit.'},{k:"ill",src:"lina-stress",y:1050,w:720,at:'On subit.',anim:"shiver"}]},
+{at:'Douze tables, trois',items:[{k:"ill",src:"client-attend",y:920,w:800,at:0},{k:"badge",text:"12 tables",x:250,y:330,at:0,rot:-4},{k:"badge",text:"3 serveurs",c:"b",x:830,y:430,at:'trois serveurs,',rot:4},{k:"badge",text:"Des plats qui attendent",c:"r",x:540,y:1350,at:'des plats qui'}]},
+{at:'Avec Game, l\\'équipe',items:[{k:"chip",key:"game",y:290,at:0},{k:"phone",shot:"game-1",y:850,w:470,at:.2}]},
+{at:'Les commandes tombent,',items:[{k:"phone",shot:"game-5",y:830,w:470,at:0},{k:"badge",text:"Dans l'ordre",c:"b",x:220,y:520,at:'dans l\\'ordre,',rot:-5},{k:"badge",text:"Rien d'oublié",c:"g",x:860,y:1080,at:'sans rien oublier.',rot:5}]},
+{at:'Chacun voit son',items:[{k:"ill",src:"equipe-joue",y:820,w:900,at:0,out:'Les nouveaux progressent'},{k:"ill",src:"trophee",y:820,w:820,at:'Les nouveaux progressent'},{k:"badge",text:"Chacun son score",c:"b",x:540,y:300,at:'son score.'},{k:"lbl",text:"On progresse en s'amusant",y:1320,at:'en s\\'amusant.'}]},
+{at:'Et le vrai',items:[{k:"big",text:"LE VRAI SAMEDI",c:"o",size:104,y:300,at:0},{k:"ill",src:"salle-pleine",y:880,w:880,at:.2},{k:"badge",text:"Tout le monde connaît le rythme",c:"g",x:540,y:1340,at:'connaît déjà le'}]},
+{at:'Former, sans faire',items:[{k:"big",text:"FORMER",c:"b",size:150,y:560,at:0},{k:"big",text:"SANS FAIRE PEUR",c:"o",size:110,y:780,at:'sans faire peur.'},{k:"chip",key:"game",y:1060,at:.3}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['18-sms-soiree-quiz'] = (["sauraient", "quiz.", "sait.", "SMS.", "WhatsApp", "pleine."], '''
+{at:0,items:[{k:"ill",src:"telephone-messages",y:860,w:900,at:0,anim:"float"},{k:"big",text:"AVANT TOUT LE MONDE",c:"o",size:88,y:300,at:'mes clients sauraient',rot:-3}]},
+{at:'Mardi soir, salle',items:[{k:"big",text:"MARDI SOIR",size:120,y:300,at:0},{k:"ill",src:"salle-vide",y:880,w:880,at:'salle vide.'}]},
+{at:'Pourtant, ce soir,',items:[{k:"big",text:"SOIRÉE QUIZ",c:"o",size:150,y:330,at:'soirée quiz.'},{k:"big",text:"PERSONNE NE LE SAIT",c:"r",size:84,y:560,at:'personne ne le'},{k:"ill",src:"lina-stress",y:1060,w:700,at:'Le problème :'}]},
+{at:'Alors j\\'ouvre FoodEatUp',items:[{k:"chip",key:"sms",y:290,at:0},{k:"phone",shot:"sms-4",y:850,w:470,at:.2}]},
+{at:'J\\'écris une seule',items:[{k:"phone",shot:"sms-4",y:830,w:470,at:0,fx:'fade'},{k:"badge",text:"1 seule fois",c:"b",x:830,y:420,at:'une seule fois',rot:5},{k:"card",h:"Votre message",key:"sms",t:"Ce soir : soirée quiz",s:"Venez en équipe !",y:1180,at:'soirée quiz, venez',z:6}]},
+{at:'Le message part',items:[{k:"phone",shot:"sms-6",y:830,w:470,at:0},{k:"badge",text:"Par SMS",c:"b",x:220,y:520,at:'par SMS à',rot:-5},{k:"badge",text:"Tous mes clients",x:860,y:760,at:'tous mes clients,',rot:5},{k:"badge",text:"Groupe WhatsApp",c:"g",x:240,y:1060,at:'dans le groupe',rot:-4}]},
+{at:'À vingt et',items:[{k:"big",text:"21:00",c:"o",size:200,y:330,at:0},{k:"ill",src:"salle-pleine",y:930,w:860,at:'la salle est'}]},
+{at:'Un message, écrit',items:[{k:"big",text:"1 MESSAGE",size:130,y:460,at:0},{k:"big",text:"1 SOIRÉE PLEINE",c:"o",size:110,y:700,at:'qui remplit une'},{k:"chip",key:"sms",y:1000,at:.3}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['19-fidelite-tiroir'] = (["tiroir.", "téléphone", "points", "dessert.", "revient.", "carte."], '''
+{at:0,items:[{k:"ill",src:"carte-tiroir",y:860,w:900,at:0},{k:"big",text:"FINI LE TIROIR",c:"o",size:110,y:300,at:'ne finirait plus',rot:-3}]},
+{at:'La carte en',items:[{k:"big",text:"OUBLIÉE",c:"r",size:130,y:460,at:'on l\\'oublie,',strike:['on l\\'oublie,',.4]},{k:"big",text:"PERDUE",c:"r",size:130,y:700,at:'on la perd,',strike:['on la perd,',.4]},{k:"big",text:"10<sup>e</sup> TAMPON ?",c:"o",size:120,y:960,at:'et le dixième'}]},
+{at:'Chez Lina, la',items:[{k:"ill",src:"client-heureux",y:860,w:880,at:0},{k:"chip",key:"fidelite",y:290,at:'la fidélité est'}]},
+{at:'Il paie, ses',items:[{k:"tab",shot:"fidelite-L6",y:760,w:960,at:0},{k:"badge",text:"+ points",c:"g",x:800,y:1110,at:'ses points montent',rot:-5}]},
+{at:'Il tourne la',items:[{k:"ill",src:"roue-cadeaux",y:800,w:820,at:0,anim:"pulse",out:'et gagne un'},{k:"tab",shot:"fidelite-L1",y:560,w:900,at:'et gagne un'},{k:"ill",src:"dessert-offert",y:1080,w:560,at:['et gagne un',.3]}]},
+{at:'Il voit ses',items:[{k:"tab",shot:"fidelite-L4",y:760,w:960,at:0},{k:"badge",text:"Encore 60 pts",x:780,y:1120,at:'combien il lui',rot:-5}]},
+{at:'Alors il revient.',items:[{k:"big",text:"IL REVIENT",c:"o",size:130,y:300,at:0},{k:"ill",src:"lina-telephone",y:900,w:820,at:.2},{k:"badge",text:"Pas relancé",c:"r",x:250,y:1320,at:'Pas parce qu\\'on',rot:-4},{k:"badge",text:"Envie de finir sa carte",c:"g",x:700,y:1380,at:'Parce qu\\'il a',rot:3}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['20-menu-digital-rush'] = (["vingt", "rush.", "QR", "photos", "commande,", "plus"], '''
+{at:0,items:[{k:"ill",src:"client-attend",y:860,w:900,at:0},{k:"big",text:"20 MIN POUR LA CARTE ?",c:"r",size:80,y:300,at:'vingt minutes pour',rot:-3}]},
+{at:'Midi, le rush.',items:[{k:"big",text:"MIDI",c:"o",size:200,y:330,at:0},{k:"ill",src:"client-attend",y:920,w:800,at:'Les clients s\\'installent,',out:'Le serveur court'},{k:"ill",src:"coup-de-feu",y:920,w:800,at:'Le serveur court',anim:"sway"}]},
+{at:'Chez Lina, il',items:[{k:"ill",src:"chevalet-qr",y:860,w:880,at:0},{k:"chip",key:"menu-digital",y:290,at:'un QR code'}]},
+{at:'Le client le',items:[{k:"chip",key:"menu-digital",y:300,at:0},{k:"tab",shot:"menu-digital-L8",y:760,w:960,at:0,out:'avec les photos'},{k:"tab",shot:"menu-digital-L9",y:760,w:960,at:'avec les photos'}]},
+{at:'Il choisit, il',items:[{k:"tab",shot:"menu-digital-L13",y:760,w:960,at:0},{k:"badge",text:"Envoyé en cuisine ✓",c:"g",x:540,y:1150,at:'sans attendre personne.'}]},
+{at:'Et le serveur',items:[{k:"ill",src:"plat-burger",y:860,w:860,at:0},{k:"badge",text:"Conseiller",c:"b",x:230,y:360,at:'conseiller,',rot:-5},{k:"badge",text:"Sourire",x:540,y:300,at:'sourire,'},{k:"badge",text:"Servir",c:"g",x:850,y:360,at:'servir.',rot:5}]},
+{at:'Une table qui',items:[{k:"big",text:"COMMANDE TOUT DE SUITE",size:76,y:460,at:0},{k:"big",text:"= SE LIBÈRE PLUS TÔT",c:"o",size:84,y:680,at:'c\\'est une table'},{k:"chip",key:"menu-digital",y:980,at:.3}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['21-kds-tickets'] = (["tickets", "quarante", "l'écran", "papier,", "l'ordre,", "crie"], '''
+{at:0,items:[{k:"ill",src:"tickets-volent",y:860,w:900,at:0,anim:"shiver"},{k:"big",text:"FINI LES TICKETS",c:"o",size:104,y:300,at:'mes tickets ne',rot:-3}]},
+{at:'Un ticket tombe',items:[{k:"big",text:"40 MIN",c:"r",size:170,y:330,at:'quarante minutes.'},{k:"ill",src:"client-attend",y:900,w:800,at:'Une table attend'},{k:"badge",text:"Personne ne sait pourquoi",c:"r",x:540,y:1340,at:'Personne ne sait'}]},
+{at:'Chez Lina, la',items:[{k:"step",key:"caisse-mobile",b:"Commande prise",s:"Caisse",y:320,at:0},{k:"ill",src:"cuisine-ecran",y:900,w:820,at:'arrive direct sur'},{k:"chip",key:"kds",y:1340,at:'de la cuisine.'}]},
+{at:'Plus de papier,',items:[{k:"phone",shot:"kds-0",y:830,w:470,at:0},{k:"badge",text:"Zéro papier",c:"g",x:220,y:500,at:0,rot:-5},{k:"badge",text:"Lisible",c:"b",x:860,y:1000,at:'plus d\\'écriture illisible.',rot:5}]},
+{at:'Les plats s\\'affichent',items:[{k:"phone",shot:"kds-4",y:830,w:470,at:0},{k:"badge",text:"Dans l'ordre",c:"b",x:220,y:520,at:'dans l\\'ordre,',rot:-5},{k:"badge",text:"Attend trop ?",c:"r",x:860,y:1040,at:'ce qui attend',rot:5}]},
+{at:'Un geste, le',items:[{k:"ill",src:"clochette",y:800,w:780,at:0,anim:"shake"},{k:"badge",text:"Prêt ✓",c:"g",x:300,y:330,at:'le plat est',rot:-4},{k:"badge",text:"La salle le sait",c:"b",x:760,y:1280,at:'la salle le',rot:4}]},
+{at:'La cuisine ne',items:[{k:"big",text:"ON NE CRIE PLUS",c:"o",size:104,y:300,at:0},{k:"ill",src:"cuisine-ecran",y:900,w:820,at:'Elle regarde l\\'écran.'}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['22-production-juste'] = (["bacs", "poubelle", "Production,", "quantité,", "manque,", "jeter."], '''
+{at:0,items:[{k:"ill",src:"poubelle-bacs",y:860,w:900,at:0},{k:"big",text:"PLUS DE BACS JETÉS",c:"o",size:96,y:300,at:'je ne jetterais',rot:-3}]},
+{at:'Trop de purée',items:[{k:"badge",text:"Trop de purée lundi",c:"r",x:540,y:320,at:0},{k:"badge",text:"Pas assez de sauce samedi",x:540,y:450,at:'pas assez de'},{k:"big",text:"À L'ŒIL",size:100,y:620,at:'On prépare à'},{k:"ill",src:"poubelle-bacs",y:1060,w:700,at:'et la poubelle'}]},
+{at:'Avec Production, le',items:[{k:"chip",key:"production",y:290,at:0},{k:"phone",shot:"production-2",y:850,w:470,at:.2}]},
+{at:'Il sait quoi',items:[{k:"phone",shot:"production-1",y:830,w:470,at:0},{k:"badge",text:"Quoi",c:"b",x:220,y:500,at:'quoi préparer,',rot:-5},{k:"badge",text:"Combien",x:860,y:760,at:'en quelle quantité,',rot:5},{k:"badge",text:"Pour quand",c:"g",x:220,y:1040,at:'et pour quand.',rot:-4}]},
+{at:'Et si un',items:[{k:"phone",shot:"production-4",y:830,w:470,at:0},{k:"badge",text:"Ingrédient manquant",c:"r",x:540,y:330,at:'ingrédient manque,'},{k:"badge",text:"Vu avant le service",c:"g",x:540,y:1320,at:'avant de commencer,'}]},
+{at:'Préparer juste, c\\'est',items:[{k:"big",text:"MOINS JETER",c:"g",size:120,y:300,at:'moins jeter.'},{k:"ill",src:"bacs-ranges",y:840,w:820,at:0},{k:"big",text:"« IL N'Y EN A PLUS »",c:"r",size:70,y:1320,at:'Et ne plus',strike:['il n\\'y en',.3]}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['23-depense-boite'] = (["boîte", "froissés,", "Dépense.", "tout.", "recopier.", "chaussures."], '''
+{at:0,items:[{k:"ill",src:"boite-factures",y:860,w:900,at:0,anim:"shiver"},{k:"big",text:"FINI LA BOÎTE<br>À CHAUSSURES",c:"o",size:88,y:290,at:'mes factures ne',rot:-3}]},
+{at:'Chaque fin de',items:[{k:"big",text:"FIN DU MOIS",size:120,y:300,at:0},{k:"ill",src:"boite-factures",y:880,w:800,at:'des tickets froissés,'},{k:"badge",text:"Le comptable attend",c:"r",x:540,y:1340,at:'et le comptable'}]},
+{at:'Chez Lina, une',items:[{k:"ill",src:"lina-photo-facture",y:860,w:880,at:0},{k:"chip",key:"depense",y:290,at:'avec Dépense.'}]},
+{at:'C\\'est tout.',items:[{k:"big",text:"C'EST TOUT.",c:"o",size:150,y:760,at:0}]},
+{at:'La facture est',items:[{k:"phone",shot:"depense-1",y:830,w:470,at:0},{k:"badge",text:"Enregistrée ✓",c:"g",x:220,y:500,at:.2,rot:-5},{k:"badge",text:"Compta à jour",c:"b",x:860,y:1040,at:'et la compta',rot:5}]},
+{at:'Le fournisseur, le',items:[{k:"phone",shot:"depense-0",y:830,w:470,at:0},{k:"badge",text:"Fournisseur",x:220,y:440,at:0,rot:-5},{k:"badge",text:"Montant",c:"b",x:860,y:640,at:'le montant,',rot:5},{k:"badge",text:"Date",c:"g",x:220,y:860,at:'la date :',rot:-4},{k:"big",text:"RIEN À RECOPIER",c:"o",size:84,y:1320,at:'rien à recopier.'}]},
+{at:'La fin de',items:[{k:"ill",src:"lina-telephone",y:820,w:860,at:0},{k:"badge",text:"La fin de mois ne fait plus peur",c:"g",x:540,y:1320,at:'ne fait plus'}]},
+{at:'Et la boîte',items:[{k:"big",text:"LA BOÎTE<br>RETROUVE SES<br>CHAUSSURES",c:"o",size:110,y:740,at:0}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['24-pointage-feuille'] = (["feuille", "d'accord.", "geste,", "seules.", "chiffres.", "dimanche."], '''
+{at:0,items:[{k:"ill",src:"feuille-heures",y:860,w:900,at:0},{k:"big",text:"FINI LA FEUILLE",c:"o",size:104,y:300,at:'je ne recompterais',rot:-3}]},
+{at:'Arrivé à neuf',items:[{k:"big",text:"9:00 ?",size:180,y:380,at:0},{k:"big",text:"9:30 ?",c:"o",size:180,y:620,at:'Ou neuf heures'},{k:"ill",src:"feuille-heures",y:1050,w:600,at:'Sur papier,'},{k:"badge",text:"Personne n'est d'accord",c:"r",x:540,y:1360,at:'personne n\\'est d\\'accord.'}]},
+{at:'Chez Lina, l\\'équipe',items:[{k:"ill",src:"pointage-entree",y:860,w:880,at:0},{k:"chip",key:"pointage",y:290,at:'pointe en un'},{k:"badge",text:"Arrivée · départ",c:"b",x:540,y:1340,at:'en arrivant et'}]},
+{at:'Les heures se',items:[{k:"phone",shot:"pointage-3",y:830,w:470,at:0},{k:"badge",text:"Calculé ✓",c:"g",x:860,y:1080,at:'toutes seules.',rot:5}]},
+{at:'En fin de',items:[{k:"phone",shot:"pointage-6",y:830,w:470,at:0},{k:"badge",text:"Plus de discussion",x:220,y:480,at:'plus de discussion',rot:-5},{k:"badge",text:"Mêmes chiffres",c:"b",x:860,y:1080,at:'les mêmes chiffres.',rot:5}]},
+{at:'L\\'équipe est payée',items:[{k:"ill",src:"lina-portrait",y:880,w:820,at:0},{k:"badge",text:"Payée juste ✓",c:"g",x:540,y:330,at:'payée juste.'},{k:"big",text:"DIMANCHE LIBRE",c:"o",size:100,y:1320,at:'Et Lina garde'}]},
+{type:"cta",at:'Toutes les applis'},''')
+V['25-cocuisinage-gourmands'] = (["gourmands.", "réseau.", "Cocuisinage,", "chefs,", "invité.", "elle."], '''
+{at:0,items:[{k:"ill",src:"carte-gourmands",y:860,w:900,at:0},{k:"big",text:"SUR LA CARTE<br>DES GOURMANDS",c:"o",size:90,y:290,at:'je voudrais qu\\'il',rot:-3}]},
+{at:'Pas une plateforme',items:[{k:"big",text:"1 PLATEFORME DE +",c:"r",size:92,y:520,at:0,strike:'Un réseau.'},{k:"big",text:"UN RÉSEAU",c:"o",size:150,y:820,at:'Un réseau.'}]},
+{at:'Avec Cocuisinage, les',items:[{k:"chip",key:"cocuisinage",y:290,at:0},{k:"phone",shot:"cocuisinage-0",y:850,w:470,at:.2}]},
+{at:'Ils découvrent les',items:[{k:"phone",shot:"cocuisinage-7",y:830,w:470,at:0},{k:"badge",text:"Événements",c:"b",x:220,y:480,at:'les événements,',rot:-5},{k:"badge",text:"Chefs",x:860,y:740,at:'les chefs,',rot:5},{k:"badge",text:"Soirées à thème",c:"g",x:230,y:1020,at:'les soirées à',rot:-4}]},
+{at:'Lina y annonce',items:[{k:"ill",src:"chef-invite",y:860,w:880,at:0},{k:"badge",text:"Soirée chef invité",x:540,y:300,at:'avec un chef'}]},
+{at:'Les gourmands la',items:[{k:"phone",shot:"cocuisinage-5",y:830,w:470,at:0},{k:"chip",key:"cocuisinage",y:290,at:0}]},
+{at:'Et ce soir-là,',items:[{k:"big",text:"CLIENTS DE PASSAGE",c:"r",size:80,y:300,at:'pas des clients',strike:'Ce sont des'},{k:"ill",src:"salle-pleine",y:880,w:860,at:0},{k:"badge",text:"Venus pour elle",c:"g",x:540,y:1340,at:'venus pour elle.'}]},
+{at:'Cocuisinage, le réseau',items:[{k:"chip",key:"cocuisinage",y:560,at:0},{k:"big",text:"LE RÉSEAU<br>DES GOURMANDS",c:"o",size:100,y:860,at:'le réseau des'}]},
+{type:"cta",at:'Toutes les applis'},''')
+import sys
+ONLY = sys.argv[1:]
 for slug, (kw, body) in V.items():
+    if ONLY and slug not in ONLY: continue
     s = S[slug]
-    html = HEAD.format(titre=f"Si j'avais un restaurant · {s['n']}/15", n=s['n'], kw=json.dumps(COMMON_KW + kw, ensure_ascii=False), body=body.strip())
+    html = HEAD.format(titre=f"Si j'avais un restaurant · {s['n']}/{15 if s['n']<=15 else 25}", n=s['n'], tot=15 if s['n']<=15 else 25, kw=json.dumps(COMMON_KW + kw, ensure_ascii=False), body=body.strip())
     open(f"{slug}/index.html", "w").write(html)
     marks = []
     for m in re.findall(r"(?:(?:at|out|strike|on|off|bAt|strikeAt):|\[|,)'((?:[^'\\]|\\.)*)'", body):

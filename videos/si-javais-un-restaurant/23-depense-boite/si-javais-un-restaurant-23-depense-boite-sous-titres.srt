@@ -1,0 +1,95 @@
+1
+00:00:00,300 --> 00:00:01,580
+Si j'avais un restaurant,
+
+2
+00:00:01,580 --> 00:00:03,080
+mes factures ne dormiraient plus dans une
+
+3
+00:00:03,080 --> 00:00:04,140
+boîte à chaussures.
+
+4
+00:00:04,140 --> 00:00:04,930
+Chaque fin de mois,
+
+5
+00:00:04,930 --> 00:00:06,100
+c'est la même scène :
+
+6
+00:00:06,100 --> 00:00:07,200
+des tickets froissés,
+
+7
+00:00:07,200 --> 00:00:08,140
+des factures perdues,
+
+8
+00:00:08,140 --> 00:00:09,700
+et le comptable qui attend.
+
+9
+00:00:09,700 --> 00:00:10,420
+Chez Lina,
+
+10
+00:00:10,420 --> 00:00:11,420
+une facture arrive,
+
+11
+00:00:11,420 --> 00:00:12,860
+elle la photographie avec Dépense.
+
+12
+00:00:12,860 --> 00:00:13,700
+C'est tout.
+
+13
+00:00:13,700 --> 00:00:14,900
+La facture est enregistrée,
+
+14
+00:00:14,900 --> 00:00:16,420
+et la compta suit toute seule.
+
+15
+00:00:16,420 --> 00:00:17,340
+Le fournisseur,
+
+16
+00:00:17,340 --> 00:00:18,000
+le montant,
+
+17
+00:00:18,000 --> 00:00:18,660
+la date :
+
+18
+00:00:18,660 --> 00:00:19,620
+rien à recopier.
+
+19
+00:00:19,620 --> 00:00:20,680
+La fin de mois ne fait plus
+
+20
+00:00:20,680 --> 00:00:21,200
+peur.
+
+21
+00:00:21,200 --> 00:00:22,800
+Et la boîte à chaussures retrouve ses
+
+22
+00:00:22,800 --> 00:00:23,440
+chaussures.
+
+23
+00:00:23,440 --> 00:00:25,020
+Toutes les applis sont sur store point
+
+24
+00:00:25,020 --> 00:00:26,400
+foodeatup point fr.

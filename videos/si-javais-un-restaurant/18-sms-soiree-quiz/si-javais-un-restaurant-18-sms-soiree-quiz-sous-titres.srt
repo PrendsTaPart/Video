@@ -1,0 +1,95 @@
+1
+00:00:00,300 --> 00:00:01,540
+Si j'avais un restaurant,
+
+2
+00:00:01,540 --> 00:00:03,600
+mes clients sauraient avant tout le monde.
+
+3
+00:00:03,600 --> 00:00:04,230
+Mardi soir,
+
+4
+00:00:04,230 --> 00:00:05,220
+salle vide.
+
+5
+00:00:05,220 --> 00:00:05,760
+Pourtant,
+
+6
+00:00:05,760 --> 00:00:06,200
+ce soir,
+
+7
+00:00:06,200 --> 00:00:07,400
+c'est soirée quiz.
+
+8
+00:00:07,400 --> 00:00:08,240
+Le problème :
+
+9
+00:00:08,240 --> 00:00:09,300
+personne ne le sait.
+
+10
+00:00:09,300 --> 00:00:11,140
+Alors j'ouvre FoodEatUp SMS.
+
+11
+00:00:11,140 --> 00:00:12,700
+J'écris une seule fois :
+
+12
+00:00:12,700 --> 00:00:13,320
+ce soir,
+
+13
+00:00:13,320 --> 00:00:14,180
+soirée quiz,
+
+14
+00:00:14,180 --> 00:00:15,080
+venez en équipe.
+
+15
+00:00:15,080 --> 00:00:16,840
+Le message part par SMS à tous
+
+16
+00:00:16,840 --> 00:00:17,300
+mes clients,
+
+17
+00:00:17,300 --> 00:00:19,200
+et dans le groupe WhatsApp du restaurant.
+
+18
+00:00:19,200 --> 00:00:20,180
+À vingt et une heures,
+
+19
+00:00:20,180 --> 00:00:21,240
+la salle est pleine.
+
+20
+00:00:21,240 --> 00:00:21,760
+Un message,
+
+21
+00:00:21,760 --> 00:00:22,820
+écrit une fois,
+
+22
+00:00:22,820 --> 00:00:24,220
+qui remplit une soirée.
+
+23
+00:00:24,220 --> 00:00:25,690
+Toutes les applis sont sur store point
+
+24
+00:00:25,690 --> 00:00:27,080
+foodeatup point fr.

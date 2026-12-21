@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Si j'avais un restaurant · 17/25</title>
+<link rel="stylesheet" href="../fe.css"></head><body>
+<div id="stage"><div id="grid"></div><div id="scenes"></div><div id="hud"></div><div id="cap"></div></div>
+<script src="cfg.js"></script><script src="../../_moteur/kit.js"></script>
+<script>const EP=17;const TOT=25;const KW=["restaurant", "FoodEatUp", "foodeatup", "coup", "subit.", "Game,", "score.", "s'amusant.", "peur."];
+const SPEC=[
+{at:0,items:[{k:"ill",src:"coup-de-feu",y:860,w:900,at:0,anim:"sway"},{k:"big",text:"AVANT LE SAMEDI",c:"o",size:104,y:300,at:'au coup de',rot:-3}]},
+{at:'Parce qu\'un samedi,',items:[{k:"big",text:"ON N'APPREND PAS.",size:92,y:330,at:'on n\'apprend pas.'},{k:"big",text:"ON SUBIT.",c:"r",size:130,y:520,at:'On subit.'},{k:"ill",src:"lina-stress",y:1050,w:720,at:'On subit.',anim:"shiver"}]},
+{at:'Douze tables, trois',items:[{k:"ill",src:"client-attend",y:920,w:800,at:0},{k:"badge",text:"12 tables",x:250,y:330,at:0,rot:-4},{k:"badge",text:"3 serveurs",c:"b",x:830,y:430,at:'trois serveurs,',rot:4},{k:"badge",text:"Des plats qui attendent",c:"r",x:540,y:1350,at:'des plats qui'}]},
+{at:'Avec Game, l\'équipe',items:[{k:"chip",key:"game",y:290,at:0},{k:"phone",shot:"game-1",y:850,w:470,at:.2}]},
+{at:'Les commandes tombent,',items:[{k:"phone",shot:"game-5",y:830,w:470,at:0},{k:"badge",text:"Dans l'ordre",c:"b",x:220,y:520,at:'dans l\'ordre,',rot:-5},{k:"badge",text:"Rien d'oublié",c:"g",x:860,y:1080,at:'sans rien oublier.',rot:5}]},
+{at:'Chacun voit son',items:[{k:"ill",src:"equipe-joue",y:820,w:900,at:0,out:'Les nouveaux progressent'},{k:"ill",src:"trophee",y:820,w:820,at:'Les nouveaux progressent'},{k:"badge",text:"Chacun son score",c:"b",x:540,y:300,at:'son score.'},{k:"lbl",text:"On progresse en s'amusant",y:1320,at:'en s\'amusant.'}]},
+{at:'Et le vrai',items:[{k:"big",text:"LE VRAI SAMEDI",c:"o",size:104,y:300,at:0},{k:"ill",src:"salle-pleine",y:880,w:880,at:.2},{k:"badge",text:"Tout le monde connaît le rythme",c:"g",x:540,y:1340,at:'connaît déjà le'}]},
+{at:'Former, sans faire',items:[{k:"big",text:"FORMER",c:"b",size:150,y:560,at:0},{k:"big",text:"SANS FAIRE PEUR",c:"o",size:110,y:780,at:'sans faire peur.'},{k:"chip",key:"game",y:1060,at:.3}]},
+{type:"cta",at:'Toutes les applis'},
+];</script>
+<script src="../fe.js"></script><script>render(0);</script></body></html>
