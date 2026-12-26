@@ -1,0 +1,71 @@
+1
+00:00:00,120 --> 00:00:00,710
+Jour six.
+
+2
+00:00:00,720 --> 00:00:03,640
+Aujourd’hui, mes assistants deviennent des personnages !
+
+3
+00:00:04,160 --> 00:00:07,270
+Claude, ChatGPT, Muse et leurs amis expliquent aux enfants
+
+4
+00:00:07,280 --> 00:00:09,030
+ce qu’est l’intelligence artificielle.
+
+5
+00:00:09,490 --> 00:00:11,660
+Et je te rassure : ce sont seulement des personnages.
+
+6
+00:00:11,670 --> 00:00:13,630
+L’enfant ne discute avec aucun robot.
+
+7
+00:00:14,120 --> 00:00:15,719
+J’ai aussi ouvert une bibliothèque.
+
+8
+00:00:15,780 --> 00:00:18,150
+Plus de mille cinq cents livres et fiches, à lire ou à
+
+9
+00:00:18,160 --> 00:00:18,660
+imprimer.
+
+10
+00:00:19,060 --> 00:00:20,580
+Il y a un grand monde à explorer.
+
+11
+00:00:20,800 --> 00:00:23,500
+Et le permis de Riko, pour apprendre la route en s’amusant.
+
+12
+00:00:23,750 --> 00:00:26,220
+Pendant ce temps, Muse crée nos pages sur les réseaux, et
+
+13
+00:00:26,230 --> 00:00:27,600
+prépare le planning des publications.
+
+14
+00:00:28,270 --> 00:00:30,600
+Le soir, j’ai tout réuni, et tout vérifié.
+
+15
+00:00:30,610 --> 00:00:31,880
+L’application est prête.
+
+16
+00:00:32,519 --> 00:00:32,940
+Et demain ?
+
+17
+00:00:32,949 --> 00:00:34,910
+J’apprends à mes assistants à travailler…
+
+18
+00:00:35,010 --> 00:00:35,650
+sans moi.

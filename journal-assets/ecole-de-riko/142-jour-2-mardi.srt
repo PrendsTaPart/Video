@@ -1,0 +1,79 @@
+1
+00:00:00,120 --> 00:00:00,950
+Jour deux.
+
+2
+00:00:00,960 --> 00:00:02,610
+Hier, mon application est née.
+
+3
+00:00:02,620 --> 00:00:04,420
+Aujourd’hui, elle apprend à parler.
+
+4
+00:00:04,979 --> 00:00:06,820
+Un enfant qui ne sait pas encore lire doit pouvoir
+
+5
+00:00:06,830 --> 00:00:07,840
+apprendre, lui aussi.
+
+6
+00:00:07,949 --> 00:00:09,740
+Alors chaque leçon a besoin d’une voix.
+
+7
+00:00:10,180 --> 00:00:12,959
+Avec ElevenLabs, j’ai choisi une voix claire et douce.
+
+8
+00:00:13,040 --> 00:00:13,860
+Elle s’appelle Simon.
+
+9
+00:00:14,389 --> 00:00:15,949
+Ensuite, il fallait un visage.
+
+10
+00:00:16,049 --> 00:00:18,619
+Un personnage qui explique, et qui bouge les lèvres en même
+
+11
+00:00:18,630 --> 00:00:19,230
+temps que la voix.
+
+12
+00:00:19,780 --> 00:00:22,550
+Regarde : quand je dis « oh », ma bouche s’arrondit.
+
+13
+00:00:22,560 --> 00:00:24,450
+Quand je dis « hi », elle s’étire.
+
+14
+00:00:24,980 --> 00:00:27,390
+On prépare toutes ces formes de bouche, et la voix choisit
+
+15
+00:00:27,400 --> 00:00:27,900
+la bonne.
+
+16
+00:00:28,260 --> 00:00:30,930
+Autre décision importante : l’application marche même sans
+
+17
+00:00:30,940 --> 00:00:31,390
+Internet.
+
+18
+00:00:31,400 --> 00:00:33,740
+En voiture, dans le train, en vacances.
+
+19
+00:00:34,150 --> 00:00:36,350
+Le soir, quatre cents leçons étaient prêtes.
+
+20
+00:00:36,390 --> 00:00:38,280
+Demain, on les transforme en vidéos.

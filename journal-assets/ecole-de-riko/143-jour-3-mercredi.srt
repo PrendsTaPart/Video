@@ -1,0 +1,79 @@
+1
+00:00:00,120 --> 00:00:00,650
+Jour trois.
+
+2
+00:00:00,660 --> 00:00:01,970
+J’ai quatre cents leçons.
+
+3
+00:00:01,980 --> 00:00:03,730
+Maintenant, il me faut des vidéos.
+
+4
+00:00:03,740 --> 00:00:04,960
+Beaucoup de vidéos !
+
+5
+00:00:05,420 --> 00:00:07,820
+À la main, une seule vidéo peut prendre une journée.
+
+6
+00:00:07,830 --> 00:00:08,889
+Je n’ai pas ce temps.
+
+7
+00:00:09,319 --> 00:00:11,850
+Alors, avec Claude, j’ai construit une petite usine.
+
+8
+00:00:11,860 --> 00:00:12,889
+On lui donne une leçon.
+
+9
+00:00:12,899 --> 00:00:15,479
+Elle choisit le décor, la voix et les images.
+
+10
+00:00:15,819 --> 00:00:18,430
+Pendant qu’elle travaille, moi, je regarde et je corrige.
+
+11
+00:00:18,820 --> 00:00:20,299
+Parce que oui, il y a eu des ratés.
+
+12
+00:00:20,310 --> 00:00:22,779
+Une tête qui tourne trop loin, une image trop vide…
+
+13
+00:00:22,790 --> 00:00:23,910
+On recommence !
+
+14
+00:00:24,320 --> 00:00:26,950
+Le même jour, j’ai ajouté des jeux à fabriquer, avec du
+
+15
+00:00:26,960 --> 00:00:27,930
+carton et des bouchons.
+
+16
+00:00:27,940 --> 00:00:28,940
+Loin de l’écran.
+
+17
+00:00:29,420 --> 00:00:31,900
+Le soir, plus de six cents leçons étaient en place.
+
+18
+00:00:32,320 --> 00:00:33,240
+Mais il manquait une star.
+
+19
+00:00:33,250 --> 00:00:34,590
+Demain, elle arrive…
+
+20
+00:00:34,600 --> 00:00:36,250
+avec de grandes oreilles.

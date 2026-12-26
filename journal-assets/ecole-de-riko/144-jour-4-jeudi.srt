@@ -1,0 +1,75 @@
+1
+00:00:00,120 --> 00:00:00,990
+Jour quatre.
+
+2
+00:00:01,000 --> 00:00:01,869
+Voici Riko !
+
+3
+00:00:01,880 --> 00:00:04,870
+C’est un lapin, il porte des lunettes, et c’est le héros de
+
+4
+00:00:04,880 --> 00:00:05,380
+mon école.
+
+5
+00:00:05,880 --> 00:00:07,500
+Avant lui, l’application marchait bien.
+
+6
+00:00:07,620 --> 00:00:09,299
+Avec lui, elle raconte une histoire.
+
+7
+00:00:09,899 --> 00:00:12,169
+Autour de Riko, j’ai créé toute une école : des
+
+8
+00:00:12,179 --> 00:00:14,019
+professeurs, et vingt-huit élèves.
+
+9
+00:00:14,389 --> 00:00:16,830
+Chacun a son visage, sa coiffure, son pull.
+
+10
+00:00:17,009 --> 00:00:18,250
+Et l’enfant peut créer le sien.
+
+11
+00:00:18,790 --> 00:00:19,900
+Comment fabrique-t-on un personnage ?
+
+12
+00:00:19,910 --> 00:00:22,150
+D’abord la forme, comme de la pâte à modeler.
+
+13
+00:00:22,230 --> 00:00:23,670
+Puis la peau et les couleurs.
+
+14
+00:00:23,710 --> 00:00:25,170
+Puis un squelette, pour bouger.
+
+15
+00:00:26,390 --> 00:00:28,150
+Blender et Meshy m’aident pour tout ça.
+
+16
+00:00:28,520 --> 00:00:31,619
+Le même jour, l’école a ouvert son site, avec Lovable.
+
+17
+00:00:31,630 --> 00:00:33,930
+Et le premier épisode du dessin animé était prêt.
+
+18
+00:00:34,419 --> 00:00:35,580
+C’était le soir de Noël.
+
+19
+00:00:35,719 --> 00:00:37,139
+Et demain, on ne s’arrête pas !

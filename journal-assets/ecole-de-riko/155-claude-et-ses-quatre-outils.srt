@@ -1,0 +1,107 @@
+1
+00:00:00,050 --> 00:00:01,230
+N’utilise plus Claude…
+
+2
+00:00:01,430 --> 00:00:03,310
+avant de lui avoir branché ces quatre outils !
+
+3
+00:00:03,730 --> 00:00:04,949
+Tout seul, il te répond.
+
+4
+00:00:05,130 --> 00:00:06,369
+Avec eux, il agit.
+
+5
+00:00:06,900 --> 00:00:09,300
+Et une seule consigne suffit pour lancer l’installation des
+
+6
+00:00:09,310 --> 00:00:09,810
+quatre.
+
+7
+00:00:10,200 --> 00:00:11,700
+Le premier, c’est Perplexity.
+
+8
+00:00:12,280 --> 00:00:14,249
+Il offre à Claude un super moteur de recherche.
+
+9
+00:00:14,259 --> 00:00:17,020
+Fini de deviner : il va voir ce qui se dit aujourd’hui.
+
+10
+00:00:17,290 --> 00:00:18,110
+Et tu économises.
+
+11
+00:00:18,380 --> 00:00:21,160
+Perplexity lit les pages, Claude reçoit juste la réponse.
+
+12
+00:00:22,080 --> 00:00:23,620
+Le deuxième, c’est Firecrawl.
+
+13
+00:00:23,700 --> 00:00:26,180
+Avec lui, Claude lit presque n’importe quel site.
+
+14
+00:00:26,580 --> 00:00:28,440
+Les couleurs d’une marque, les prix affichés…
+
+15
+00:00:28,560 --> 00:00:30,360
+il te sort l’information que tu cherches.
+
+16
+00:00:31,030 --> 00:00:32,420
+Le troisième, c’est Playwright.
+
+17
+00:00:32,430 --> 00:00:35,050
+Là, Claude pilote son propre navigateur.
+
+18
+00:00:35,419 --> 00:00:37,930
+Il clique, il remplit les formulaires pour toi, même quand
+
+19
+00:00:37,940 --> 00:00:39,180
+le site n’a pas de connecteur.
+
+20
+00:00:40,519 --> 00:00:43,010
+Et le plus étonnant, c’est le quatrième : Composio.
+
+21
+00:00:43,459 --> 00:00:45,459
+Il relie Claude à plus de mille applications.
+
+22
+00:00:45,699 --> 00:00:47,919
+Gmail, Notion, Slack, ton agenda…
+
+23
+00:00:48,540 --> 00:00:50,809
+Au lieu de les brancher une par une, tu passes par une
+
+24
+00:00:50,819 --> 00:00:51,419
+seule porte.
+
+25
+00:00:51,830 --> 00:00:53,350
+Tu veux la consigne qui installe les quatre ?
+
+26
+00:00:53,570 --> 00:00:54,670
+Commente « branche ».
+
+27
+00:00:55,019 --> 00:00:56,640
+Abonne-toi, et Riko t’envoie le guide !
