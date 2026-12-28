@@ -8,7 +8,7 @@ from pubs import PUBS
 from paquet import T, public
 RAC=os.path.abspath(ICI+"/../../.."); BASE=RAC+"/journal-assets/jeux"
 F="docs/fiche-google-play/"
-CAP={"album-mondial":F+"visuels/telephone/*","atelier-des-merveilles":F+"captures/telephone-*","cafe-des-marees":F+"images/telephone/*","clavier-magique":F+"visuels/telephone/*","colonie-soleil":"store/captures/brutes/*",
+CAP={"album-mondial":F+"visuels/telephone/[168]*","atelier-des-merveilles":F+"captures/telephone-*","cafe-des-marees":F+"images/telephone/*","clavier-magique":F+"visuels/telephone/*","colonie-soleil":"store/captures/brutes/*",
 "course-des-quatre-jardins":F+"telephone/*","course-des-toits":F+"telephone/*","cube-jardin":F+"captures/telephone/*","nuit-chauve-souris":F+"images/telephone-*","pelotes-et-tricots":"store/fr-FR/images/telephone/*","phare-des-brumes":F+"captures/*",
 "pronoclip":"docs/ecrans/*","sortie-des-lucioles":"store/fr-FR/images/captures-telephone/*","suspens-legumes":F+"assets/telephone/*","vegefruite":"store/visuels/telephone/*","vegefruite-monde":"communication/store/telephone/*","riko":"play/captures/*"}
 VID=[("gameplay-vertical-1080x1920.mp4","pub-tiktok-1080x1920.mp4"),("presentation-verticale-1080x1920.mp4","presentation-verticale-1080x1920.mp4"),("presentation-youtube-1920x1080.mp4","presentation-youtube-1920x1080.mp4"),
@@ -17,6 +17,7 @@ VID=[("gameplay-vertical-1080x1920.mp4","pub-tiktok-1080x1920.mp4"),("presentati
 ORDRE="riko vegefruite suspens-legumes vegefruite-monde cube-jardin course-des-toits pelotes-et-tricots sortie-des-lucioles phare-des-brumes atelier-des-merveilles cafe-des-marees course-des-quatre-jardins nuit-chauve-souris colonie-soleil album-mondial clavier-magique pronoclip".split()
 def projet(s): return "ecole-de-riko" if s=="riko" else s
 def captures(s):
+    if s=="phare-des-brumes": return sorted(glob.glob("/tmp/claude-0/s/330947852493/scratchpad/phare/*.png"))
     R="/home/user/"+APPS[s].get("depot",s)+"/"; f=sorted(x for x in glob.glob(R+CAP[s]) if x.lower().endswith((".png",".jpg",".webp"))); assert len(f)>=3,(s,f); return f[:4]
 def vtt(a,b): open(b,"w").write("WEBVTT\n\n"+"\n".join(l.replace(",",".") if "-->" in l else l for l in open(a).read().split("\n")))
 def copier(O):
