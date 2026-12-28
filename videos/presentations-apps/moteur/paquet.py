@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """paquet.py <sorties> <slug>... : range vidéos, miniatures, sous-titres, textes et manifeste dans communication/ de chaque dépôt.
 Ne publie rien. Les fichiers existants du dépôt ne sont pas remplacés (sauf une version précédente de ce même dossier)."""
-import sys, os, json, shutil, subprocess, urllib.request, urllib.error
+import sys, os, time, json, shutil, subprocess, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from apps import APPS
 from pubs import PUBS
@@ -39,6 +39,8 @@ def faire(O, s):
     A = APPS[s]; phrase, fait, accroche, tags = T[s]; R = "/home/user/"+A.get("depot",s); C = R+"/communication"; nom, prix, paq = A["nom"], A["prix"], A["paquet"]; pub = public(paq)
     for d in ("videos","images"): os.makedirs(f"{C}/{d}", exist_ok=True)
     F = [("presentation-verticale-1080x1920.mp4","videos"),("presentation-youtube-1920x1080.mp4","videos"),("couverture-verticale-1080x1920.jpg","images"),("miniature-youtube-1280x720.jpg","images"),("sous-titres-fr.srt","videos"),("gameplay-vertical-1080x1920.mp4","videos"),("couverture-gameplay-1080x1920.jpg","images"),("sous-titres-gameplay-fr.srt","videos")]
+    F = [x for x in F if os.path.exists(f"{O}/{s}/{x[0]}") and not (x[0].endswith("mp4") and time.time()-os.path.getmtime(f"{O}/{s}/{x[0]}")<20)]; jeu = any("gameplay" in f and f.endswith("mp4") for f,_ in F)
+    if not jeu: F = [x for x in F if "gameplay" not in x[0]]
     for f, d in F: shutil.copyfile(f"{O}/{s}/{f}", f"{C}/{d}/{f}")
     tg = tags.split(); h = lambda n: " ".join("#"+t for t in tg[:n]); L = {r: lien(paq, r) for r in ("instagram","facebook","tiktok","youtube")}
     ad = "Réservé aux plus de 18 ans. " if s in ("vegefruite","pronoclip") else ""; ph, pf = PUBS[s]["scenes"][0][0], PUBS[s]["scenes"][-1][0]
@@ -88,7 +90,7 @@ Fichier : `videos/presentation-youtube-1920x1080.mp4` · Miniature : `images/min
 Version Short : `videos/presentation-verticale-1080x1920.mp4`
 
 # Pub de gameplay (verticale, une minute au plus)
-
+{"" if jeu else chr(10)+"⏳ Fichier en cours de rendu : il sera ajouté sur cette branche. Ne rien publier de cette partie avant."+chr(10)}
 Fichier : `videos/gameplay-vertical-1080x1920.mp4` · Couverture : `images/couverture-gameplay-1080x1920.jpg` · Sous-titres : `videos/sous-titres-gameplay-fr.srt`
 
 ## TIKTOK (pub)
@@ -138,6 +140,7 @@ Prix : {prix}. Disponible sur Google Play : {L['youtube']}
 | Package | `{paq}` |
 | Prix dans la vidéo | {prix} (donné par Mika) |
 | Fiche Google Play | {etat} |
+| Pub de gameplay | {"présente" if jeu else "en cours de rendu, à venir sur cette branche"} |
 | Publication | aucune ; oui écrit de Mika nécessaire |
 
 ## Fichiers
@@ -174,8 +177,8 @@ Montage : `videos/presentations-apps/` du dépôt `PrendsTaPart/Video`.
     if rel:
         t = open(rel).read() if os.path.exists(rel) else f"# Relais Muse : {nom}\n"; k = "\n## Vidéos de présentation (28 décembre 2026)\n"; t = t.split(k)[0].rstrip()+"\n"
         t += k+f"""
-- Fait : présentation verticale et horizontale de 30 s, pub de gameplay verticale d'une minute au plus, miniature, couvertures, sous-titres, textes et manifeste (`communication/PRESENTATION-MANIFEST.md`).
-- Reste : relecture et oui écrit de Mika.
+- Fait : présentation verticale et horizontale de 30 s, {'pub de gameplay verticale d’une minute au plus, ' if jeu else ''} miniature, couvertures, sous-titres, textes et manifeste (`communication/PRESENTATION-MANIFEST.md`).
+- Reste : {'' if jeu else 'pub de gameplay (rendu en cours), '}relecture et oui écrit de Mika.
 - Blocage : {'aucun, la fiche Google Play est publique.' if pub else 'fiche Google Play non publique. Ne pas publier la vidéo avant sa mise en ligne.'}
 """
         open(rel,"w").write(t)
