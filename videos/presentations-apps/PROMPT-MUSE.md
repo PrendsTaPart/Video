@@ -27,23 +27,23 @@ Les dépôts, dans l'ordre de publication proposé :
 
 | Jour | Jeu | Dépôt GitHub | Prix | Fiche Google Play | État au 28/12/2026 |
 |---|---|---|---|---|---|
-| 1 | L'école de Riko | https://github.com/braindcode1/app-flutter-renardo | 9,90 € | https://play.google.com/store/apps/details?id=com.braindcode.renardeau.payant | en ligne |
-| 2 | Végéfruité **(18+)** | https://github.com/braindcode1/vegefruite | 6,99 € | https://play.google.com/store/apps/details?id=com.braindcode.vegefruite | en ligne |
-| 3 | Suspens & Légumes | https://github.com/braindcode1/suspens-legumes | 2,99 € | https://play.google.com/store/apps/details?id=com.braindcode.suspenslegumes | en ligne |
-| 4 | Végéfruité Monde | https://github.com/braindcode1/vegefruite-monde | 4,99 € | https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde | pas encore publique |
-| 5 | Cube Jardin | https://github.com/braindcode1/cube-jardin | 2,99 € | https://play.google.com/store/apps/details?id=com.braindcode.cubejardin | pas encore publique |
-| 6 | Course des Toits | https://github.com/braindcode1/course-des-toits | 5,99 € | https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits | pas encore publique |
-| 7 | Pelotes & Tricots | https://github.com/braindcode1/pelotes-et-tricots | 3,99 € | https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots | pas encore publique |
-| 8 | Sortie des Lucioles | https://github.com/braindcode1/sortie-des-lucioles | 2,99 € | https://play.google.com/store/apps/details?id=com.braindcode.sortiedeslucioles | pas encore publique |
-| 9 | Phare des Brumes | https://github.com/braindcode1/phare-des-brumes | 5,99 € | https://play.google.com/store/apps/details?id=com.braindcode.pharedesbrumes | pas encore publique |
-| 10 | Atelier des Merveilles | https://github.com/braindcode1/atelier-des-merveilles | 6,99 € | https://play.google.com/store/apps/details?id=com.braindcode.atelier_des_merveilles | pas encore publique |
-| 11 | Café des Marées | https://github.com/braindcode1/cafe-des-marees | 7,99 € | https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees | pas encore publique |
-| 12 | Course des Quatre Jardins | https://github.com/braindcode1/course-des-quatre-jardins | 3,99 € | https://play.google.com/store/apps/details?id=fr.braindcode.course_des_quatre_jardins | pas encore publique |
-| 13 | Nuit de la Chauve-Souris | https://github.com/braindcode1/nuit-chauve-souris | 2,99 € | https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris | pas encore publique |
-| 14 | Colonie Soleil | https://github.com/braindcode1/colonie-soleil | 4,99 € | https://play.google.com/store/apps/details?id=com.braindcode.coloniesoleil | pas encore publique |
-| 15 | Album Mondial | https://github.com/braindcode1/album-mondial | 4,99 € | https://play.google.com/store/apps/details?id=com.braindcode.albummondial | pas encore publique |
-| 16 | Clavier Magique | https://github.com/braindcode1/clavier-magique | 39,99 € | https://play.google.com/store/apps/details?id=com.braindcode.claviermagique | pas encore publique |
-| 17 | Pronoclip **(18+)** | https://github.com/braindcode1/pronoclip | 9,99 € | https://play.google.com/store/apps/details?id=com.braindcode.pronoclip | pas encore publique |
+| 1 | L'école de Riko | https://github.com/braindcode1/app-flutter-renardo ([PR](https://github.com/braindcode1/App-flutter-renardo/pull/102)) | 9,90 € | https://play.google.com/store/apps/details?id=com.braindcode.renardeau.payant | en ligne |
+| 2 | Végéfruité **(18+)** | https://github.com/braindcode1/vegefruite ([PR](https://github.com/braindcode1/vegefruite/pull/4)) | 6,99 € | https://play.google.com/store/apps/details?id=com.braindcode.vegefruite | en ligne |
+| 3 | Suspens & Légumes | https://github.com/braindcode1/suspens-legumes ([PR](https://github.com/braindcode1/suspens-legumes/pull/3)) | 2,99 € | https://play.google.com/store/apps/details?id=com.braindcode.suspenslegumes | en ligne |
+| 4 | Végéfruité Monde | https://github.com/braindcode1/vegefruite-monde ([PR](https://github.com/braindcode1/vegefruite-monde/pull/3)) | 4,99 € | https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde | pas encore publique |
+| 5 | Cube Jardin | https://github.com/braindcode1/cube-jardin ([PR](https://github.com/braindcode1/cube-jardin/pull/4)) | 2,99 € | https://play.google.com/store/apps/details?id=com.braindcode.cubejardin | pas encore publique |
+| 6 | Course des Toits | https://github.com/braindcode1/course-des-toits ([PR](https://github.com/braindcode1/course-des-toits/pull/3)) | 5,99 € | https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits | pas encore publique |
+| 7 | Pelotes & Tricots | https://github.com/braindcode1/pelotes-et-tricots ([PR](https://github.com/braindcode1/pelotes-et-tricots/pull/2)) | 3,99 € | https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots | pas encore publique |
+| 8 | Sortie des Lucioles | https://github.com/braindcode1/sortie-des-lucioles ([PR](https://github.com/braindcode1/sortie-des-lucioles/pull/2)) | 2,99 € | https://play.google.com/store/apps/details?id=com.braindcode.sortiedeslucioles | pas encore publique |
+| 9 | Phare des Brumes | https://github.com/braindcode1/phare-des-brumes ([PR](https://github.com/braindcode1/phare-des-brumes/pull/1)) | 5,99 € | https://play.google.com/store/apps/details?id=com.braindcode.pharedesbrumes | pas encore publique |
+| 10 | Atelier des Merveilles | https://github.com/braindcode1/atelier-des-merveilles ([PR](https://github.com/braindcode1/atelier-des-merveilles/pull/4)) | 6,99 € | https://play.google.com/store/apps/details?id=com.braindcode.atelier_des_merveilles | pas encore publique |
+| 11 | Café des Marées | https://github.com/braindcode1/cafe-des-marees ([PR](https://github.com/braindcode1/cafe-des-marees/pull/3)) | 7,99 € | https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees | pas encore publique |
+| 12 | Course des Quatre Jardins | https://github.com/braindcode1/course-des-quatre-jardins ([PR](https://github.com/braindcode1/course-des-quatre-jardins/pull/4)) | 3,99 € | https://play.google.com/store/apps/details?id=fr.braindcode.course_des_quatre_jardins | pas encore publique |
+| 13 | Nuit de la Chauve-Souris | https://github.com/braindcode1/nuit-chauve-souris ([PR](https://github.com/braindcode1/nuit-chauve-souris/pull/5)) | 2,99 € | https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris | pas encore publique |
+| 14 | Colonie Soleil | https://github.com/braindcode1/colonie-soleil ([PR](https://github.com/braindcode1/colonie-soleil/pull/2)) | 4,99 € | https://play.google.com/store/apps/details?id=com.braindcode.coloniesoleil | pas encore publique |
+| 15 | Album Mondial | https://github.com/braindcode1/album-mondial ([PR](https://github.com/braindcode1/album-mondial/pull/6)) | 4,99 € | https://play.google.com/store/apps/details?id=com.braindcode.albummondial | pas encore publique |
+| 16 | Clavier Magique | https://github.com/braindcode1/clavier-magique ([PR](https://github.com/braindcode1/clavier-magique/pull/4)) | 39,99 € | https://play.google.com/store/apps/details?id=com.braindcode.claviermagique | pas encore publique |
+| 17 | Pronoclip **(18+)** | https://github.com/braindcode1/pronoclip ([PR](https://github.com/braindcode1/pronoclip/pull/5)) | 9,99 € | https://play.google.com/store/apps/details?id=com.braindcode.pronoclip | pas encore publique |
 
 La vidéo qui présente tous les jeux est dans le dépôt public https://github.com/PrendsTaPart/Video, branche `claude/upbeat-feynman-tr6usw`, dossier `videos/presentations-apps/collection/` : `un-jeu-par-jour-vertical-1080x1920.mp4` (TikTok, Instagram, Facebook, Short), `un-jeu-par-jour-youtube-1920x1080.mp4` (YouTube), leurs couvertures, les sous-titres et `TEXTES.md`.
 
