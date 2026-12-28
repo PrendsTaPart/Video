@@ -1,0 +1,3169 @@
+[
+ {
+  "slug": "ecole-de-riko",
+  "depot": "riko",
+  "public": true,
+  "projet": {
+   "slug": "ecole-de-riko",
+   "nom": "L'école de Riko",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.renardeau.payant",
+   "categorie": "moi",
+   "hook": "L'école… avec un lapin à lunettes ?",
+   "punchline": "Enfin une école... où on a le droit de faire la course !",
+   "description": "Une école du CP à la sixième : un prof rigolo raconte la leçon, puis on joue, en kart, dans six mondes. Un enfant et une classe compris ; les autres classes s'ajoutent par un achat unique. Sans publicité ni abonnement. Prix : 9,90 €.",
+   "charte": {
+    "couleur_principale": "#e8701a",
+    "couleur_secondaire": "#ffb52e",
+    "couleur_fond": "#0f3327",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": [
+    {
+     "type": "android",
+     "libelle": "Google Play",
+     "url": "https://play.google.com/store/apps/details?id=com.braindcode.renardeau.payant"
+    }
+   ]
+  },
+  "assets": [
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "L'école de Riko · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "L'école de Riko · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "L'école de Riko · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "L'école de Riko · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "L'école de Riko · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "L'école de Riko · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "L'école de Riko · Icône officielle",
+    "source": "Fichier officiel du dépôt App-flutter-renardo",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/capture-1.png",
+    "categorie": "ecran",
+    "titre": "L'école de Riko · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt App-flutter-renardo",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/capture-2.png",
+    "categorie": "ecran",
+    "titre": "L'école de Riko · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt App-flutter-renardo",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/capture-3.png",
+    "categorie": "ecran",
+    "titre": "L'école de Riko · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt App-flutter-renardo",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "ecole-de-riko",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/capture-4.png",
+    "categorie": "ecran",
+    "titre": "L'école de Riko · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt App-flutter-renardo",
+    "tags": [
+     "jeux-braindcode",
+     "ecole-de-riko"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 157,
+   "serie": "quotidien",
+   "projet_slug": "ecole-de-riko",
+   "titre": "L'école de Riko : L'école… avec un lapin à lunettes ?",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/ecole-de-riko/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "ecole-de-riko"
+   ],
+   "texte": "Quatrième sur quatre. Riko est dernier... et pourtant, il va gagner. Regarde bien !\n\nUne école du CP à la sixième : un prof rigolo raconte la leçon, puis on joue, en kart, dans six mondes.\nUn enfant et une classe compris ; les autres classes s'ajoutent par un achat unique. Sans publicité ni abonnement.\n\nL'école de Riko, 9,90 € sur Google Play.\n\nEnfin une école... où on a le droit de faire la course !"
+  }
+ },
+ {
+  "slug": "vegefruite",
+  "depot": "vegefruite",
+  "public": true,
+  "projet": {
+   "slug": "vegefruite",
+   "nom": "Végéfruité",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.vegefruite",
+   "categorie": "moi",
+   "hook": "Et si tes fruits faisaient leur cinéma ?",
+   "punchline": "Attention... tes tomates vont demander un cachet !",
+   "description": "Touche une histoire : tes fruits la jouent en 3D. Change le décor, les personnages et les paroles, puis partage ta vidéo. Réservé aux plus de 18 ans. Prix : 6,99 €.",
+   "charte": {
+    "couleur_principale": "#b8124f",
+    "couleur_secondaire": "#ffd42e",
+    "couleur_fond": "#3a1038",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": [
+    {
+     "type": "android",
+     "libelle": "Google Play",
+     "url": "https://play.google.com/store/apps/details?id=com.braindcode.vegefruite"
+    }
+   ]
+  },
+  "assets": [
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Végéfruité · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Végéfruité · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Végéfruité · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Végéfruité · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Végéfruité · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Végéfruité · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Végéfruité · Icône officielle",
+    "source": "Fichier officiel du dépôt vegefruite",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Végéfruité · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt vegefruite",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Végéfruité · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt vegefruite",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Végéfruité · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt vegefruite",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "vegefruite",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Végéfruité · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt vegefruite",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 158,
+   "serie": "quotidien",
+   "projet_slug": "vegefruite",
+   "titre": "Végéfruité : Et si tes fruits faisaient leur cinéma ?",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "vegefruite"
+   ],
+   "texte": "Deux amies. Un seul bonbon. Et ça va très mal finir...\n\nTouche une histoire : tes fruits la jouent en 3D. Change le décor, les personnages et les paroles, puis partage ta vidéo.\nRéservé aux plus de 18 ans.\n\nVégéfruité, 6,99 € sur Google Play.\n\nAttention... tes tomates vont demander un cachet !"
+  }
+ },
+ {
+  "slug": "suspens-legumes",
+  "depot": "suspens-legumes",
+  "public": true,
+  "projet": {
+   "slug": "suspens-legumes",
+   "nom": "Suspens & Légumes",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.suspenslegumes",
+   "categorie": "moi",
+   "hook": "Un secret. Un héritage. Une trahison…",
+   "punchline": "Et toi... tu ferais confiance à une aubergine ?",
+   "description": "Des histoires d'une minute, et c'est toi qui votes pour la suite. Crée aussi ton épisode en trois gestes. Sans publicité et sans compte. Prix : 2,99 €.",
+   "charte": {
+    "couleur_principale": "#e5392f",
+    "couleur_secondaire": "#ffd23a",
+    "couleur_fond": "#24103f",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": [
+    {
+     "type": "android",
+     "libelle": "Google Play",
+     "url": "https://play.google.com/store/apps/details?id=com.braindcode.suspenslegumes"
+    }
+   ]
+  },
+  "assets": [
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Suspens & Légumes · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Suspens & Légumes · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Suspens & Légumes · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Suspens & Légumes · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Suspens & Légumes · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Suspens & Légumes · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Suspens & Légumes · Icône officielle",
+    "source": "Fichier officiel du dépôt suspens-legumes",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/capture-1.jpg",
+    "categorie": "ecran",
+    "titre": "Suspens & Légumes · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt suspens-legumes",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/capture-2.jpg",
+    "categorie": "ecran",
+    "titre": "Suspens & Légumes · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt suspens-legumes",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/capture-3.jpg",
+    "categorie": "ecran",
+    "titre": "Suspens & Légumes · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt suspens-legumes",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "suspens-legumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/capture-4.jpg",
+    "categorie": "ecran",
+    "titre": "Suspens & Légumes · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt suspens-legumes",
+    "tags": [
+     "jeux-braindcode",
+     "suspens-legumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 159,
+   "serie": "quotidien",
+   "projet_slug": "suspens-legumes",
+   "titre": "Suspens & Légumes : Un secret. Un héritage. Une trahison…",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/suspens-legumes/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "suspens-legumes"
+   ],
+   "texte": "La recette secrète a été volée. Et le coupable... est dans cette pièce !\n\nDes histoires d'une minute, et c'est toi qui votes pour la suite. Crée aussi ton épisode en trois gestes.\nSans publicité et sans compte.\n\nSuspens & Légumes, 2,99 € sur Google Play.\n\nEt toi... tu ferais confiance à une aubergine ?"
+  }
+ },
+ {
+  "slug": "vegefruite-monde",
+  "depot": "vegefruite-monde",
+  "public": false,
+  "projet": {
+   "slug": "vegefruite-monde",
+   "nom": "Végéfruité Monde",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde",
+   "categorie": "moi",
+   "hook": "Une fraise. Une mission. Sauver les graines !",
+   "punchline": "Enfin des légumes... dont tout le monde va redemander !",
+   "description": "Explore un grand potager en 3D : saute, cours, deviens géant et saute sur le Baron Doryphore. Six héros à débloquer, sans publicité, même sans internet. Prix : 4,99 €.",
+   "charte": {
+    "couleur_principale": "#e8432e",
+    "couleur_secondaire": "#ffe14d",
+    "couleur_fond": "#1f4d17",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Végéfruité Monde · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Végéfruité Monde · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Végéfruité Monde · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Végéfruité Monde · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Végéfruité Monde · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Végéfruité Monde · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Végéfruité Monde · Icône officielle",
+    "source": "Fichier officiel du dépôt vegefruite-monde",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/capture-1.jpg",
+    "categorie": "ecran",
+    "titre": "Végéfruité Monde · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt vegefruite-monde",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/capture-2.jpg",
+    "categorie": "ecran",
+    "titre": "Végéfruité Monde · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt vegefruite-monde",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/capture-3.jpg",
+    "categorie": "ecran",
+    "titre": "Végéfruité Monde · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt vegefruite-monde",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080
+   },
+   {
+    "projet_slug": "vegefruite-monde",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/capture-4.jpg",
+    "categorie": "ecran",
+    "titre": "Végéfruité Monde · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt vegefruite-monde",
+    "tags": [
+     "jeux-braindcode",
+     "vegefruite-monde"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080
+   }
+  ],
+  "episode": {
+   "episode": 160,
+   "serie": "quotidien",
+   "projet_slug": "vegefruite-monde",
+   "titre": "Végéfruité Monde : Une fraise. Une mission. Sauver les graines !",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/vegefruite-monde/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "vegefruite-monde"
+   ],
+   "texte": "C'est une fraise. Lui, c'est un géant qui lance des patates. Et devine qui va gagner ?\n\nExplore un grand potager en 3D : saute, cours, deviens géant et saute sur le Baron Doryphore.\nSix héros à débloquer, sans publicité, même sans internet.\n\nVégéfruité Monde, 4,99 € sur Google Play.\n\nEnfin des légumes... dont tout le monde va redemander !"
+  }
+ },
+ {
+  "slug": "cube-jardin",
+  "depot": "cube-jardin",
+  "public": false,
+  "projet": {
+   "slug": "cube-jardin",
+   "nom": "Cube Jardin",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.cubejardin",
+   "categorie": "moi",
+   "hook": "Un rang plein… et tout fleurit !",
+   "punchline": "Après ça, tu ne regarderas plus jamais... une tomate de la même façon !",
+   "description": "Pose tes semis, remplis un rang et compose un bouquet. Plus de place ? Fais tomber la pluie. 200 niveaux, sans chrono, même sans internet. Prix : 2,99 €.",
+   "charte": {
+    "couleur_principale": "#e8542f",
+    "couleur_secondaire": "#ffd23f",
+    "couleur_fond": "#1d4a1c",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Cube Jardin · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Cube Jardin · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Cube Jardin · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Cube Jardin · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Cube Jardin · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Cube Jardin · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Cube Jardin · Icône officielle",
+    "source": "Fichier officiel du dépôt cube-jardin",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Cube Jardin · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt cube-jardin",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Cube Jardin · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt cube-jardin",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Cube Jardin · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt cube-jardin",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cube-jardin",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Cube Jardin · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt cube-jardin",
+    "tags": [
+     "jeux-braindcode",
+     "cube-jardin"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 161,
+   "serie": "quotidien",
+   "projet_slug": "cube-jardin",
+   "titre": "Cube Jardin : Un rang plein… et tout fleurit !",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cube-jardin/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "cube-jardin"
+   ],
+   "texte": "Presque plus de place. Cette grille est perdue... sauf si tu fais ça !\n\nPose tes semis, remplis un rang et compose un bouquet. Plus de place ? Fais tomber la pluie.\n200 niveaux, sans chrono, même sans internet.\n\nCube Jardin, 2,99 € sur Google Play.\n\nAprès ça, tu ne regarderas plus jamais... une tomate de la même façon !"
+  }
+ },
+ {
+  "slug": "course-des-toits",
+  "depot": "course-des-toits",
+  "public": false,
+  "projet": {
+   "slug": "course-des-toits",
+   "nom": "Course des Toits",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits",
+   "categorie": "moi",
+   "hook": "La pigeonne veut tes croissants !",
+   "punchline": "Allez, cours ! Et surtout... garde un croissant pour toi !",
+   "description": "Change de voie, saute, roule, file en tyrolienne et traverse quatre quartiers. Six livreurs à débloquer, sans compte et hors ligne. Prix : 5,99 €.",
+   "charte": {
+    "couleur_principale": "#e0503a",
+    "couleur_secondaire": "#ffd24a",
+    "couleur_fond": "#3a1f63",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Course des Toits · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Course des Toits · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Course des Toits · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Course des Toits · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Course des Toits · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Course des Toits · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Course des Toits · Icône officielle",
+    "source": "Fichier officiel du dépôt course-des-toits",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Course des Toits · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt course-des-toits",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Course des Toits · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt course-des-toits",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Course des Toits · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt course-des-toits",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-toits",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Course des Toits · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt course-des-toits",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-toits"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 162,
+   "serie": "quotidien",
+   "projet_slug": "course-des-toits",
+   "titre": "Course des Toits : La pigeonne veut tes croissants !",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-toits/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "course-des-toits"
+   ],
+   "texte": "Une pigeonne géante te poursuit. Et elle ne veut qu'une chose : tes croissants !\n\nChange de voie, saute, roule, file en tyrolienne et traverse quatre quartiers.\nSix livreurs à débloquer, sans compte et hors ligne.\n\nCourse des Toits, 5,99 € sur Google Play.\n\nAllez, cours ! Et surtout... garde un croissant pour toi !"
+  }
+ },
+ {
+  "slug": "pelotes-et-tricots",
+  "depot": "pelotes-et-tricots",
+  "public": false,
+  "projet": {
+   "slug": "pelotes-et-tricots",
+   "nom": "Pelotes & Tricots",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots",
+   "categorie": "moi",
+   "hook": "Touche une pelote… elle rejoint sa couleur !",
+   "punchline": "Tu ne sais pas tricoter ? Le chat non plus... et ça marche quand même !",
+   "description": "Range les pelotes par couleur : quatre pareilles, et le panier se ferme. Attention, le chat arrive ! 60 tricots à collectionner, sans chrono, sans publicité, sans internet. Prix : 3,99 €.",
+   "charte": {
+    "couleur_principale": "#c2315f",
+    "couleur_secondaire": "#ffe07a",
+    "couleur_fond": "#5a1d47",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Pelotes & Tricots · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Pelotes & Tricots · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Pelotes & Tricots · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Pelotes & Tricots · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Pelotes & Tricots · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Pelotes & Tricots · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Pelotes & Tricots · Icône officielle",
+    "source": "Fichier officiel du dépôt pelotes-et-tricots",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Pelotes & Tricots · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt pelotes-et-tricots",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Pelotes & Tricots · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt pelotes-et-tricots",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Pelotes & Tricots · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt pelotes-et-tricots",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "pelotes-et-tricots",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Pelotes & Tricots · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt pelotes-et-tricots",
+    "tags": [
+     "jeux-braindcode",
+     "pelotes-et-tricots"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 163,
+   "serie": "quotidien",
+   "projet_slug": "pelotes-et-tricots",
+   "titre": "Pelotes & Tricots : Touche une pelote… elle rejoint sa couleur !",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pelotes-et-tricots/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "pelotes-et-tricots"
+   ],
+   "texte": "Tu ranges tranquillement tes pelotes... et quelqu'un a décidé de t'aider.\n\nRange les pelotes par couleur : quatre pareilles, et le panier se ferme. Attention, le chat arrive !\n60 tricots à collectionner, sans chrono, sans publicité, sans internet.\n\nPelotes & Tricots, 3,99 € sur Google Play.\n\nTu ne sais pas tricoter ? Le chat non plus... et ça marche quand même !"
+  }
+ },
+ {
+  "slug": "sortie-des-lucioles",
+  "depot": "sortie-des-lucioles",
+  "public": false,
+  "projet": {
+   "slug": "sortie-des-lucioles",
+   "nom": "Sortie des Lucioles",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.sortiedeslucioles",
+   "categorie": "moi",
+   "hook": "Laquelle part en premier ?",
+   "punchline": "Et la dernière qui s'en va... éteint la lumière !",
+   "description": "Touche une luciole : si son chemin est libre, elle s'envole. 400 niveaux, un défi chaque jour et un mode zen, même hors ligne. Prix : 2,99 €.",
+   "charte": {
+    "couleur_principale": "#5b46d8",
+    "couleur_secondaire": "#ffe066",
+    "couleur_fond": "#0d1440",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Sortie des Lucioles · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Sortie des Lucioles · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Sortie des Lucioles · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Sortie des Lucioles · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Sortie des Lucioles · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Sortie des Lucioles · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Sortie des Lucioles · Icône officielle",
+    "source": "Fichier officiel du dépôt sortie-des-lucioles",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Sortie des Lucioles · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt sortie-des-lucioles",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Sortie des Lucioles · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt sortie-des-lucioles",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Sortie des Lucioles · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt sortie-des-lucioles",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "sortie-des-lucioles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Sortie des Lucioles · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt sortie-des-lucioles",
+    "tags": [
+     "jeux-braindcode",
+     "sortie-des-lucioles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 164,
+   "serie": "quotidien",
+   "projet_slug": "sortie-des-lucioles",
+   "titre": "Sortie des Lucioles : Laquelle part en premier ?",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/sortie-des-lucioles/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "sortie-des-lucioles"
+   ],
+   "texte": "Une seule de ces lucioles peut partir. Tu touches la mauvaise... et elle reste coincée !\n\nTouche une luciole : si son chemin est libre, elle s'envole.\n400 niveaux, un défi chaque jour et un mode zen, même hors ligne.\n\nSortie des Lucioles, 2,99 € sur Google Play.\n\nEt la dernière qui s'en va... éteint la lumière !"
+  }
+ },
+ {
+  "slug": "phare-des-brumes",
+  "depot": "phare-des-brumes",
+  "public": false,
+  "projet": {
+   "slug": "phare-des-brumes",
+   "nom": "Phare des Brumes",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.pharedesbrumes",
+   "categorie": "moi",
+   "hook": "La brume veut éteindre le phare !",
+   "punchline": "Ce soir, quelqu'un doit laisser la lumière allumée... et c'est toi !",
+   "description": "Pose tes lanternes pour chasser la brume et guide les bateaux jusqu'au port. 8 îles, 120 cartes, sans publicité et hors ligne. Prix : 5,99 €.",
+   "charte": {
+    "couleur_principale": "#e23b30",
+    "couleur_secondaire": "#ffd02e",
+    "couleur_fond": "#0b2550",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Phare des Brumes · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Phare des Brumes · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Phare des Brumes · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Phare des Brumes · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Phare des Brumes · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Phare des Brumes · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Phare des Brumes · Icône officielle",
+    "source": "Fichier officiel du dépôt phare-des-brumes",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Phare des Brumes · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt phare-des-brumes",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Phare des Brumes · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt phare-des-brumes",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Phare des Brumes · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt phare-des-brumes",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "phare-des-brumes",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Phare des Brumes · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt phare-des-brumes",
+    "tags": [
+     "jeux-braindcode",
+     "phare-des-brumes"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 165,
+   "serie": "quotidien",
+   "projet_slug": "phare-des-brumes",
+   "titre": "Phare des Brumes : La brume veut éteindre le phare !",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/phare-des-brumes/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "phare-des-brumes"
+   ],
+   "texte": "Une tempête arrive. Les bateaux sont perdus. Et il ne reste qu'une lumière.\n\nPose tes lanternes pour chasser la brume et guide les bateaux jusqu'au port.\n8 îles, 120 cartes, sans publicité et hors ligne.\n\nPhare des Brumes, 5,99 € sur Google Play.\n\nCe soir, quelqu'un doit laisser la lumière allumée... et c'est toi !"
+  }
+ },
+ {
+  "slug": "atelier-des-merveilles",
+  "depot": "atelier-des-merveilles",
+  "public": false,
+  "projet": {
+   "slug": "atelier-des-merveilles",
+   "nom": "Atelier des Merveilles",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.atelier_des_merveilles",
+   "categorie": "moi",
+   "hook": "Cet atelier dort depuis 100 ans",
+   "punchline": "Pour une fois, tu vas adorer... ranger des jouets !",
+   "description": "Aligne trois jouets en bois, gagne des étoiles et répare les 12 pièces de l'atelier. 300 niveaux, sans publicité et sans compte. Prix : 6,99 €.",
+   "charte": {
+    "couleur_principale": "#dd5a3a",
+    "couleur_secondaire": "#ffcb52",
+    "couleur_fond": "#0f3538",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Atelier des Merveilles · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Atelier des Merveilles · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Atelier des Merveilles · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Atelier des Merveilles · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Atelier des Merveilles · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Atelier des Merveilles · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Atelier des Merveilles · Icône officielle",
+    "source": "Fichier officiel du dépôt atelier-des-merveilles",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/capture-1.jpg",
+    "categorie": "ecran",
+    "titre": "Atelier des Merveilles · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt atelier-des-merveilles",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/capture-2.jpg",
+    "categorie": "ecran",
+    "titre": "Atelier des Merveilles · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt atelier-des-merveilles",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/capture-3.jpg",
+    "categorie": "ecran",
+    "titre": "Atelier des Merveilles · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt atelier-des-merveilles",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "atelier-des-merveilles",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/capture-4.jpg",
+    "categorie": "ecran",
+    "titre": "Atelier des Merveilles · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt atelier-des-merveilles",
+    "tags": [
+     "jeux-braindcode",
+     "atelier-des-merveilles"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 166,
+   "serie": "quotidien",
+   "projet_slug": "atelier-des-merveilles",
+   "titre": "Atelier des Merveilles : Cet atelier dort depuis 100 ans",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/atelier-des-merveilles/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "atelier-des-merveilles"
+   ],
+   "texte": "Tout est gris. Tout est cassé. Et cette petite chouette compte sur toi !\n\nAligne trois jouets en bois, gagne des étoiles et répare les 12 pièces de l'atelier.\n300 niveaux, sans publicité et sans compte.\n\nAtelier des Merveilles, 6,99 € sur Google Play.\n\nPour une fois, tu vas adorer... ranger des jouets !"
+  }
+ },
+ {
+  "slug": "cafe-des-marees",
+  "depot": "cafe-des-marees",
+  "public": false,
+  "projet": {
+   "slug": "cafe-des-marees",
+   "nom": "Café des Marées",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees",
+   "categorie": "moi",
+   "hook": "Elle hérite d'un café… et d'un chat",
+   "punchline": "Voilà, le café est à toi. Enfin... surtout au chat !",
+   "description": "Glisse deux objets pareils : ils fusionnent. Sers les habitants du port et rénove le café, la terrasse et le phare. 60 chapitres, sans publicité, même hors ligne. Prix : 7,99 €.",
+   "charte": {
+    "couleur_principale": "#e2603f",
+    "couleur_secondaire": "#ffcf70",
+    "couleur_fond": "#0f3a40",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Café des Marées · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Café des Marées · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Café des Marées · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Café des Marées · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Café des Marées · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Café des Marées · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Café des Marées · Icône officielle",
+    "source": "Fichier officiel du dépôt cafe-des-marees",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/capture-1.jpg",
+    "categorie": "ecran",
+    "titre": "Café des Marées · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt cafe-des-marees",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/capture-2.jpg",
+    "categorie": "ecran",
+    "titre": "Café des Marées · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt cafe-des-marees",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/capture-3.jpg",
+    "categorie": "ecran",
+    "titre": "Café des Marées · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt cafe-des-marees",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "cafe-des-marees",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/capture-4.jpg",
+    "categorie": "ecran",
+    "titre": "Café des Marées · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt cafe-des-marees",
+    "tags": [
+     "jeux-braindcode",
+     "cafe-des-marees"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 167,
+   "serie": "quotidien",
+   "projet_slug": "cafe-des-marees",
+   "titre": "Café des Marées : Elle hérite d'un café… et d'un chat",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/cafe-des-marees/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "cafe-des-marees"
+   ],
+   "texte": "Elle hérite d'un café poussiéreux... et quelqu'un habite déjà dedans !\n\nGlisse deux objets pareils : ils fusionnent. Sers les habitants du port et rénove le café, la terrasse et le phare.\n60 chapitres, sans publicité, même hors ligne.\n\nCafé des Marées, 7,99 € sur Google Play.\n\nVoilà, le café est à toi. Enfin... surtout au chat !"
+  }
+ },
+ {
+  "slug": "course-des-quatre-jardins",
+  "depot": "course-des-quatre-jardins",
+  "public": false,
+  "projet": {
+   "slug": "course-des-quatre-jardins",
+   "nom": "Course des Quatre Jardins",
+   "url": "https://play.google.com/store/apps/details?id=fr.braindcode.course_des_quatre_jardins",
+   "categorie": "moi",
+   "hook": "Lance le dé ! Qui rentrera en premier ?",
+   "punchline": "La famille, c'est sacré. Sauf... quand c'est toi qui as le dé !",
+   "description": "Quatre familles de fruits font la course : un tunnel, un arrosoir, la pluie… attention aux surprises ! Jusqu'à quatre joueurs sur un seul écran, sans publicité et hors ligne. Prix : 3,99 €.",
+   "charte": {
+    "couleur_principale": "#c9302c",
+    "couleur_secondaire": "#ffe14a",
+    "couleur_fond": "#1e4a1a",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Course des Quatre Jardins · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Course des Quatre Jardins · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Course des Quatre Jardins · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Course des Quatre Jardins · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Course des Quatre Jardins · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Course des Quatre Jardins · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Course des Quatre Jardins · Icône officielle",
+    "source": "Fichier officiel du dépôt course-des-quatre-jardins",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/capture-1.jpg",
+    "categorie": "ecran",
+    "titre": "Course des Quatre Jardins · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt course-des-quatre-jardins",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/capture-2.jpg",
+    "categorie": "ecran",
+    "titre": "Course des Quatre Jardins · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt course-des-quatre-jardins",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/capture-3.jpg",
+    "categorie": "ecran",
+    "titre": "Course des Quatre Jardins · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt course-des-quatre-jardins",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "course-des-quatre-jardins",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/capture-4.jpg",
+    "categorie": "ecran",
+    "titre": "Course des Quatre Jardins · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt course-des-quatre-jardins",
+    "tags": [
+     "jeux-braindcode",
+     "course-des-quatre-jardins"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 168,
+   "serie": "quotidien",
+   "projet_slug": "course-des-quatre-jardins",
+   "titre": "Course des Quatre Jardins : Lance le dé ! Qui rentrera en premier ?",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/course-des-quatre-jardins/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "course-des-quatre-jardins"
+   ],
+   "texte": "Ton pion est presque arrivé... et là, il se met à pleuvoir !\n\nQuatre familles de fruits font la course : un tunnel, un arrosoir, la pluie… attention aux surprises !\nJusqu'à quatre joueurs sur un seul écran, sans publicité et hors ligne.\n\nCourse des Quatre Jardins, 3,99 € sur Google Play.\n\nLa famille, c'est sacré. Sauf... quand c'est toi qui as le dé !"
+  }
+ },
+ {
+  "slug": "nuit-chauve-souris",
+  "depot": "nuit-chauve-souris",
+  "public": false,
+  "projet": {
+   "slug": "nuit-chauve-souris",
+   "nom": "Nuit de la Chauve-Souris",
+   "url": "https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris",
+   "categorie": "moi",
+   "hook": "Chut… la ville noire s'est endormie",
+   "punchline": "Bonne nuit, petits fantômes... la chauve-souris est réveillée !",
+   "description": "Mange les cerises, évite les fantômes… une cerise, et c'est eux qui ont peur ! 40 missions, sans publicité, même sans internet. Prix : 2,99 €.",
+   "charte": {
+    "couleur_principale": "#d92a2a",
+    "couleur_secondaire": "#ffd21f",
+    "couleur_fond": "#15110a",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Nuit de la Chauve-Souris · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Nuit de la Chauve-Souris · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Nuit de la Chauve-Souris · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Nuit de la Chauve-Souris · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Nuit de la Chauve-Souris · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Nuit de la Chauve-Souris · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Nuit de la Chauve-Souris · Icône officielle",
+    "source": "Fichier officiel du dépôt nuit-chauve-souris",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Nuit de la Chauve-Souris · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt nuit-chauve-souris",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Nuit de la Chauve-Souris · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt nuit-chauve-souris",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Nuit de la Chauve-Souris · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt nuit-chauve-souris",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "nuit-chauve-souris",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Nuit de la Chauve-Souris · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt nuit-chauve-souris",
+    "tags": [
+     "jeux-braindcode",
+     "nuit-chauve-souris"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 169,
+   "serie": "quotidien",
+   "projet_slug": "nuit-chauve-souris",
+   "titre": "Nuit de la Chauve-Souris : Chut… la ville noire s'est endormie",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/nuit-chauve-souris/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "nuit-chauve-souris"
+   ],
+   "texte": "Ces fantômes te poursuivent. Mais dans une minute... c'est toi qui vas les attraper !\n\nMange les cerises, évite les fantômes… une cerise, et c'est eux qui ont peur !\n40 missions, sans publicité, même sans internet.\n\nNuit de la Chauve-Souris, 2,99 € sur Google Play.\n\nBonne nuit, petits fantômes... la chauve-souris est réveillée !"
+  }
+ },
+ {
+  "slug": "colonie-soleil",
+  "depot": "colonie-soleil",
+  "public": false,
+  "projet": {
+   "slug": "colonie-soleil",
+   "nom": "Colonie Soleil",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.coloniesoleil",
+   "categorie": "moi",
+   "hook": "Touche la fleur… la colonie se réveille !",
+   "punchline": "Pour une fois... tu seras content de voir des fourmis à la maison !",
+   "description": "Récolte des graines, fais naître tes fourmis et creuse de nouvelles chambres. 40 mosaïques à révéler, 30 insectes à rencontrer, sans publicité. Prix : 4,99 €.",
+   "charte": {
+    "couleur_principale": "#3f9d3a",
+    "couleur_secondaire": "#ffd13b",
+    "couleur_fond": "#4a2a10",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Colonie Soleil · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Colonie Soleil · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Colonie Soleil · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Colonie Soleil · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Colonie Soleil · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Colonie Soleil · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Colonie Soleil · Icône officielle",
+    "source": "Fichier officiel du dépôt colonie-soleil",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Colonie Soleil · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt colonie-soleil",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Colonie Soleil · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt colonie-soleil",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Colonie Soleil · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt colonie-soleil",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "colonie-soleil",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Colonie Soleil · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt colonie-soleil",
+    "tags": [
+     "jeux-braindcode",
+     "colonie-soleil"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 170,
+   "serie": "quotidien",
+   "projet_slug": "colonie-soleil",
+   "titre": "Colonie Soleil : Touche la fleur… la colonie se réveille !",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/colonie-soleil/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "colonie-soleil"
+   ],
+   "texte": "Une petite graine. Une petite fourmi. Et regarde ce que ça va devenir !\n\nRécolte des graines, fais naître tes fourmis et creuse de nouvelles chambres.\n40 mosaïques à révéler, 30 insectes à rencontrer, sans publicité.\n\nColonie Soleil, 4,99 € sur Google Play.\n\nPour une fois... tu seras content de voir des fourmis à la maison !"
+  }
+ },
+ {
+  "slug": "album-mondial",
+  "depot": "album-mondial",
+  "public": false,
+  "projet": {
+   "slug": "album-mondial",
+   "nom": "Album Mondial",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.albummondial",
+   "categorie": "moi",
+   "hook": "Qui se cache dans la pochette ?",
+   "punchline": "Et ce soir, à table... c'est toi qui poses les questions !",
+   "description": "Ouvre des pochettes, collectionne les cartes de 48 pays et joue aux drapeaux. Sans publicité et sans compte. Prix : 4,99 €.",
+   "charte": {
+    "couleur_principale": "#e8472f",
+    "couleur_secondaire": "#ffc61a",
+    "couleur_fond": "#26067a",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Album Mondial · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Album Mondial · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Album Mondial · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Album Mondial · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Album Mondial · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Album Mondial · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Album Mondial · Icône officielle",
+    "source": "Fichier officiel du dépôt album-mondial",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Album Mondial · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt album-mondial",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Album Mondial · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt album-mondial",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "album-mondial",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Album Mondial · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt album-mondial",
+    "tags": [
+     "jeux-braindcode",
+     "album-mondial"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 171,
+   "serie": "quotidien",
+   "projet_slug": "album-mondial",
+   "titre": "Album Mondial : Qui se cache dans la pochette ?",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/album-mondial/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "album-mondial"
+   ],
+   "texte": "Une pochette. Cinq cartes. Et peut-être celle qui te manque...\n\nOuvre des pochettes, collectionne les cartes de 48 pays et joue aux drapeaux.\nSans publicité et sans compte.\n\nAlbum Mondial, 4,99 € sur Google Play.\n\nEt ce soir, à table... c'est toi qui poses les questions !"
+  }
+ },
+ {
+  "slug": "clavier-magique",
+  "depot": "clavier-magique",
+  "public": false,
+  "projet": {
+   "slug": "clavier-magique",
+   "nom": "Clavier Magique",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.claviermagique",
+   "categorie": "moi",
+   "hook": "Ta première chanson au piano ?",
+   "punchline": "Préviens tes voisins... ils vont demander un rappel !",
+   "description": "Suis la touche dorée : si tu hésites, la musique t'attend. 40 petites leçons, 52 morceaux et un studio. Un seul achat, sans abonnement. Prix : 39,99 €.",
+   "charte": {
+    "couleur_principale": "#d8452f",
+    "couleur_secondaire": "#ffc83a",
+    "couleur_fond": "#0c3a35",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Clavier Magique · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Clavier Magique · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Clavier Magique · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Clavier Magique · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Clavier Magique · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Clavier Magique · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Clavier Magique · Icône officielle",
+    "source": "Fichier officiel du dépôt clavier-magique",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Clavier Magique · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt clavier-magique",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Clavier Magique · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt clavier-magique",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Clavier Magique · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt clavier-magique",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "clavier-magique",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Clavier Magique · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt clavier-magique",
+    "tags": [
+     "jeux-braindcode",
+     "clavier-magique"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   }
+  ],
+  "episode": {
+   "episode": 172,
+   "serie": "quotidien",
+   "projet_slug": "clavier-magique",
+   "titre": "Clavier Magique : Ta première chanson au piano ?",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/clavier-magique/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "clavier-magique"
+   ],
+   "texte": "Tu n'as jamais touché un piano ? Parfait. Écoute ce que tu vas jouer !\n\nSuis la touche dorée : si tu hésites, la musique t'attend.\n40 petites leçons, 52 morceaux et un studio. Un seul achat, sans abonnement.\n\nClavier Magique, 39,99 € sur Google Play.\n\nPréviens tes voisins... ils vont demander un rappel !"
+  }
+ },
+ {
+  "slug": "pronoclip",
+  "depot": "pronoclip",
+  "public": false,
+  "projet": {
+   "slug": "pronoclip",
+   "nom": "Pronoclip",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.pronoclip",
+   "categorie": "moi",
+   "hook": "Ton prono de foot, en vidéo !",
+   "punchline": "Tu peux te tromper de score... mais au moins, avec style !",
+   "description": "Choisis un match, puis ton prono : l'action s'anime en 3D et ta vidéo est prête à partager. Réservé aux plus de 18 ans. Aucun pari, aucun argent : juste pour le plaisir. Aide : Joueurs Info Service, 09 74 75 13 13. Prix : 9,99 €.",
+   "charte": {
+    "couleur_principale": "#0c0c0c",
+    "couleur_secondaire": "#ffffff",
+    "couleur_fond": "#0a2a12",
+    "couleur_texte": "#FFFFFF"
+   },
+   "liens": []
+  },
+  "assets": [
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/pub-tiktok-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Pronoclip · Pub TikTok verticale",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/couverture-pub-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/sous-titres-pub-fr.vtt"
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/presentation-verticale-1080x1920.mp4",
+    "categorie": "video",
+    "titre": "Pronoclip · Présentation verticale 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/couverture-presentation-1080x1920.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/presentation-youtube-1920x1080.mp4",
+    "categorie": "video",
+    "titre": "Pronoclip · Présentation YouTube 30 s",
+    "source": "Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1920,
+    "hauteur": 1080,
+    "poster": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/miniature-youtube-1280x720.jpg",
+    "sous_titres": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/sous-titres-presentation-fr.vtt"
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/couverture-pub-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Pronoclip · Couverture de la pub",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/couverture-presentation-1080x1920.jpg",
+    "categorie": "image",
+    "titre": "Pronoclip · Couverture de la présentation",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1080,
+    "hauteur": 1920
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/miniature-youtube-1280x720.jpg",
+    "categorie": "image",
+    "titre": "Pronoclip · Miniature YouTube",
+    "source": "Montage Braindcode, vrais écrans",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1280,
+    "hauteur": 720
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/icone-officielle-512.png",
+    "categorie": "icone",
+    "titre": "Pronoclip · Icône officielle",
+    "source": "Fichier officiel du dépôt pronoclip",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 512,
+    "hauteur": 512
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/capture-1.png",
+    "categorie": "ecran",
+    "titre": "Pronoclip · Capture réelle 1",
+    "source": "Capture réelle de l'application, dépôt pronoclip",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1080,
+    "hauteur": 1980
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/capture-2.png",
+    "categorie": "ecran",
+    "titre": "Pronoclip · Capture réelle 2",
+    "source": "Capture réelle de l'application, dépôt pronoclip",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1080,
+    "hauteur": 1980
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/capture-3.png",
+    "categorie": "ecran",
+    "titre": "Pronoclip · Capture réelle 3",
+    "source": "Capture réelle de l'application, dépôt pronoclip",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1080,
+    "hauteur": 1980
+   },
+   {
+    "projet_slug": "pronoclip",
+    "url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/capture-4.png",
+    "categorie": "ecran",
+    "titre": "Pronoclip · Capture réelle 4",
+    "source": "Capture réelle de l'application, dépôt pronoclip",
+    "tags": [
+     "jeux-braindcode",
+     "pronoclip"
+    ],
+    "largeur": 1080,
+    "hauteur": 1980
+   }
+  ],
+  "episode": {
+   "episode": 173,
+   "serie": "quotidien",
+   "projet_slug": "pronoclip",
+   "titre": "Pronoclip : Ton prono de foot, en vidéo !",
+   "video_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/pub-tiktok-1080x1920.mp4",
+   "miniature_url": "https://raw.githubusercontent.com/PrendsTaPart/Video/d8980234e9de8a9dbb8e532193cb5ee9def0ff03/journal-assets/jeux/pronoclip/couverture-pub-1080x1920.jpg",
+   "tags": [
+    "jeux",
+    "un jeu par jour",
+    "pronoclip"
+   ],
+   "texte": "Ce match n'a jamais eu lieu. Et pourtant... regarde cette action !\n\nChoisis un match, puis ton prono : l'action s'anime en 3D et ta vidéo est prête à partager.\nRéservé aux plus de 18 ans. Aucun pari, aucun argent : juste pour le plaisir. Aide : Joueurs Info Service, 09 74 75 13 13.\n\nPronoclip, 9,99 € sur Google Play.\n\nTu peux te tromper de score... mais au moins, avec style !"
+  }
+ }
+]

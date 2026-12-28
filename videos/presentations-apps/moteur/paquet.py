@@ -180,4 +180,5 @@ Montage : `videos/presentations-apps/` du dépôt `PrendsTaPart/Video`.
 """
         open(rel,"w").write(t)
     print(s, "publique" if pub else "404", os.path.relpath(rel,R) if rel else "pas de relais")
-for s in sys.argv[2:]: faire(sys.argv[1], s)
+if __name__ == "__main__":
+    for s in sys.argv[2:]: faire(sys.argv[1], s)
