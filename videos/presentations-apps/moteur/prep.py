@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Prépare une application : plans extraits en images, voix espacée, musique mixée, données JSON.
-Usage : prep.py <travail> <slug>...    (dépôts attendus dans /home/user)"""
+Usage : prep.py <travail> <slug>...    (dépôts attendus dans /home/user)
+Un nom « pub:<slug> » prépare la pub de 60 secondes décrite dans pubs.py."""
 import sys, json, glob, os, re, subprocess, wave
 import numpy as np
 from PIL import Image, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from apps import APPS
+from pubs import PUBS
 ICI = os.path.dirname(os.path.abspath(__file__)); VOIX = os.path.join(ICI, "..", "voix")
 SR, FPS, DUREE = 48000, 30, 30.0
 FIN = 3.0  # maintien après le dernier mot
@@ -19,7 +21,7 @@ def ecrire(p, x):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x,-1,1)*32767).astype("<i2").tobytes())
 
 NB = [("quarante-huit","48"),("cinquante-deux","52"),("cent vingt","120"),("quatre cents","400"),("deux cents","200"),("trois cents","300"),
-      ("quarante","40"),("soixante","60"),("cent ans.","100 ans.")]
+      ("quarante","40"),("soixante","60"),("cent ans.","100 ans."),("trois d,","3D,"),("trois d.","3D.")]
 def fusion(mots):
     """Colle la ponctuation isolée au mot précédent, écrit les grands nombres en chiffres."""
     m=[]
@@ -96,8 +98,12 @@ def musique_calculee(genre, n):
     return (y[:n]/np.abs(y[:n]).max()*.8).astype(np.float32)
 
 def prep(W, slug):
-    A=APPS[slug]; R="/home/user/"+A.get("depot",slug)+"/"; D=f"{W}/{slug}"; os.makedirs(D+"/i",exist_ok=True)
-    T=json.load(open(f"{VOIX}/{slug}.json")); mots=T["mots"]; v=audio(f"{VOIX}/{slug}.mp3")
+    pub=slug.startswith("pub:"); slug=slug[4:] if pub else slug; A=dict(APPS[slug]); dur=DUREE; tenue=FIN
+    R="/home/user/"+A.get("depot",slug)+"/"; D=f"{W}/{slug}"+("-pub" if pub else ""); os.makedirs(D+"/i",exist_ok=True)
+    for x in glob.glob(D+"/i/*"): os.remove(x)
+    base_voix=f"{VOIX}/{slug}"+("-pub" if pub else "")
+    T=json.load(open(base_voix+".json")); mots=T["mots"]; v=audio(base_voix+".mp3")
+    if pub: P0=PUBS[slug]; A["clips"]={**A["clips"],**P0.get("clips",{})}; A["scenes"]=[(x[0],x[1]) for x in P0["scenes"]]; tenue=2.4
     # --- scènes : repérer le premier mot de chaque scène, puis le nom + prix pour la carte de fin
     txt=[m[0] for m in mots]
     def cherche(deb,apres):
@@ -106,10 +112,15 @@ def prep(W, slug):
             if [x.strip(",.") for x in txt[i:i+len(d)]]==[x.strip(",.") for x in d]: return i
         raise SystemExit(f"{slug}: « {deb} » introuvable")
     idx=[];p=0
-    for deb,_ in A["scenes"]: idx.append(cherche(deb,p)); p=idx[-1]+1
+    if pub:
+        assert " ".join(txt)==" ".join(x[0] for x in A["scenes"]),slug
+        for x,_ in A["scenes"]: idx.append(p); p+=len(x.split())
+    for deb,_ in A["scenes"] if not pub else []: idx.append(cherche(deb,p)); p=idx[-1]+1
     prix=next(i for i in range(len(txt)-1,0,-1) if txt[i].startswith("euros"))  # nombre + euros
     fin=max(i for i in range(prix) if txt[i][-1] in ".!?")+1
-    idx.append(fin); assert idx==sorted(idx) and idx[0]==0,(slug,idx)
+    if not pub: idx.append(fin)
+    assert idx==sorted(idx) and idx[0]==0,(slug,idx)
+    nfin=len(idx)-(2 if pub else 1)  # scène de la carte de prix
     # --- pauses : on coupe la voix au point le plus calme entre deux phrases
     bornes=[0]
     for i in idx[1:]:
@@ -118,26 +129,30 @@ def prep(W, slug):
         deb=max(mots[z][2]-.02 if z<i-1 else mots[z][1]+.12, mots[i][1]-.40); a,b=int(deb*SR),int((mots[i][1]+.05)*SR); w=int(.05*SR)
         e=np.convolve(np.abs(v[a:b]),np.ones(w)/w,"same"); bornes.append(a+int(e.argmin()))
     bornes.append(len(v))
-    parole=len(v)/SR; pause=(DUREE-FIN-parole-.15)/(len(idx)-1); pause=max(.35,min(2.3,pause))
-    n=int(DUREE*SR); piste=np.zeros(n+SR,np.float32); t=.15; dec=[]
+    parole=len(v)/SR; pause=(dur-tenue-parole-.15)/(len(idx)-1); pause=max(.35,min(2.3,pause))
+    poids=[1]*(len(idx)-1)
+    if pub:  # respirations de gameplay, courtes après le hook, avant le prix et avant la punchline
+        poids[0]=.5; poids[-2]=.6; poids[-1]=.45; pause=max(.3,min(2.2,(59.6-tenue-parole-.15)/sum(poids))); dur=round((.15+parole+pause*sum(poids)+tenue)*FPS)/FPS
+    n=int(dur*SR); piste=np.zeros(n+SR,np.float32); t=.15; dec=[]
     for k in range(len(bornes)-1):
         s=v[bornes[k]:bornes[k+1]].copy(); f=int(.006*SR); s[:f]*=np.linspace(0,1,f); s[-f:]*=np.linspace(1,0,f)
-        i=int(t*SR); piste[i:i+len(s)]+=s; dec.append(t-bornes[k]/SR); t+=len(s)/SR+pause
+        i=int(t*SR); piste[i:i+len(s)]+=s; dec.append(t-bornes[k]/SR); t+=len(s)/SR+pause*(poids[k] if k<len(poids) else 0)
     voix=piste[:n]
     sc=[]; groupes=[]
     lim=idx+[len(mots)]
     for k in range(len(idx)):
-        ws=[[m[0],m[1]+dec[k],m[2]+dec[k]] for m in mots[lim[k]:lim[k+1]]]; ws[-1][2]=min(ws[-1][2],DUREE)
+        ws=[[m[0],m[1]+dec[k],m[2]+dec[k]] for m in mots[lim[k]:lim[k+1]]]; ws[-1][2]=min(ws[-1][2],dur)
         sc.append(dict(t0=0 if k==0 else ws[0][1]-.28,mots=ws))
-        if k<len(idx)-1:
+        if k<nfin:
             for g in couper(fusion(ws)): groupes.append(dict(s=k,mots=g))
-    for a,b in zip(sc,sc[1:]+[dict(t0=DUREE)]): a["t1"]=b["t0"]
+    for a,b in zip(sc,sc[1:]+[dict(t0=dur)]): a["t1"]=b["t0"]
     for i,g in enumerate(groupes): g["t0"]=g["mots"][0][1] if i else 0
     for i,g in enumerate(groupes):
         g["t1"]=groupes[i+1]["t0"] if i+1<len(groupes) and groupes[i+1]["s"]==g["s"] else sc[g["s"]]["t1"]
     # --- plans
     plans=[]; cl=A["clips"]
     for k,(_,sh) in enumerate(A["scenes"]):
+        if not sh: continue
         a,b=sc[k]["t0"],sc[k]["t1"]; d=(b-a)/len(sh)
         for j,s in enumerate(sh):
             t0,t1=a+j*d,a+(j+1)*d; nom=f"p{len(plans):02d}"; nf=int(np.ceil((t1-t0)*FPS))+4; P=dict(s=k,j=j,t0=t0,t1=t1,nom=nom)
@@ -186,7 +201,11 @@ def prep(W, slug):
             r=max(W2/im.width,H2/im.height); q=im.resize((int(im.width*r)+1,int(im.height*r)+1),Image.LANCZOS)
             x=(q.width-W2)//2; y=(q.height-H2)//2; q.crop((x,y,x+W2,y+H2)).filter(ImageFilter.GaussianBlur(9)).save(f"{D}/{nom}.jpg",quality=90)
     # --- son
-    ev=[(s["t0"]-.12,"souffle") for s in sc[1:]]+[(sc[-1]["t0"]+.25,"n1"),(sc[-1]["t0"]+.4,"n2"),(sc[-1]["t0"]+.55,"n3")]
+    ev=[(s["t0"]-.12,"souffle") for s in sc[1:]]+[(sc[nfin]["t0"]+x,c) for x,c in ((.25,"n1"),(.4,"n2"),(.55,"n3"))]
+    if pub:  # étiquettes : au début de la scène, ou sur le dernier mot quand on fête quelque chose
+        for s,x in zip(sc,PUBS[slug]["scenes"]):
+            u=[w for w in s["mots"] if w[0] not in "?!:;"]; s["fete"]=x[3]; s["et"]=x[2]; s["te"]=(u[-1][1] if x[3] else s["t0"]+.35)
+            if x[2] or x[3]: ev+=[(s["te"],"n2"),(s["te"]+.09,"n3")]+([(s["te"]+.2,"n1"),(s["te"]+.3,"n3")] if x[3] else [])
     mu=A["musique"]
     if mu[0]=="~": m=musique_calculee(mu[1:],n)
     else:
@@ -204,7 +223,7 @@ def prep(W, slug):
     j=subprocess.run(["ffmpeg","-hide_banner","-i",D+"/brut.wav","-af","alimiter=limit=0.7:level=false,loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json","-f","null","-"],capture_output=True,text=True).stderr
     j=json.loads(j[j.rindex("{"):])
     run("ffmpeg","-y","-v","error","-i",D+"/brut.wav","-af",f"alimiter=limit=0.7:level=false,loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}","-ar","48000",D+"/son.wav")
-    data=dict(slug=slug,duree=DUREE,fps=FPS,scenes=[dict(t0=s["t0"],t1=s["t1"]) for s in sc],groupes=groupes,plans=plans,mascottes=masc,decor=dec_,police="police"+ext,fond=A["fond"]!="uni",
+    data=dict(slug=slug,duree=dur,fps=FPS,scenes=[{c:s[c] for c in ("t0","t1","et","fete","te") if c in s} for s in sc],pub=pub,nfin=nfin,punch=fusion(sc[-1]["mots"]) if pub else None,groupes=groupes,plans=plans,mascottes=masc,decor=dec_,police="police"+ext,fond=A["fond"]!="uni",
         cles=A["cles"].split(),**{k:A[k] for k in ("nom","sous","prix","hook","adulte","bandeau","sombre","accent","vif","fondcol","paysage","detail","grand") if k in A})
     json.dump(data,open(D+"/data.json","w"),ensure_ascii=False)
     # --- sous-titres SRT : toute la voix, carte de fin comprise
@@ -222,7 +241,7 @@ def prep(W, slug):
         if cur: blocs.append(cur)
     with open(D+"/sous-titres-fr.srt","w") as f:
         for i,b in enumerate(blocs):
-            a=b[0][1]; z=min(b[-1][2]+.35,blocs[i+1][0][1]-.02 if i+1<len(blocs) else DUREE)
+            a=b[0][1]; z=min(b[-1][2]+.35,blocs[i+1][0][1]-.02 if i+1<len(blocs) else dur)
             f.write(f"{i+1}\n{h(a)} --> {h(z)}\n{' '.join(x[0] for x in b)}\n\n")
     print(f"{slug}: {len(plans)} plans, pause {pause:.2f}s, dernier mot {sc[-1]['mots'][-1][2]:.1f}s, {j['input_i']} LUFS brut")
 if __name__=="__main__":

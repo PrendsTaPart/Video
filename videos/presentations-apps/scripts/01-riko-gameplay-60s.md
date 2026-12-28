@@ -1,6 +1,6 @@
 # Script 1 sur 17 : L'école de Riko, pub de 60 secondes
 
-État : **à valider par Mika**. Aucune voix générée. Voix prévue : Simon, une seule prise, `eleven_v4`.
+État : **validé par Mika** le 28 décembre 2026, voix générée. Voix : Simon, une seule prise, `eleven_v4`.
 
 ## Texte à envoyer à ElevenLabs
 

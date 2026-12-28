@@ -4,6 +4,7 @@ Ne publie rien. Les fichiers existants du dépôt ne sont pas remplacés (sauf u
 import sys, os, json, shutil, subprocess, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from apps import APPS
+from pubs import PUBS
 # slug : (ce qu'on fait, le fait vérifié, question TikTok/Instagram, 4 mots-dièse)
 T = {
 "riko": ("Une école du CP à la sixième : un prof rigolo raconte la leçon, puis on joue, en kart, dans six mondes.", "Un enfant et une classe compris ; les autres classes s'ajoutent par un achat unique. Sans publicité ni abonnement.", "Et si l'école commençait par un lapin à lunettes ? 🐰", "LecoleDeRiko JeuEducatif Famille CP"),
@@ -37,10 +38,11 @@ def sonde(f):
 def faire(O, s):
     A = APPS[s]; phrase, fait, accroche, tags = T[s]; R = "/home/user/"+A.get("depot",s); C = R+"/communication"; nom, prix, paq = A["nom"], A["prix"], A["paquet"]; pub = public(paq)
     for d in ("videos","images"): os.makedirs(f"{C}/{d}", exist_ok=True)
-    F = [("presentation-verticale-1080x1920.mp4","videos"),("presentation-youtube-1920x1080.mp4","videos"),("couverture-verticale-1080x1920.jpg","images"),("miniature-youtube-1280x720.jpg","images"),("sous-titres-fr.srt","videos")]
+    F = [("presentation-verticale-1080x1920.mp4","videos"),("presentation-youtube-1920x1080.mp4","videos"),("couverture-verticale-1080x1920.jpg","images"),("miniature-youtube-1280x720.jpg","images"),("sous-titres-fr.srt","videos"),("gameplay-vertical-1080x1920.mp4","videos"),("couverture-gameplay-1080x1920.jpg","images"),("sous-titres-gameplay-fr.srt","videos")]
     for f, d in F: shutil.copyfile(f"{O}/{s}/{f}", f"{C}/{d}/{f}")
     tg = tags.split(); h = lambda n: " ".join("#"+t for t in tg[:n]); L = {r: lien(paq, r) for r in ("instagram","facebook","tiktok","youtube")}
-    ad = "" ; titre = f"{nom} · {A['hook']}"; assert len(titre) <= 100
+    ad = "Réservé aux plus de 18 ans. " if s in ("vegefruite","pronoclip") else ""; ph, pf = PUBS[s]["scenes"][0][0], PUBS[s]["scenes"][-1][0]
+    titre = f"{nom} · {A['hook']}"; assert len(titre) <= 100
     dispo = f"{prix}, disponible sur Google Play."
     doc = f"""# Textes de la vidéo de présentation : {nom}
 
@@ -72,7 +74,7 @@ La voix est une voix de synthèse (ElevenLabs, « Simon ») : activer l'étiquet
 {h(2)}
 
 ## TIKTOK
-{accroche} {nom}, {prix} sur Google Play.
+{accroche} {nom}, {prix} sur Google Play.{(' '+ad.strip()) if ad else ''}
 {h(4)}
 
 ## YOUTUBE
@@ -84,10 +86,46 @@ Prix : {prix}. Disponible sur Google Play : {L['youtube']}
 {h(3)}
 Fichier : `videos/presentation-youtube-1920x1080.mp4` · Miniature : `images/miniature-youtube-1280x720.jpg` · Sous-titres : `videos/sous-titres-fr.srt`
 Version Short : `videos/presentation-verticale-1080x1920.mp4`
+
+# Pub de gameplay (verticale, une minute au plus)
+
+Fichier : `videos/gameplay-vertical-1080x1920.mp4` · Couverture : `images/couverture-gameplay-1080x1920.jpg` · Sous-titres : `videos/sous-titres-gameplay-fr.srt`
+
+## TIKTOK (pub)
+{ph}
+{pf}
+{nom}, {prix} sur Google Play.{(' '+ad.strip()) if ad else ''}
+{h(4)}
+
+## INSTAGRAM (pub, Reel)
+{ph}
+{phrase}
+{pf}
+{fait}
+{dispo} Lien dans la bio.
+{h(4)}
+
+## FACEBOOK (pub)
+{ph}
+{phrase}
+{fait}
+{pf}
+{dispo}
+{L['facebook']}
+{h(2)}
+
+## YOUTUBE (pub, Short)
+Titre : {nom} : comment on joue
+Description :
+{ph}
+{phrase}
+{fait}
+Prix : {prix}. Disponible sur Google Play : {L['youtube']}
+{h(3)}
 """
     open(f"{C}/PRESENTATION-TEXTES.md","w").write(doc)
     mus = MUS.get(s, f"`{A['musique']}`, musique du jeu"); lig = []
-    U = {"presentation-verticale-1080x1920.mp4":("vidéo","Instagram, Facebook, TikTok","IG FB TT"),"presentation-youtube-1920x1080.mp4":("vidéo","YouTube","YT"),"couverture-verticale-1080x1920.jpg":("image","Instagram, Facebook, TikTok","IG FB TT"),"miniature-youtube-1280x720.jpg":("image","YouTube","YT"),"sous-titres-fr.srt":("texte","YouTube","YT")}
+    U = {"presentation-verticale-1080x1920.mp4":("vidéo","Instagram, Facebook, TikTok","IG FB TT"),"presentation-youtube-1920x1080.mp4":("vidéo","YouTube","YT"),"couverture-verticale-1080x1920.jpg":("image","Instagram, Facebook, TikTok","IG FB TT"),"miniature-youtube-1280x720.jpg":("image","YouTube","YT"),"sous-titres-fr.srt":("texte","YouTube","YT"),"gameplay-vertical-1080x1920.mp4":("vidéo","TikTok, Instagram, Facebook, YouTube","TT IG FB YT"),"couverture-gameplay-1080x1920.jpg":("image","TikTok, Instagram, Facebook","TT IG FB"),"sous-titres-gameplay-fr.srt":("texte","YouTube","YT")}
     for f, d in F:
         p = f"{C}/{d}/{f}"; ty, res, li = U[f]; dim, du = ("—",0) if f.endswith("srt") else sonde(p); n = os.path.getsize(p)
         src = "asset original" if f.endswith("srt") else ("vrai gameplay" if s != "riko" or f.endswith("mp4") else "capture réelle")
@@ -123,7 +161,7 @@ Version Short : `videos/presentation-verticale-1080x1920.mp4`
 |---|---|---|---|
 | Écrans et gameplay | vraies captures et vidéos de l'application{' (dépôts `App-flutter-renardo` et `l-cole-de-riko`)' if s=='riko' else ', déjà dans ce dépôt'} | Braindcode | oui |
 | Icône, personnages, décors | fichiers officiels de l'application, non redessinés | inventaire des droits du dépôt | selon cet inventaire |
-| Voix | ElevenLabs, voix « Simon », modèle `eleven_v4`, une prise | licence de l'abonnement payant ElevenLabs | oui |
+| Voix | ElevenLabs, voix « Simon », modèle `eleven_v4`, une prise par vidéo | licence de l'abonnement payant ElevenLabs | oui |
 | Musique | {mus} | inventaire des droits du dépôt | oui |
 | Bruitages | calculés par le moteur, sans son externe | Braindcode | oui |
 | Logo Braindcode | `logo-braindcode.png` officiel, non modifié, sur plaque blanche | Braindcode | oui |
@@ -132,12 +170,12 @@ Version Short : `videos/presentation-verticale-1080x1920.mp4`
 Montage : `videos/presentations-apps/` du dépôt `PrendsTaPart/Video`.
 """
     open(f"{C}/PRESENTATION-MANIFEST.md","w").write(man)
-    rel = next((f"{x}/RELAIS-MUSE.md" for x in (R, C) if os.path.exists(f"{x}/RELAIS-MUSE.md")), None) or (f"{R}/RELAIS-MUSE.md" if s in ("colonie-soleil","phare-des-brumes") else None)
+    rel = next((p for p in (R+"/RELAIS-MUSE.md", C+"/RELAIS-MUSE.md", R+"/RELAIS.md") if os.path.exists(p)), None) or (f"{R}/RELAIS-MUSE.md" if s in ("colonie-soleil","phare-des-brumes") else None)
     if rel:
         t = open(rel).read() if os.path.exists(rel) else f"# Relais Muse : {nom}\n"; k = "\n## Vidéos de présentation (28 décembre 2026)\n"; t = t.split(k)[0].rstrip()+"\n"
         t += k+f"""
-- Fait : vidéo verticale et horizontale de 30 s, miniature, couverture, sous-titres, textes et manifeste (`communication/PRESENTATION-MANIFEST.md`).
-- Reste : relecture et oui écrit de Mika. Pub de gameplay de 60 s, après validation du premier script.
+- Fait : présentation verticale et horizontale de 30 s, pub de gameplay verticale d'une minute au plus, miniature, couvertures, sous-titres, textes et manifeste (`communication/PRESENTATION-MANIFEST.md`).
+- Reste : relecture et oui écrit de Mika.
 - Blocage : {'aucun, la fiche Google Play est publique.' if pub else 'fiche Google Play non publique. Ne pas publier la vidéo avant sa mise en ligne.'}
 """
         open(rel,"w").write(t)

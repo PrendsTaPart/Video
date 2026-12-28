@@ -50,7 +50,7 @@ APPS = {
 "nuit-chauve-souris": dict(
   nom="Nuit de la Chauve-Souris", prix="2,99 €", paquet="fr.braindcode.nuitdelachauvesouris", hook="Chut… la ville noire s'est endormie",
   icone="docs/fiche-google-play/images/icone-512x512.png", police="assets/polices/Baloo2-800.ttf", musique="assets/sons/ambiance_jeu.mp3", fond="assets/images/saison1.jpg",
-  sombre="#15110a", accent="#ffd21f", vif="#d92a2a", mascotte=["assets/images/heros_%s.webp"%c for c in ("dort","vole","fort","gagne","ailes","ailes")],
+  sombre="#15110a", accent="#ffd21f", vif="#d92a2a", mascotte=["assets/images/heros_%s.webp"%c for c in ("dort","vole","fort","gagne","vole","gagne")],
   decor=["assets/images/%s.webp"%c for c in ("cerise","etoile","fantome_coquin","fantome_peur","cerise","sac")],
   cadre=(137,384,806,1450), clips={"A":(V+"1-annonce-vertical.mp4",26.2),"R":(V+"2-regles-vertical.mp4",27.8)},
   scenes=[("Chut",[("A",11.6),("A",0.8)]),("Tu es",[("A",4.6),("A",6.3)]),("Une cerise",[("A",8.0),("R",14.6)]),("Arrête",[("A",17.0),("A",19.7)]),("Quarante",[("A",24.0,0.8),("A",13.2)])],

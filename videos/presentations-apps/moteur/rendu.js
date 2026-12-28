@@ -3,7 +3,7 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
 (async()=>{const [,,dir,F,sortie,opt,ts]=process.argv;const d=JSON.parse(fs.readFileSync(dir+'/data.json'));
 const [W,H]=F=='v'?[1080,1920]:[1920,1080];const b=await chromium.launch({args:['--allow-file-access-from-files','--disable-gpu','--force-color-profile=srgb']});
 const pg=await b.newPage({viewport:{width:W,height:H}});pg.on('pageerror',e=>{console.error('ERREUR',e.message);process.exitCode=1});
-await pg.goto('file://'+path.join(__dirname,'page.html'));await pg.evaluate(([d,F,B])=>init(d,F,B),[d,F,'file://'+path.resolve(dir)]);
+await pg.goto('file://'+path.join(__dirname,process.env.PAGE||'page.html'));await pg.evaluate(([d,F,B])=>init(d,F,B),[d,F,'file://'+path.resolve(dir)]);
 const c=await pg.context().newCDPSession(pg);const shot=async(q=95)=>Buffer.from((await c.send('Page.captureScreenshot',{format:'jpeg',quality:q,optimizeForSpeed:true})).data,'base64');
 if(opt=='--images'){for(const t of ts.split(',')){await pg.evaluate(t=>render(t),+t);fs.writeFileSync(`${sortie}_${(+t).toFixed(1).padStart(4,'0')}.jpg`,await shot(90))}await b.close();return}
 if(opt=='--mini'){await pg.evaluate(t=>mini(t),+ts);fs.writeFileSync(sortie,await shot(97));await b.close();return}
