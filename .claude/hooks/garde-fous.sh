@@ -27,6 +27,12 @@ refuser() {
   exit 0
 }
 
+# Exception accordée par Mika le 28 décembre 2026 : les messages à Lovable, et eux
+# seuls. Nom exact, sans joker : e-mails, SMS et autres sessions restent refusés.
+if [ "$outil" = "mcp__Lovable__send_message" ]; then
+  exit 0
+fi
+
 case "$outil" in
   # ENVOYER — un message parti ne se rappelle pas. On prépare, un humain envoie.
   *__send_message|*__send_email|*__send_sms|*__send_newsletter \
