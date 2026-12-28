@@ -1,0 +1,14 @@
+// node rendu.js <travail/slug> <sortie.mp4>  |  <travail/slug> <prefixe> --images t1,t2  |  <travail/slug> <image.jpg> --mini t "html"
+const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs'),path=require('path'),http=require('http');
+const R=path.join(__dirname,'..'),A=process.env.MODELES||'/home/user/app-flutter-renardo/assets/3d',T={'.html':'text/html','.js':'text/javascript','.png':'image/png','.ttf':'font/ttf','.webp':'image/webp','.jpg':'image/jpeg'};
+const srv=http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);const f=u.startsWith('/3d/')?path.join(A,u.slice(4)):path.join(R,u);fs.readFile(f,(e,b)=>{if(e){r.writeHead(404);r.end();return}r.writeHead(200,{'content-type':T[path.extname(f)]||'application/octet-stream'});r.end(b)})});
+(async()=>{const [,,dir,sortie,opt,ts,html]=process.argv,d=JSON.parse(fs.readFileSync(dir+'/data.json'));await new Promise(r=>srv.listen(0,'127.0.0.1',r));
+const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--force-color-profile=srgb']}),pg=await b.newPage({viewport:{width:1080,height:1920}});
+pg.on('pageerror',e=>{console.error('ERREUR',e.message);process.exitCode=1});pg.on('console',m=>{if(m.type()=='error')console.error('CONSOLE',m.text())});
+await pg.goto(`http://127.0.0.1:${srv.address().port}/moteur/page.html`);await pg.evaluate(d=>init(d),d);const c=await pg.context().newCDPSession(pg);const shot=async q=>Buffer.from((await c.send('Page.captureScreenshot',{format:'jpeg',quality:q,optimizeForSpeed:true})).data,'base64');
+const fini=async()=>{await b.close();srv.close()};
+if(opt=='--images'){for(const t of ts.split(',')){const z=Date.now();await pg.evaluate(t=>render(t),+t);fs.writeFileSync(`${sortie}_${(+t).toFixed(1).padStart(4,'0')}.jpg`,await shot(88));if(process.env.TEMPS)console.log(t,Date.now()-z,'ms')}return fini()}
+if(opt=='--mini'){await pg.evaluate(([t,h])=>mini(t,h),[+ts,html]);fs.writeFileSync(sortie,await shot(95));return fini()}
+const i0=+(process.env.DE||0),i1=+(process.env.A||Math.round(d.duree*30));const ff=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-r','30','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','medium','-crf','19','-threads','2','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',sortie],{stdio:['pipe','inherit','inherit']});
+const t0=Date.now();for(let i=i0;i<i1;i++){await pg.evaluate(t=>render(t),i/30);const im=await shot(94);if(!ff.stdin.write(im))await new Promise(r=>ff.stdin.once('drain',r))}
+ff.stdin.end();await new Promise((r,j)=>ff.on('close',x=>x?j(new Error('ffmpeg '+x)):r()));await fini();console.log(path.basename(dir),i1-i0,'images',((Date.now()-t0)/1000|0)+' s')})().catch(e=>{console.error(e);process.exit(1)});

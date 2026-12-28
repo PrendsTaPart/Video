@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(/polices/Baloo2-800.ttf);font-weight:800}@font-face{font-family:B;src:url(/polices/Baloo2-600.ttf);font-weight:600}
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:B,sans-serif;font-weight:800;color:#fff}
+#c,#avant,#ui,#deco,#fond{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#barre{position:absolute;top:0;width:8px;height:1920px;background:#fff;box-shadow:0 0 30px #fff}
+#ombre{position:absolute;inset:0;background:linear-gradient(#000a,#0000 32%,#0000 66%,#0009);pointer-events:none}
+#leg{position:absolute;left:60px;right:60px;top:235px;text-align:center;font-size:82px;line-height:1.02;text-shadow:0 5px 0 #0008,0 0 26px #000c;white-space:pre-wrap}
+#leg span{display:inline-block;white-space:pre}
+#etape{position:absolute;left:70px;right:70px;top:1310px;background:#0c0f1cee;border-radius:34px;padding:26px 38px 28px;border-left:14px solid var(--a)}
+#etape .n{font-size:32px;color:var(--a);display:flex;align-items:center;gap:18px}#etape .p{flex:1;display:flex;gap:9px}#etape .p i{height:10px;flex:1;border-radius:9px;background:#fff3}#etape .p i.o{background:var(--a)}
+#etape .t{font-size:62px;line-height:1.08}#etape .s{font-size:36px;font-weight:600;opacity:.88;line-height:1.15}
+#cta{position:absolute;left:90px;right:90px;top:640px;text-align:center}
+#cta .c{background:#fff;color:#14172b;border-radius:44px;padding:34px 40px;text-align:left;box-shadow:0 26px 60px #000a}
+#cta .m{font-size:36px;font-weight:600;color:#6b7087}#cta .k{font-size:104px;line-height:1.1;height:118px;letter-spacing:2px;color:var(--b)}
+#cta .e{margin-top:26px;display:inline-block;background:var(--a);color:#14172b;border-radius:60px;padding:14px 44px;font-size:50px}
+#cta .r{margin-top:34px;background:var(--a);color:#14172b;border-radius:44px 44px 44px 10px;padding:26px 36px;font-size:46px;line-height:1.12;text-align:left;box-shadow:0 20px 50px #0008}
+#fin{position:absolute;inset:0}#fin .v{position:absolute;inset:0;background:#0b0e1b}
+#fin .l{position:absolute;left:150px;width:780px;top:690px;background:#fff;border-radius:64px;padding:62px 70px;box-shadow:0 34px 80px #000a;overflow:hidden}#fin .l img{width:100%;display:block}
+#fin .l u{position:absolute;top:-50%;height:200%;width:120px;background:#ffffffb0;transform:rotate(18deg);filter:blur(12px)}
+#fin .g{position:absolute;left:0;right:0;top:985px;text-align:center;font-size:250px;line-height:1;letter-spacing:10px}#fin .g b{display:inline-block;color:#ffd23f;-webkit-text-stroke:14px #14172b;paint-order:stroke fill;text-shadow:0 14px 0 #d9541e}
+#fin .h{position:absolute;left:0;right:0;top:1290px;text-align:center;font-size:54px}
+.et{position:absolute;padding:10px 30px;border-radius:50px;background:#fff;color:#14172b;font-size:44px;white-space:nowrap;box-shadow:0 12px 30px #0007;transform:translate(-50%,-50%)}
+</style><body><div id="fond"></div><canvas id="c" width="1080" height="1920"></canvas><canvas id="avant" width="1080" height="1920"></canvas><div id="barre"></div><div id="ombre"></div><div id="deco"></div>
+<div id="ui"><div id="etape"></div><div id="leg"></div><div id="cta"></div><div id="fin"></div></div><script src="/moteur/page.bundle.js"></script></body></html>

@@ -1,0 +1,1 @@
+{"name":"tutos-jeux-3d","private":true,"type":"module","scripts":{"build":"esbuild src/page.js --bundle --minify --format=iife --outfile=page.bundle.js"},"devDependencies":{"esbuild":"^0.25.0","three":"0.187.0"}}
