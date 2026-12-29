@@ -95,8 +95,8 @@ APPS2 = {
   cles="Terre rire Grillon Rigolo pays blague chute Devine 592 publicité"),
 "echelle-de-la-lune-3d": dict(nom="Échelle de la Lune 3D", prix="3,99 €", paquet="com.braindcode.echelledelalune3d", hook="Combien de bouts jusqu'à la Lune ?",
   icone="docs/fiche-google-play/visuels/icone-512.png", police="jeu/polices/Fredoka-700.ttf", musique="jeu/audio/musiques/ciel.ogg", fond="uni", fondcol="#2b4bb0",
-  sombre="#14235a", accent="#ffc83d", vif="#e8452f", mascotte=[C + "mascotte/%s.png" % c for c in ("regarde", "salue", "montre", "tremble", "joie", "debout")], decor=[],
-  cadre=PLEIN, clips={**seq("", "vertical/%s-*.mp4", "horizontal/%s-*.mp4", {"01": 7, "02": 7, "03": 6, "06": 6, "07": 9, "08": 4, "09": 4}), **seq("", "vertical/%s.mp4", "horizontal/%s.mp4", {"04-plie": 8, "05-rafale": 5})},
+  sombre="#14235a", accent="#ffc83d", vif="#e8452f", mascotte=[C + "nilo/%s.png" % c for c in ("montre", "salue", "plante", "tremble", "joie", "salue")], decor=[],
+  cadre=PLEIN, clips={**seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 7, "02": 7, "03": 8, "05": 7, "06": 9, "07": 11.5, "08": 8, "09": 8, "10": 7, "11": 7, "12": 7}), **seq("", "vertical/%s.mp4", "horizontal/%s.mp4", {"04-plie": 6, "05-rafale": 5})},
   cles="Lune Nilo rêve balance moment pose vent plie rétrécit grandit marches 840 douze publicité redescendre"),
 }
 
@@ -250,12 +250,12 @@ PUBS2 = {
  ("Usine des Lucioles, sur Google Play.", [], None, 0),
  ("La seule usine... où tout le monde brille au travail !", [], None, 1)],
 "echelle-de-la-lune-3d": [
- ("Combien de bouts d'échelle faut-il... pour toucher la Lune ?", [("01", .6)], "Combien ?", 0),
- ("Voici Nilo, un petit chat avec un très grand rêve : grimper jusque là-haut.", [("02", .1), ("08", .3)], None, 0),
- ("Le bout d'échelle se balance. Touche l'écran au bon moment... et il se pose !", [("03", .3)], "1. Pose", 0),
+ ("Combien de bouts d'échelle faut-il... pour toucher la Lune ?", [("06", .6)], "Combien ?", 0),
+ ("Voici Nilo, un petit chat avec un très grand rêve : grimper jusque là-haut.", [("01", 3.0), ("10", 1.5)], None, 0),
+ ("Le bout d'échelle se balance. Touche l'écran au bon moment... et il se pose !", [("02", .8)], "1. Pose", 0),
  ("Mais attention au vent. Si tu poses trop de travers... l'échelle plie !", [("05-rafale", .9), ("04-plie", 1.7)], "2. Attention", 0),
- ("Bout par bout, le monde rétrécit, la Lune grandit... et un jour, tu marches dessus !", [("01", 3.0), ("07", 3.5)], "Gagné !", 1),
- ("Huit cent quarante bouts, douze zones, et pas une seule publicité.", [("06", .5), ("09", .3)], "840 bouts", 0),
+ ("Bout par bout, le monde rétrécit, la Lune grandit... et un jour, tu marches dessus !", [("06", 3.0), ("08", 2.8)], "Gagné !", 1),
+ ("Huit cent quarante bouts, douze zones, et pas une seule publicité.", [("11", 1.0), ("07", 6.6)], "840 bouts", 0),
  ("Échelle de la Lune 3D, sur Google Play.", [], None, 0),
  ("Et pour redescendre ? Euh... on n'y avait pas pensé !", [], None, 1)],
 "planete-blagues": [
