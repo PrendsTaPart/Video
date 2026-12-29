@@ -96,7 +96,7 @@ APPS2 = {
 "echelle-de-la-lune-3d": dict(nom="Échelle de la Lune 3D", prix="3,99 €", paquet="com.braindcode.echelledelalune3d", hook="Combien de bouts jusqu'à la Lune ?",
   icone="docs/fiche-google-play/visuels/icone-512.png", police="jeu/polices/Fredoka-700.ttf", musique="jeu/audio/musiques/ciel.ogg", fond="uni", fondcol="#2b4bb0",
   sombre="#14235a", accent="#ffc83d", vif="#e8452f", mascotte=[C + "mascotte/%s.png" % c for c in ("regarde", "salue", "montre", "tremble", "joie", "debout")], decor=[],
-  cadre=(0, 0, 720, 1280), clips=seq("", "vertical/%s-*.mp4", "horizontal/%s-*.mp4", {"01": 7, "02": 7, "03": 6, "04": 7, "05": 5, "06": 6, "07": 9, "08": 4, "09": 4}),
+  cadre=PLEIN, clips={**seq("", "vertical/%s-*.mp4", "horizontal/%s-*.mp4", {"01": 7, "02": 7, "03": 6, "06": 6, "07": 9, "08": 4, "09": 4}), **seq("", "vertical/%s.mp4", "horizontal/%s.mp4", {"04-plie": 8, "05-rafale": 5})},
   cles="Lune Nilo rêve balance moment pose vent plie rétrécit grandit marches 840 douze publicité redescendre"),
 }
 
@@ -253,7 +253,7 @@ PUBS2 = {
  ("Combien de bouts d'échelle faut-il... pour toucher la Lune ?", [("01", .6)], "Combien ?", 0),
  ("Voici Nilo, un petit chat avec un très grand rêve : grimper jusque là-haut.", [("02", .1), ("08", .3)], None, 0),
  ("Le bout d'échelle se balance. Touche l'écran au bon moment... et il se pose !", [("03", .3)], "1. Pose", 0),
- ("Mais attention au vent. Si tu poses trop de travers... l'échelle plie !", [("05", .3), ("04", 1.5)], "2. Attention", 0),
+ ("Mais attention au vent. Si tu poses trop de travers... l'échelle plie !", [("05-rafale", .9), ("04-plie", 1.7)], "2. Attention", 0),
  ("Bout par bout, le monde rétrécit, la Lune grandit... et un jour, tu marches dessus !", [("01", 3.0), ("07", 3.5)], "Gagné !", 1),
  ("Huit cent quarante bouts, douze zones, et pas une seule publicité.", [("06", .5), ("09", .3)], "840 bouts", 0),
  ("Échelle de la Lune 3D, sur Google Play.", [], None, 0),
