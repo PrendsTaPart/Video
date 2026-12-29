@@ -34,6 +34,12 @@ T2={
 "planete-blagues":("Fais tourner la Terre, touche un pays et écoute sa blague, ou défie un copain.","Près de 600 blagues en français, sans publicité.","Appuie… et la Terre éclate de rire ! 🌍","PlaneteBlagues Blague Humour JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
+def copier(a,b):
+    """copie ; la miniature YouTube est ramenée à 1280x720, comme son nom le dit"""
+    if "miniature-youtube" in a:
+        from PIL import Image
+        i=Image.open(a).convert("RGB"); (i if i.size==(1280,720) else i.resize((1280,720),Image.LANCZOS)).save(b,quality=93)
+    else: shutil.copyfile(a,b)
 def paq(A): p=A.get("paquet") or ""; return p if "." in p and " " not in p else None
 def est_public(A): return bool(paq(A)) and public(paq(A))
 def captures(s):
@@ -47,7 +53,7 @@ def journal(O,L):
         D=f"{BASE}/{s}"; os.makedirs(D,exist_ok=True)
         for f,*_ in F:
             if f.endswith("srt"): vtt(f"{O}/{s}/{f}",f"{D}/{f[:-4]}.vtt")
-            else: shutil.copyfile(f"{O}/{s}/{f}",f"{D}/{f}")
+            else: copier(f"{O}/{s}/{f}",f"{D}/{f}")
         from PIL import Image
         i=Image.open(f"{O}/{s}/icone.png").convert("RGBA"); i.save(D+"/icone-officielle-512.png")
         for n,c in enumerate(captures(s)): shutil.copyfile(c,f"{D}/capture-{n+1}{os.path.splitext(c)[1].lower()}")
@@ -68,7 +74,7 @@ def depot(O,L):
     for s in L:
         A=APPS2[s]; C=os.environ.get("DEP","/home/user")+"/"+s+"/communication"; pub=est_public(A); lig=[]
         for f,d,ty,res in F:
-            os.makedirs(f"{C}/{d}",exist_ok=True); shutil.copyfile(f"{O}/{s}/{f}",f"{C}/{d}/{f}"); dim,du=("—",0) if f.endswith("srt") else sonde(f"{C}/{d}/{f}"); n=os.path.getsize(f"{C}/{d}/{f}")
+            os.makedirs(f"{C}/{d}",exist_ok=True); copier(f"{O}/{s}/{f}",f"{C}/{d}/{f}"); dim,du=("—",0) if f.endswith("srt") else sonde(f"{C}/{d}/{f}"); n=os.path.getsize(f"{C}/{d}/{f}")
             lig.append(f"| `{d}/{f}` | {ty} | {dim} | {f'{du:.1f} s'.replace('.',',') if du>1 else '—'} | {f'{n/1e6:.1f} Mo'.replace('.',',')if n>1e6 else f'{max(1,n//1000)} Ko'} | {res} | {'à valider' if pub else 'bloqué'} |")
         av="" if pub else "\n\n⚠️ La fiche Google Play n'était pas publique au contrôle du 29 décembre 2026. La carte de fin dit « Disponible sur Google Play » : ne rien publier avant que la fiche soit en ligne et que le prix soit confirmé."
         if s in ENV: av+="\n\n"+ENV[s]
