@@ -1,5 +1,5 @@
 """Écrit ../PROMPT-MUSE.md : python3 prompt_muse.py <commit-jeux> <commit-tutos> <commit-lot2>
-Écrit aussi ../TEXTES-NOUVEAUX-JEUX.md (textes des 17 jeux du lot 2, lisibles par Muse sans accès aux dépôts privés).
+Écrit aussi ../TEXTES-NOUVEAUX-JEUX.md (textes des 18 jeux du lot 2, lisibles par Muse sans accès aux dépôts privés).
 Relit l'état des fiches Google Play et recopie les textes des dépôts (gh api)."""
 import sys,json,subprocess,re,journal
 CJ,CT,C2=sys.argv[1:4]; R="https://raw.githubusercontent.com/PrendsTaPart/Video/"
@@ -69,7 +69,7 @@ def ligne2(s):
     A=APPS2[s]; p=paquet2.paq(A)
     return f"| {A['nom']}{' **(18+)**' if s=='salon-21-blackjack-3d' else ''} | {A['prix'] or 'à décider'} | {f'[fiche](https://play.google.com/store/apps/details?id={p})' if p else 'à créer'} | [fil]({N(s,'pub-tiktok-1080x1920.mp4')}) | [Story]({N(s,'story-1080x1920.mp4')}) | [YouTube]({N(s,'youtube-1920x1080.mp4')}) | [couverture]({N(s,'couverture-tiktok-1080x1920.jpg')}) | [miniature]({N(s,'miniature-youtube-1280x720.jpg')}) |"
 def ecrire_textes():
-    d="# Textes des 17 nouveaux jeux\n\nPour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.\n"
+    d="# Textes des 18 nouveaux jeux\n\nPour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.\n"
     for s in APPS2:
         d+=f"\n## {APPS2[s]['nom']}\n"+(f"\n{paquet2.ENV[s]}\n" if s in paquet2.ENV else "")
         for k,v in paquet2.textes(s).items(): d+=f"\n**{k}**\n\n{bloc(v)}\n"
@@ -164,7 +164,7 @@ Avant Pronoclip et Album Mondial, demande-moi de confirmer les droits : on y voi
 - Couvertures : {C}couverture-verticale-1080x1920.jpg et {C}miniature-youtube-1280x720.jpg
 - Textes : {C}TEXTES.md
 
-## 7. Les 17 nouveaux jeux : fil, Story et YouTube
+## 7. Les 18 nouveaux jeux : fil, Story et YouTube
 
 Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écrit. Contrôle les fiches chaque matin et préviens-moi dès qu'une s'ouvre.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""paquet2.py : range le lot 2 (17 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
+"""paquet2.py : range le lot 2 (18 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
   paquet2.py journal <sorties> [slug...]  copie dans journal-assets/jeux/<slug>/ avec icône et captures réelles
   paquet2.py depot <sorties> <slug>...    écrit communication/ dans le dépôt du jeu : vidéos, images, sous-titres, textes, manifeste
   paquet2.py json <commit>                écrit ../journal-lot2.json (fiches à déposer en brouillon)"""
@@ -31,6 +31,7 @@ T2={
 "braindcode-academy":("Une chouette ingénieure t'explique comment créer ton premier jeu avec l'IA, pas à pas.","12 mondes, 60 leçons courtes et 50 prompts à copier. Un seul achat, sans abonnement et sans publicité.","Ton idée de jeu attend quoi ? 🦉","BraindcodeAcademy CreationDeJeux IA Apprendre"),
 "petanque-des-cimes":("Tire la boule vers toi, vise et lâche. En montagne, le gravier freine, la glace glisse et le vent pousse.","200 terrains, 24 champions et un duel à deux, sans publicité.","Il visait bien droit… 🐐","PetanqueDesCimes Petanque JeuMobile JeuAndroid"),
 "usine-des-lucioles":("Trace des tapis, pose des machines et fabrique les lanternes qui rallument la vallée.","12 ateliers et une usine à toi, sans publicité et sans internet.","Toute la vallée est dans le noir… 🏮","UsineDesLucioles JeuDUsine JeuCosy JeuAndroid"),
+"echelle-de-la-lune-3d":("Pose chaque bout au bon moment : le monde rétrécit, la Lune grandit, et Nilo le petit chat grimpe avec toi.","840 bouts et 12 zones, du jardin jusqu'à la Lune, sans publicité.","Combien de bouts jusqu'à la Lune ? 🌙","EchelleDeLaLune Arcade JeuMobile JeuAndroid"),
 "planete-blagues":("Fais tourner la Terre, touche un pays et écoute sa blague, ou défie un copain.","Près de 600 blagues en français, sans publicité.","Appuie… et la Terre éclate de rire ! 🌍","PlaneteBlagues Blague Humour JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
