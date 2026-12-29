@@ -236,11 +236,11 @@ PUBS2 = {
  ("Pétanque des Cimes, sur Google Play.", [], None, 0),
  ("Par contre, si la boule tombe dans la vallée... c'est toi qui vas la chercher !", [], None, 1)],
 "usine-des-lucioles": [
- ("Toute la vallée est plongée dans le noir. Et la solution... tient sur un tapis roulant !", [("12", 1.0)], "Tout est noir", 0),
+ ("Toute la vallée est plongée dans le noir. Et la solution... tient sur un tapis roulant !", [("11", 2.95, .42)], "Rallume !", 0),
  ("Les lucioles cherchent un endroit où se reposer. Toi, tu vas leur fabriquer des lanternes.", [("02", 3.4)], None, 0),
  ("Trace un tapis du bout du doigt. Tout se met à circuler !", [("01", 3.2)], "1. Trace", 0),
  ("Pose une machine, relie les tapis, et regarde ta chaîne tourner.", [("05", .8, 1.2)], "2. Relie", 0),
- ("La lanterne monte... les lucioles s'y posent... et la vallée s'éclaire !", [("11", 1.0)], "Lumière !", 1),
+ ("La lanterne monte... les lucioles s'y posent... et la vallée s'éclaire !", [("11", 5.0)], "Lumière !", 1),
  ("Douze ateliers, une usine rien qu'à toi, sans publicité et sans internet.", [("04", 1.0), ("12", 5.0)], "12 ateliers", 0),
  ("Usine des Lucioles, sur Google Play.", [], None, 0),
  ("La seule usine... où tout le monde brille au travail !", [], None, 1)],
