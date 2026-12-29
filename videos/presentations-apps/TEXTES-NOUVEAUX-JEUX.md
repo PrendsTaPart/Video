@@ -1,4 +1,4 @@
-# Textes des 17 nouveaux jeux
+# Textes des 18 nouveaux jeux
 
 Pour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.
 
@@ -1088,5 +1088,69 @@ Sur Google Play. [lien Google Play à ajouter quand la fiche existe]
 ```text
 Texte à l'écran : La Terre éclate de rire !
 Autocollant lien : « Voir le jeu » → [lien Google Play à ajouter quand la fiche existe]
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Échelle de la Lune 3D
+
+**TikTok, fil**
+
+```text
+Combien de bouts jusqu'à la Lune ? 🌙
+Pose chaque bout au bon moment : le monde rétrécit, la Lune grandit, et Nilo le petit chat grimpe avec toi.
+Échelle de la Lune 3D, 3,99 €, sur Google Play.
+#EchelleDeLaLune #Arcade #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Combien de bouts jusqu'à la Lune ? 🌙
+Pose chaque bout au bon moment : le monde rétrécit, la Lune grandit, et Nilo le petit chat grimpe avec toi.
+840 bouts et 12 zones, du jardin jusqu'à la Lune, sans publicité.
+Et pour redescendre ? Euh… on n'y avait pas pensé !
+3,99 €, sur Google Play. Lien dans la bio.
+#EchelleDeLaLune #Arcade #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Combien de bouts jusqu'à la Lune ? 🌙
+Pose chaque bout au bon moment : le monde rétrécit, la Lune grandit, et Nilo le petit chat grimpe avec toi.
+840 bouts et 12 zones, du jardin jusqu'à la Lune, sans publicité.
+3,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.echelledelalune3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#EchelleDeLaLune #Arcade
+```
+
+**YouTube, Short**
+
+```text
+Titre : Échelle de la Lune 3D · Combien de bouts jusqu'à la Lune ? #Shorts
+Description :
+Pose chaque bout au bon moment : le monde rétrécit, la Lune grandit, et Nilo le petit chat grimpe avec toi.
+840 bouts et 12 zones, du jardin jusqu'à la Lune, sans publicité.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.echelledelalune3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#EchelleDeLaLune #Arcade #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Échelle de la Lune 3D : le jeu en 45 secondes
+Description :
+Combien de bouts d'échelle faut-il… pour toucher la Lune ?
+Pose chaque bout au bon moment : le monde rétrécit, la Lune grandit, et Nilo le petit chat grimpe avec toi.
+840 bouts et 12 zones, du jardin jusqu'à la Lune, sans publicité.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.echelledelalune3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#EchelleDeLaLune #Arcade #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Combien de bouts jusqu'à la Lune ?
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.echelledelalune3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
 Sondage : « Tu tentes ? » Oui / Évidemment
 ```
