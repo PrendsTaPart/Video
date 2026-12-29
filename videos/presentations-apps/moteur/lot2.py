@@ -28,7 +28,7 @@ APPS2 = {
   icone="docs/fiche-google-play/play-icone-512.png", police=C + "police/BricolageGrotesque-ExtraBold.ttf", musique=C + "musique/musique.ogg", fond=C + "decors/piece-08.png",
   sombre="#10241d", accent="#ffb547", vif="#2f7d57", mascotte=[C + "mascotte/meche-3d-%s.png" % c for c in ("surprise", "coucou", "reflechit", "marche", "joie", "repos")], decor=[],
   cadre=PLEIN, clips={k: (C + "sequences/%s-vertical.mp4" % n, d) + ((C + "sequences/%s-horizontal.mp4" % n,) if n in ("lustre-bibliotheque", "maison-entiere", "ombre-chat") else ()) for k, n, d in (
-    ("bal", "balance", 6.4), ("con", "conduites", 7.9), ("eng", "engrenages", 6.9), ("glo", "globe", 6), ("ind", "indice", 6.6), ("lus", "lustre-bibliotheque", 7.8), ("mai", "maison-entiere", 7.7), ("mol", "molette", 6), ("cha", "ombre-chat", 6.6), ("gre", "piece-grenier", 6.9), ("obs", "piece-observatoire", 6.9), ("ser", "piece-serre", 6.9), ("lam", "premiere-lampe", 7.4), ("ray", "premiere-lampe", 3.1))},
+    ("bal", "balance", 6.4), ("con", "conduites", 7.9), ("eng", "engrenages", 6.9), ("glo", "globe", 6), ("ind", "indice", 6.6), ("lus", "lustre-bibliotheque", 7.8), ("mai", "maison-entiere", 7.7), ("mol", "molette", 6), ("cha", "ombre-chat", 6.6), ("gre", "piece-grenier", 6.9), ("obs", "piece-observatoire", 6.9), ("ser", "piece-serre", 6.9), ("lam", "premiere-lampe", 7.4), ("ray", "premiere-lampe", 2.8))},
   cles="éteinte Mèche salamandre énigme rayon ombre chat engrenages pays coffre fenêtre 365 chronomètre publicité"),
 "convoi-arc-en-ciel": dict(nom="Convoi Arc-en-Ciel", prix="3,99 €", paquet="com.braindcode.convoiarcenciel", hook="Tu tires trop tôt… perdu !",
   icone="docs/fiche-google-play/icone-512.png", police=C + "police/Fredoka-600.ttf", musique=C + "sons/musique-jeu.wav", fond=C + "decors/prairie-vertical.jpg",
@@ -118,7 +118,7 @@ PUBS2 = {
 "etincelle-quotidienne": [
  ("Cette nuit, toute la maison s'est éteinte. Et la seule lanterne... c'est toi qui la tiens.", [("mol", .3)], "Tout est noir", 0),
  ("Voici Mèche, une petite salamandre avec des lunettes d'inventrice. Elle a besoin de toi.", [("lam", 3.2), ("gre", .5)], None, 0),
- ("Une énigme par jour. Tourne un miroir, et le rayon rebondit.", [("ray", .1)], "1 par jour", 0),
+ ("Une énigme par jour. Tourne un miroir, et le rayon rebondit.", [("ray", .1, .48)], "1 par jour", 0),
  ("Aligne les morceaux de bois... et leur ombre devient un chat !", [("cha", .5)], "Un chat ?", 0),
  ("Place les engrenages, trouve le bon pays, ouvre le coffre.", [("eng", 2.4), ("glo", 1.0), ("ind", 4.0)], "Cherche", 0),
  ("Et chaque réponse rallume une fenêtre... jusqu'à la dernière !", [("mai", .6)], "Lumière !", 1),

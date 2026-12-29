@@ -34,11 +34,11 @@ T2={
 "planete-blagues":("Fais tourner la Terre, touche un pays et écoute sa blague, ou défie un copain.","Près de 600 blagues en français, sans publicité.","Appuie… et la Terre éclate de rire ! 🌍","PlaneteBlagues Blague Humour JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
-def paq(A): return A.get("paquet") or None
+def paq(A): p=A.get("paquet") or ""; return p if "." in p and " " not in p else None
 def est_public(A): return bool(paq(A)) and public(paq(A))
 def captures(s):
     R="/home/user/"+APPS2[s].get("depot",s)+"/"; f=[]
-    for m in ("docs/fiche-google-play/captures/*","docs/fiche-google-play/images/captures-telephone/*","docs/fiche-google-play/captures-punchline/*","communication/captures/*","docs/fiche-google-play/**/*telephone*","docs/fiche-google-play/**/telephone/*","docs/**/capture*"):
+    for m in ("docs/fiche-google-play/captures/*","docs/fiche-google-play/images/captures/*","docs/fiche-google-play/images/captures-telephone/*","docs/fiche-google-play/captures-punchline/*","communication/captures/*","docs/fiche-google-play/**/*telephone*","docs/fiche-google-play/**/telephone/*","docs/**/capture*"):
         f=sorted(x for x in glob.glob(R+m,recursive=True) if x.lower().endswith((".png",".jpg",".webp")) and "tablette" not in x)
         if len(f)>=3: break
     return f[:4]
@@ -66,7 +66,7 @@ def textes(s):
      "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nMention : 18 ans et plus, jetons fictifs, aucun argent réel"}
 def depot(O,L):
     for s in L:
-        A=APPS2[s]; C="/home/user/"+A.get("depot",s)+"/communication"; pub=est_public(A); lig=[]
+        A=APPS2[s]; C=os.environ.get("DEP","/home/user")+"/"+s+"/communication"; pub=est_public(A); lig=[]
         for f,d,ty,res in F:
             os.makedirs(f"{C}/{d}",exist_ok=True); shutil.copyfile(f"{O}/{s}/{f}",f"{C}/{d}/{f}"); dim,du=("—",0) if f.endswith("srt") else sonde(f"{C}/{d}/{f}"); n=os.path.getsize(f"{C}/{d}/{f}")
             lig.append(f"| `{d}/{f}` | {ty} | {dim} | {f'{du:.1f} s'.replace('.',',') if du>1 else '—'} | {f'{n/1e6:.1f} Mo'.replace('.',',')if n>1e6 else f'{max(1,n//1000)} Ko'} | {res} | {'à valider' if pub else 'bloqué'} |")
@@ -102,9 +102,9 @@ def fiches(c):
         w,h=Image.open(f"{BASE}/{s}/icone-officielle-512.png").size
         if s!="planete-blagues": L.append(a("icone","Icône officielle","icone-officielle-512.png",f"Fichier du dépôt {s}",largeur=w,hauteur=h))
         for f in sorted(glob.glob(f"{BASE}/{s}/capture-*")): l,h=Image.open(f).size; b=os.path.basename(f); L.append(a("ecran","Capture réelle "+b[8],b,f"Capture réelle de l'application, dépôt {s}",largeur=l,hauteur=h))
-        play=f"https://play.google.com/store/apps/details?id={paq(A)}"
+        play=f"https://play.google.com/store/apps/details?id={paq(A)}" if paq(A) else "https://play.google.com/store/apps"
         pr=dict(slug=s,nom=n,categorie="moi",hook=A["hook"],punchline=S[-1][0],description=f"{ph} {fait}"+(f" Prix : {A['prix']}." if A["prix"] else ""),charte=dict(couleur_principale=A["vif"],couleur_secondaire=A["accent"],couleur_fond=A["sombre"],couleur_texte="#FFFFFF"),liens=[dict(type="android",libelle="Google Play",url=play)] if pub else [])
-        if pub: pr["url"]=play
+        pr["url"]=play
         out.append(dict(slug=s,public=pub,projet=pr,assets=L,episode=dict(episode=PREMIER+i,serie="quotidien",projet_slug=s,titre=f"{n} : {A['hook']}",video_url=U(f"{s}/pub-tiktok-1080x1920.mp4"),miniature_url=P,tags=["jeux","un jeu par jour",s],texte=f"{S[0][0]}\n\n{ph}\n{fait}\n\n{S[-1][0]}")))
     json.dump(out,open(ICI+"/../journal-lot2.json","w"),ensure_ascii=False,indent=1); print(len(out),"fiches,",sum(x["public"] for x in out),"publiques")
 if __name__=="__main__":

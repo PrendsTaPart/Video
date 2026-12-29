@@ -1,7 +1,8 @@
-"""Écrit ../PROMPT-MUSE.md : python3 prompt_muse.py <commit-jeux> <commit-tutos>
+"""Écrit ../PROMPT-MUSE.md : python3 prompt_muse.py <commit-jeux> <commit-tutos> <commit-lot2>
+Écrit aussi ../TEXTES-NOUVEAUX-JEUX.md (textes des 17 jeux du lot 2, lisibles par Muse sans accès aux dépôts privés).
 Relit l'état des fiches Google Play et recopie les textes des dépôts (gh api)."""
 import sys,json,subprocess,re,journal
-CJ,CT=sys.argv[1:3]; R="https://raw.githubusercontent.com/PrendsTaPart/Video/"
+CJ,CT,C2=sys.argv[1:4]; R="https://raw.githubusercontent.com/PrendsTaPart/Video/"
 J=lambda s,f:f"{R}{CJ}/journal-assets/jeux/{'ecole-de-riko' if s=='riko' else s}/{f}"
 T=lambda f:f"{R}{CT}/videos/tutos-jeux-3d/{f}"
 G=lambda s,f:f"{R}{CT}/journal-assets/jeux-3d/{s}/{f}"
@@ -60,6 +61,20 @@ def tuto(i,x):
 Titre YouTube : {ti}
 
 {bloc(f"{ti}{chr(10)}{tx}{chr(10)}Commente {m}, et je t'envoie {c}.{chr(10)}#Claude #JeuVideo #3D #CreationDeJeux")}"""
+import paquet2; from lot2 import APPS2
+N=lambda s,f:f"{R}{C2}/journal-assets/jeux/{s}/{f}"
+TX=f"{R}claude/upbeat-feynman-tr6usw/videos/presentations-apps/TEXTES-NOUVEAUX-JEUX.md"
+pub2={s:paquet2.est_public(APPS2[s]) for s in APPS2}; pr2=[s for s in APPS2 if pub2[s]]
+def ligne2(s):
+    A=APPS2[s]; p=paquet2.paq(A)
+    return f"| {A['nom']}{' **(18+)**' if s=='salon-21-blackjack-3d' else ''} | {A['prix'] or 'à décider'} | {f'[fiche](https://play.google.com/store/apps/details?id={p})' if p else 'à créer'} | [fil]({N(s,'pub-tiktok-1080x1920.mp4')}) | [Story]({N(s,'story-1080x1920.mp4')}) | [YouTube]({N(s,'youtube-1920x1080.mp4')}) | [couverture]({N(s,'couverture-tiktok-1080x1920.jpg')}) | [miniature]({N(s,'miniature-youtube-1280x720.jpg')}) |"
+def ecrire_textes():
+    d="# Textes des 17 nouveaux jeux\n\nPour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.\n"
+    for s in APPS2:
+        d+=f"\n## {APPS2[s]['nom']}\n"+(f"\n{paquet2.ENV[s]}\n" if s in paquet2.ENV else "")
+        for k,v in paquet2.textes(s).items(): d+=f"\n**{k}**\n\n{bloc(v)}\n"
+    open("../TEXTES-NOUVEAUX-JEUX.md","w").write(d)
+ecrire_textes()
 def ligne(s):
     a=journal.APPS[s]; r="App-flutter-renardo" if s=="riko" else s
     return f"| {a['nom']}{' **(18+)**' if s in A18 else ''} | {a['prix']} | [fiche](https://play.google.com/store/apps/details?id={a['paquet']}) | [pub]({J(s,'pub-tiktok-1080x1920.mp4')}) | [YouTube]({J(s,'presentation-youtube-1920x1080.mp4')}) | [verticale]({J(s,'presentation-verticale-1080x1920.mp4')}) | [textes]({'https://github.com/braindcode1/'+r+'/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md'}) · [PR]({prs[s]}) |"
@@ -86,8 +101,9 @@ Tu es Muse. Tu publies mes vidéos Braindcode sur TikTok, Instagram, Facebook et
 - **{len(pret)} jeux** dont la fiche Google Play est en ligne : {', '.join(noms[s] for s in pret)}. Trois vidéos par jeu, section 4.
 - **{len(TU)} tutos 3D**, qui ne dépendent d'aucune fiche Google Play, section 5.
 - **{len(att)} autres jeux** : vidéos prêtes, mais à garder tant que leur fiche n'est pas en ligne, section 6.
+- **{len(APPS2)} nouveaux jeux** : quatre formats par jeu (fil, Story, YouTube horizontale, couvertures), section 7. {len(pr2)} fiche{'s' if len(pr2)>1 else ''} en ligne au contrôle.
 
-Télécharge chaque fichier avec son lien direct. Aucun accès GitHub n'est nécessaire pour les sections 4 et 5. Si un lien ne marche pas, dis-moi lequel et passe au suivant.
+Télécharge chaque fichier avec son lien direct. Aucun accès GitHub n'est nécessaire pour les sections 4, 5 et 7. Si un lien ne marche pas, dis-moi lequel et passe au suivant.
 
 ## 2. Ordre proposé
 
@@ -108,7 +124,7 @@ Chaque tuto va sur TikTok, Reel Instagram, Reel Facebook et Short YouTube, avec 
 
 Réglages :
 - Voix de synthèse : active l'étiquette « contenu généré ou modifié par IA » quand le réseau la propose.
-- Végéfruité et Pronoclip : **18 ans et plus**. Active la restriction d'âge partout où elle existe. Pour Pronoclip, garde « Aucun pari, aucun argent » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
+- Végéfruité, Pronoclip et Salon 21 : **18 ans et plus**. Active la restriction d'âge partout où elle existe. Pour Pronoclip, garde « Aucun pari, aucun argent » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
 - YouTube : ne coche pas « conçue pour les enfants » sans me demander, vidéo par vidéo.
 - Son : garde la bande-son de la vidéo. N'ajoute pas de musique du réseau.
 - Instagram : mets le lien Google Play du jeu dans la bio, après mon oui.
@@ -148,7 +164,38 @@ Avant Pronoclip et Album Mondial, demande-moi de confirmer les droits : on y voi
 - Couvertures : {C}couverture-verticale-1080x1920.jpg et {C}miniature-youtube-1280x720.jpg
 - Textes : {C}TEXTES.md
 
-## 7. Après chaque publication
+## 7. Les 17 nouveaux jeux : fil, Story et YouTube
+
+Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écrit. Contrôle les fiches chaque matin et préviens-moi dès qu'une s'ouvre.
+
+**Tous les textes** (un par réseau et par format) : {TX}
+
+| Jeu | Prix provisoire | Google Play | Fil 9:16 | Story 9:16 | YouTube 16:9 | Couverture | Miniature |
+|---|---|---|---|---|---|---|---|
+"""+"\n".join(map(ligne2,APPS2))+f"""
+
+**Où va chaque fichier**
+
+| Réseau | En fil | En Story |
+|---|---|---|
+| TikTok | vidéo du fil, couverture TikTok | vidéo Story, si ton compte la propose |
+| Instagram | vidéo du fil, en Reel, avec la couverture | vidéo Story, avec l'autocollant lien |
+| Facebook | vidéo du fil, en Reel | vidéo Story, avec le bouton lien |
+| YouTube | vidéo horizontale avec la miniature | la vidéo du fil en Short : YouTube n'a pas de Story |
+
+**Rythme pour un jeu**
+1. Le matin : vidéo du fil sur TikTok, Reel Instagram et Reel Facebook, et vidéo horizontale sur YouTube.
+2. Le soir : Story sur Instagram, Facebook et TikTok.
+3. Le lendemain : Short YouTube.
+
+**À respecter**
+- La couverture est déjà la première image des vidéos verticales. Sur TikTok, choisis cette première image, ou envoie le fichier de couverture.
+- Un seul lien par Story. Jamais de lien tant que la fiche n'est pas en ligne.
+- Salon 21 : **18 ans et plus**. Garde « jetons fictifs, aucun argent réel, aucun gain » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
+- Planète Blagues : prix et fiche à décider. Ne prépare rien avant que je te les donne.
+- Pour les 17 premiers jeux (sections 4 et 6), la pub verticale dure moins de 60 secondes : elle peut servir de Story telle quelle.
+
+## 8. Après chaque publication
 
 Donne-moi un tableau : vidéo, réseau, état (publiée avec le lien, programmée avec l'heure, ou bloquée avec la cause).
 
