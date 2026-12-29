@@ -180,6 +180,8 @@ PUBS = {
  ("Colonie Soleil : quatre euros quatre-vingt-dix-neuf, sur Google Play.",[],None,0),
  ("Pour une fois... tu seras content de voir des fourmis à la maison !",[],None,1)]),
 }
+from lot2 import PUBS2
+PUBS.update(PUBS2)
 def texte(s): return " ".join(x[0] for x in PUBS[s]["scenes"])
 if __name__=="__main__":
     for s in PUBS: print(s,len(texte(s)),"|",texte(s))

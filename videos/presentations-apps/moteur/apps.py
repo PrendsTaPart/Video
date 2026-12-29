@@ -141,3 +141,6 @@ APPS = {
     ("Sans",[("img:../l-cole-de-riko/public/captures-riko/06-jeu-pizzas.webp",)])],
   cles="lapin lunettes école l'école Riko classe, CP sixième. prof rigolo leçon. joue kart, six mondes carte gagnée. publicité, abonnement."),
 }
+
+from lot2 import APPS2
+APPS.update(APPS2)

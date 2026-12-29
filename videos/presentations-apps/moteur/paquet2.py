@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""paquet2.py : range le lot 2 (17 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
+  paquet2.py journal <sorties> [slug...]  copie dans journal-assets/jeux/<slug>/ avec icône et captures réelles
+  paquet2.py depot <sorties> <slug>...    écrit communication/ dans le dépôt du jeu : vidéos, images, sous-titres, textes, manifeste
+  paquet2.py json <commit>                écrit ../journal-lot2.json (fiches à déposer en brouillon)"""
+import sys, os, json, glob, shutil
+ICI=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,ICI)
+from lot2 import APPS2, PUBS2
+from paquet import public, sonde, lien
+from journal import vtt
+BASE=os.path.abspath(ICI+"/../../..")+"/journal-assets/jeux"
+PREMIER=181  # premier numéro d'épisode libre dans le journal
+F=[("pub-tiktok-1080x1920.mp4","videos","vidéo du fil","TikTok, Instagram Reel, Facebook Reel, YouTube Short"),("story-1080x1920.mp4","videos","Story","Story TikTok, Instagram, Facebook ; Short YouTube"),("youtube-1920x1080.mp4","videos","vidéo horizontale","YouTube, Facebook (fil)"),
+ ("couverture-tiktok-1080x1920.jpg","images","couverture","TikTok, Reels, Shorts"),("miniature-youtube-1280x720.jpg","images","miniature","YouTube"),
+ ("sous-titres-pub-fr.srt","videos","sous-titres","fil et YouTube"),("sous-titres-story-fr.srt","videos","sous-titres","Story")]
+# slug : (ce qu'on fait, le fait vérifié, accroche écrite, mots-dièse)
+T2={
+"course-des-quais":("Cours avec Filo la loutre, lance la corde au bon moment et saute avec la marée.","40 livraisons dans quatre quartiers, sans publicité et sans internet.","Lâche trop tôt… et plouf ! 🦦","CourseDesQuais Runner JeuMobile JeuAndroid"),
+"cerveau-en-fete":("Retrouve la bille, les jumeaux et l'intrus, puis rallume les stands de la fête d'Octave.","40 petits défis, sans publicité, même sans internet.","Elle est où, la bille ? 🐙","CerveauEnFete JeuDeReflexion JeuMobile JeuAndroid"),
+"etincelle-quotidienne":("Chaque jour, une petite énigme rallume une fenêtre de la maison : miroirs, ombres, engrenages, carte.","365 énigmes, sans chronomètre et sans publicité.","Une énigme par jour, une fenêtre qui se rallume 🏮","EtincelleQuotidienne Enigme JeuMobile JeuAndroid"),
+"convoi-arc-en-ciel":("Touche un canon, remplis les wagons de la bonne couleur et fais partir le train de Pivoine.","300 niveaux, sans publicité, même sans internet.","Tire trop vite… et c'est perdu ! 🚂","ConvoiArcEnCiel Puzzle JeuMobile JeuAndroid"),
+"ferme-de-la-lune":("Sème d'un trait, guide le rayon de lune, puis offre ta récolte aux habitants.","60 étoiles à rallumer, sans attente, sans publicité et sans internet.","Dans cette ferme, tout pousse la nuit 🌙","FermeDeLaLune JeuDeFerme JeuCosy JeuAndroid"),
+"fleches-des-etoiles":("Tourne les flèches, lance le rayon et rallume les constellations autour de la planète.","500 niveaux dans quatre mondes, sans publicité.","Un seul rayon pour toutes ces étoiles ✨","FlechesDesEtoiles Puzzle JeuMobile JeuAndroid"),
+"tri-des-saisons":("Verse chaque couleur sur sa couleur : quand tout est rangé, la saison change dans la clairière.","360 niveaux, sans chrono et sans publicité.","Regarde bien derrière le renard ! 🦊","TriDesSaisons JeuDeTri JeuMobile JeuAndroid"),
+"blocs-du-potager":("Glisse les blocs de légumes dans la terre, remplis une rangée et récolte.","400 niveaux dans huit parcelles, sans publicité.","Une pièce… et toute la rangée devient une récolte ! 🥕","BlocsDuPotager Puzzle JeuMobile JeuAndroid"),
+"comptoir-en-fete-3d":("Pour les bars : les tables scannent un QR code, choisissent leur mascotte et jouent ensemble.","12 jeux et plus de 2 000 questions, rien à installer pour les joueurs.","Et si ton téléphone animait la soirée ? 🎉","ComptoirEnFete Quiz Bar Animation"),
+"camping-soleil-party-3d":("Lance, saute, creuse, grille ta guimauve et monte sur scène, en équipes, sur un seul téléphone.","150 défis, de une à quatre équipes, sans publicité.","Vise bien, saute… et plouf ! 🏕️","CampingSoleilParty JeuEnFamille Camping JeuAndroid"),
+"salon-21-blackjack-3d":("Apprenez le blackjack à une table en 3D : après chaque choix, l'entraîneur explique pourquoi.","Jeu de simulation réservé aux plus de 18 ans : jetons fictifs, aucun argent réel, aucun gain. Aide : Joueurs Info Service, 09 74 75 13 13.","Deux huit contre un six : vous faites quoi ?","Salon21 Strategie JeuDeCartes JeuAndroid"),
+"prompt-quest-ia":("Choisis les bons mots : Bolto le robot construit exactement ce que tu as demandé.","12 mondes et 120 missions, sans publicité, même hors ligne.","Ce robot fait EXACTEMENT ce que tu écris 🤖","PromptQuestIA Prompt IA JeuAndroid"),
+"port-soleil-missions-3d":("Conduis, livre, éteins les incendies et gagne les courses pour rallumer le grand phare.","80 missions dans huit quartiers, sans publicité.","Toute une ville compte sur toi 🌅","PortSoleilMissions JeuAventure JeuMobile JeuAndroid"),
+"braindcode-academy":("Une chouette ingénieure t'explique comment créer ton premier jeu avec l'IA, pas à pas.","12 mondes, 60 leçons courtes et 50 prompts à copier. Un seul achat, sans abonnement et sans publicité.","Ton idée de jeu attend quoi ? 🦉","BraindcodeAcademy CreationDeJeux IA Apprendre"),
+"petanque-des-cimes":("Tire la boule vers toi, vise et lâche. En montagne, le gravier freine, la glace glisse et le vent pousse.","200 terrains, 24 champions et un duel à deux, sans publicité.","Il visait bien droit… 🐐","PetanqueDesCimes Petanque JeuMobile JeuAndroid"),
+"usine-des-lucioles":("Trace des tapis, pose des machines et fabrique les lanternes qui rallument la vallée.","12 ateliers et une usine à toi, sans publicité et sans internet.","Toute la vallée est dans le noir… 🏮","UsineDesLucioles JeuDUsine JeuCosy JeuAndroid"),
+"planete-blagues":("Fais tourner la Terre, touche un pays et écoute sa blague, ou défie un copain.","Près de 600 blagues en français, sans publicité.","Appuie… et la Terre éclate de rire ! 🌍","PlaneteBlagues Blague Humour JeuAndroid"),
+}
+ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
+def paq(A): return A.get("paquet") or None
+def est_public(A): return bool(paq(A)) and public(paq(A))
+def captures(s):
+    R="/home/user/"+APPS2[s].get("depot",s)+"/"; f=[]
+    for m in ("docs/fiche-google-play/captures/*","docs/fiche-google-play/images/captures-telephone/*","docs/fiche-google-play/captures-punchline/*","communication/captures/*","docs/fiche-google-play/**/*telephone*","docs/fiche-google-play/**/telephone/*","docs/**/capture*"):
+        f=sorted(x for x in glob.glob(R+m,recursive=True) if x.lower().endswith((".png",".jpg",".webp")) and "tablette" not in x)
+        if len(f)>=3: break
+    return f[:4]
+def journal(O,L):
+    for s in L:
+        D=f"{BASE}/{s}"; os.makedirs(D,exist_ok=True)
+        for f,*_ in F:
+            if f.endswith("srt"): vtt(f"{O}/{s}/{f}",f"{D}/{f[:-4]}.vtt")
+            else: shutil.copyfile(f"{O}/{s}/{f}",f"{D}/{f}")
+        from PIL import Image
+        i=Image.open(f"{O}/{s}/icone.png").convert("RGBA"); i.save(D+"/icone-officielle-512.png")
+        for n,c in enumerate(captures(s)): shutil.copyfile(c,f"{D}/capture-{n+1}{os.path.splitext(c)[1].lower()}")
+        print(s,len(captures(s)),"captures",round(sum(os.path.getsize(x) for x in glob.glob(D+"/*"))/1e6,1),"Mo")
+def textes(s):
+    """dictionnaire réseau -> texte, partagé avec le prompt Muse"""
+    A=APPS2[s]; ph,fait,acc,tg=T2[s]; n,prix,p=A["nom"],A["prix"],paq(A); h=lambda k:" ".join("#"+t for t in tg.split()[:k]); S=PUBS2[s]["scenes"]; fin=S[-1][0].replace("...","…"); hk=S[0][0].replace("...","…")
+    d=f"{prix}, sur Google Play." if prix else "Sur Google Play."; L={r:(lien(p,r) if p else "[lien Google Play à ajouter quand la fiche existe]") for r in ("instagram","facebook","tiktok","youtube")}
+    ti=f"{n} · {A['hook']}"
+    return {"TikTok, fil":f"{acc}\n{ph}\n{n}, {d[0].lower()+d[1:]}\n{h(4)}","Instagram, Reel":f"{acc}\n{ph}\n{fait}\n{fin}\n{d} Lien dans la bio.\n{h(4)}","Facebook, Reel ou fil":f"{acc}\n{ph}\n{fait}\n{d}\n{L['facebook']}\n{h(2)}",
+     "YouTube, Short":f"Titre : {ti} #Shorts\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
+     "YouTube, vidéo horizontale":f"Titre : {n} : le jeu en 45 secondes\nDescription :\n{hk}\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
+     "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nSondage : « Tu tentes ? » Oui / Évidemment"} if s!="salon-21-blackjack-3d" else {
+     "TikTok, fil":f"{acc}\n{ph}\n{fait}\n{n}, {d[0].lower()+d[1:]}\n{h(4)}","Instagram, Reel":f"{acc}\n{ph}\n{fait}\n{d} Lien dans la bio.\n{h(4)}","Facebook, Reel ou fil":f"{acc}\n{ph}\n{fait}\n{d}\n{L['facebook']}\n{h(2)}",
+     "YouTube, Short":f"Titre : {ti} #Shorts\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}","YouTube, vidéo horizontale":f"Titre : {n} : apprendre le blackjack, sans argent réel\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
+     "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nMention : 18 ans et plus, jetons fictifs, aucun argent réel"}
+def depot(O,L):
+    for s in L:
+        A=APPS2[s]; C="/home/user/"+A.get("depot",s)+"/communication"; pub=est_public(A); lig=[]
+        for f,d,ty,res in F:
+            os.makedirs(f"{C}/{d}",exist_ok=True); shutil.copyfile(f"{O}/{s}/{f}",f"{C}/{d}/{f}"); dim,du=("—",0) if f.endswith("srt") else sonde(f"{C}/{d}/{f}"); n=os.path.getsize(f"{C}/{d}/{f}")
+            lig.append(f"| `{d}/{f}` | {ty} | {dim} | {f'{du:.1f} s'.replace('.',',') if du>1 else '—'} | {f'{n/1e6:.1f} Mo'.replace('.',',')if n>1e6 else f'{max(1,n//1000)} Ko'} | {res} | {'à valider' if pub else 'bloqué'} |")
+        av="" if pub else "\n\n⚠️ La fiche Google Play n'était pas publique au contrôle du 29 décembre 2026. La carte de fin dit « Disponible sur Google Play » : ne rien publier avant que la fiche soit en ligne et que le prix soit confirmé."
+        if s in ENV: av+="\n\n"+ENV[s]
+        doc=f"# Textes des vidéos : {A['nom']}\n\n**Rien n'est publié.** Chaque publication attend le oui écrit de Mika.{av}\n\nVoix de synthèse (ElevenLabs, « Simon ») : activer l'étiquette « contenu généré par IA » quand le réseau la propose. La couverture est aussi la première image des deux vidéos verticales.\n"
+        for k,v in textes(s).items(): doc+=f"\n## {k}\n\n```text\n{v}\n```\n"
+        open(f"{C}/VIDEOS-TEXTES.md","w").write(doc)
+        src=sorted({c[0] for c in A["clips"].values()})
+        open(f"{C}/VIDEOS-MANIFESTE.md","w").write(f"""# Manifeste des vidéos de présentation : {A['nom']}
+
+| Fichier | Rôle | Taille | Durée | Poids | Réseaux | État |
+|---|---|---|---|---|---|---|
+"""+"\n".join(lig)+f"""
+
+- **Fiche** : `{paq(A) or 'paquet à décider'}`, {'publique' if pub else '**non publique**'} au 29 décembre 2026. Prix écrit : {A['prix'] or 'aucun'} (non dit par la voix : il se change sans refaire l'audio).
+- **Images** : vrai gameplay de ce dépôt, sans image inventée. Sources : {', '.join('`'+x+'`' for x in src)}.
+- **Voix** : ElevenLabs, « Simon », une seule prise pour les trois formats. Texte exact et minutage : `videos/presentations-apps/voix/{s}-pub.json` du dépôt PrendsTaPart/Video.
+- **Musique** : `{A['musique'].replace('@@','')}`, fichier du projet.
+- **Police, icône, mascotte** : `{A['police'].replace('@@','')}`, `{A['icone']}` et les images du jeu. Logo Braindcode : fichier officiel, non modifié.
+- **Refaire** : `videos/presentations-apps/moteur/rendre-lot2.sh {s}` du dépôt PrendsTaPart/Video.
+""")
+        print(s,"public" if pub else "bloqué")
+def fiches(c):
+    from PIL import Image
+    U=lambda p:f"https://raw.githubusercontent.com/PrendsTaPart/Video/{c}/journal-assets/jeux/{p}"; out=[]
+    for i,s in enumerate(APPS2):
+        A=APPS2[s]; n=A["nom"]; ph,fait,acc,_=T2[s]; tags=["jeux-braindcode",s]; S=PUBS2[s]["scenes"]; pub=est_public(A); v="Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs"
+        def a(cat,t,f,src,**k): return dict(projet_slug=s,url=U(f"{s}/{f}"),categorie=cat,titre=f"{n} · {t}",source=src,tags=tags,**k)
+        P=U(f"{s}/couverture-tiktok-1080x1920.jpg"); L=[a("video","Pub verticale (fil)","pub-tiktok-1080x1920.mp4",v,largeur=1080,hauteur=1920,poster=P,sous_titres=U(f"{s}/sous-titres-pub-fr.vtt")),a("video","Story verticale","story-1080x1920.mp4",v,largeur=1080,hauteur=1920,poster=P,sous_titres=U(f"{s}/sous-titres-story-fr.vtt")),
+         a("video","Vidéo YouTube horizontale","youtube-1920x1080.mp4",v,largeur=1920,hauteur=1080,poster=U(f"{s}/miniature-youtube-1280x720.jpg"),sous_titres=U(f"{s}/sous-titres-pub-fr.vtt")),
+         a("image","Couverture TikTok","couverture-tiktok-1080x1920.jpg","Montage Braindcode, vrais écrans",largeur=1080,hauteur=1920),a("image","Miniature YouTube","miniature-youtube-1280x720.jpg","Montage Braindcode, vrais écrans",largeur=1280,hauteur=720)]
+        w,h=Image.open(f"{BASE}/{s}/icone-officielle-512.png").size
+        if s!="planete-blagues": L.append(a("icone","Icône officielle","icone-officielle-512.png",f"Fichier du dépôt {s}",largeur=w,hauteur=h))
+        for f in sorted(glob.glob(f"{BASE}/{s}/capture-*")): l,h=Image.open(f).size; b=os.path.basename(f); L.append(a("ecran","Capture réelle "+b[8],b,f"Capture réelle de l'application, dépôt {s}",largeur=l,hauteur=h))
+        play=f"https://play.google.com/store/apps/details?id={paq(A)}"
+        pr=dict(slug=s,nom=n,categorie="moi",hook=A["hook"],punchline=S[-1][0],description=f"{ph} {fait}"+(f" Prix : {A['prix']}." if A["prix"] else ""),charte=dict(couleur_principale=A["vif"],couleur_secondaire=A["accent"],couleur_fond=A["sombre"],couleur_texte="#FFFFFF"),liens=[dict(type="android",libelle="Google Play",url=play)] if pub else [])
+        if pub: pr["url"]=play
+        out.append(dict(slug=s,public=pub,projet=pr,assets=L,episode=dict(episode=PREMIER+i,serie="quotidien",projet_slug=s,titre=f"{n} : {A['hook']}",video_url=U(f"{s}/pub-tiktok-1080x1920.mp4"),miniature_url=P,tags=["jeux","un jeu par jour",s],texte=f"{S[0][0]}\n\n{ph}\n{fait}\n\n{S[-1][0]}")))
+    json.dump(out,open(ICI+"/../journal-lot2.json","w"),ensure_ascii=False,indent=1); print(len(out),"fiches,",sum(x["public"] for x in out),"publiques")
+if __name__=="__main__":
+    c,*r=sys.argv[1:]
+    if c=="json": fiches(r[0])
+    else: dict(journal=journal,depot=depot)[c](r[0],r[1:] or list(APPS2))
