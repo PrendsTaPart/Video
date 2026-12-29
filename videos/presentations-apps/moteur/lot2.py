@@ -253,7 +253,7 @@ PUBS2 = {
  ("Combien de bouts d'échelle faut-il... pour toucher la Lune ?", [("06", .6)], "Combien ?", 0),
  ("Voici Nilo, un petit chat avec un très grand rêve : grimper jusque là-haut.", [("01", 3.0), ("10", 1.5)], None, 0),
  ("Le bout d'échelle se balance. Touche l'écran au bon moment... et il se pose !", [("02", .8)], "1. Pose", 0),
- ("Mais attention au vent. Si tu poses trop de travers... l'échelle plie !", [("05-rafale", .9), ("04-plie", 1.7)], "2. Attention", 0),
+ ("Mais attention au vent. Si tu poses trop de travers... l'échelle plie !", [("05-rafale", .9), ("04-plie", 2.4)], "2. Attention", 0),
  ("Bout par bout, le monde rétrécit, la Lune grandit... et un jour, tu marches dessus !", [("06", 3.0), ("08", 2.8)], "Gagné !", 1),
  ("Huit cent quarante bouts, douze zones, et pas une seule publicité.", [("11", 1.0), ("07", 6.6)], "840 bouts", 0),
  ("Échelle de la Lune 3D, sur Google Play.", [], None, 0),
