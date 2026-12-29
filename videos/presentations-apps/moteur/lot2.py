@@ -227,12 +227,12 @@ PUBS2 = {
  ("Braindcode Academy, sur Google Play.", [], None, 0),
  ("Ton premier jeu ? On a déjà hâte... d'y perdre !", [], None, 1)],
 "petanque-des-cimes": [
- ("Il vise bien droit... et regarde où sa boule finit !", [("03", 2.0)], "Oh non !", 0),
- ("Voici Cabri, le bouquetin au béret rouge. Il joue à la pétanque... en pleine montagne !", [("01", 0), ("05", .2)], None, 0),
- ("Tire la boule vers toi, vise, et lâche.", [("01", 1.6)], "1. Lance", 0),
- ("Mais là-haut, le gravier freine, la glace glisse, et le vent pousse tout !", [("06", 2.0), ("08", 2.0), ("09", 2.0)], "2. Méfie-toi", 0),
- ("Et quand tu tapes en plein dans la boule adverse... carreau !", [("04", 2.6)], "Carreau !", 1),
- ("Deux cents terrains, vingt-quatre champions, et un duel à deux, sans publicité.", [("12", 3.0), ("11", 2.0)], "200 terrains", 0),
+ ("Il vise bien droit... et regarde où sa boule finit !", [("03", .7)], "Oh non !", 0),
+ ("Voici Cabri, le bouquetin au béret rouge. Il joue à la pétanque... en pleine montagne !", [("01", 5.3, .7), ("02", 5.3, .7), ("05", .2)], None, 0),
+ ("Tire la boule vers toi, vise, et lâche.", [("01", .3)], "1. Lance", 0),
+ ("Mais là-haut, le gravier freine, la glace glisse, et le vent pousse tout !", [("06", 1.8), ("08", 2.4), ("09", 2.2)], "2. Méfie-toi", 0),
+ ("Et quand tu tapes en plein dans la boule adverse... carreau !", [("04", .1)], "Carreau !", 1),
+ ("Deux cents terrains, vingt-quatre champions, et un duel à deux, sans publicité.", [("12", 1.8), ("11", .4)], "200 terrains", 0),
  ("Pétanque des Cimes, sur Google Play.", [], None, 0),
  ("Par contre, si la boule tombe dans la vallée... c'est toi qui vas la chercher !", [], None, 1)],
 "usine-des-lucioles": [
