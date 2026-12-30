@@ -67,7 +67,7 @@ TX=f"{R}claude/upbeat-feynman-tr6usw/videos/presentations-apps/TEXTES-NOUVEAUX-J
 pub2={s:paquet2.est_public(APPS2[s]) for s in APPS2}; pr2=[s for s in APPS2 if pub2[s]]
 def ligne2(s):
     A=APPS2[s]; p=paquet2.paq(A)
-    return f"| {A['nom']}{' **(18+)**' if s=='salon-21-blackjack-3d' else ''} | {A['prix'] or 'à décider'} | {f'[fiche](https://play.google.com/store/apps/details?id={p})' if p else 'à créer'} | [fil]({N(s,'pub-tiktok-1080x1920.mp4')}) | [Story]({N(s,'story-1080x1920.mp4')}) | [YouTube]({N(s,'youtube-1920x1080.mp4')}) | [couverture]({N(s,'couverture-tiktok-1080x1920.jpg')}) | [miniature]({N(s,'miniature-youtube-1280x720.jpg')}) |"
+    return f"| {A['nom']}{' **(18+)**' if A.get('adulte') else ''} | {A['prix'] or 'à décider'} | {f'[fiche](https://play.google.com/store/apps/details?id={p})' if p else 'à créer'} | [fil]({N(s,'pub-tiktok-1080x1920.mp4')}) | [Story]({N(s,'story-1080x1920.mp4')}) | [YouTube]({N(s,'youtube-1920x1080.mp4')}) | [couverture]({N(s,'couverture-tiktok-1080x1920.jpg')}) | [miniature]({N(s,'miniature-youtube-1280x720.jpg')}) |"
 def ecrire_textes():
     d="# Textes des 25 nouveaux jeux\n\nPour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.\n"
     for s in APPS2:
@@ -124,7 +124,7 @@ Chaque tuto va sur TikTok, Reel Instagram, Reel Facebook et Short YouTube, avec 
 
 Réglages :
 - Voix de synthèse : active l'étiquette « contenu généré ou modifié par IA » quand le réseau la propose.
-- Végéfruité, Pronoclip et Salon 21 : **18 ans et plus**. Active la restriction d'âge partout où elle existe. Pour Pronoclip, garde « Aucun pari, aucun argent » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
+- Végéfruité, Pronoclip, Salon 21 et Roulette Néon : **18 ans et plus**. Active la restriction d'âge partout où elle existe. Pour Pronoclip, garde « Aucun pari, aucun argent » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
 - YouTube : ne coche pas « conçue pour les enfants » sans me demander, vidéo par vidéo.
 - Son : garde la bande-son de la vidéo. N'ajoute pas de musique du réseau.
 - Instagram : mets le lien Google Play du jeu dans la bio, après mon oui.
@@ -191,7 +191,7 @@ Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écr
 **À respecter**
 - La couverture est déjà la première image des vidéos verticales. Sur TikTok, choisis cette première image, ou envoie le fichier de couverture.
 - Un seul lien par Story. Jamais de lien tant que la fiche n'est pas en ligne.
-- Salon 21 : **18 ans et plus**. Garde « jetons fictifs, aucun argent réel, aucun gain » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
+- Salon 21 et Roulette Néon : **18 ans et plus**. Garde « jetons fictifs, aucun argent réel, aucun gain » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
 - Planète Blagues : prix et fiche à décider. Ne prépare rien avant que je te les donne.
 - Pour les 17 premiers jeux (sections 4 et 6), la pub verticale dure moins de 60 secondes : elle peut servir de Story telle quelle.
 

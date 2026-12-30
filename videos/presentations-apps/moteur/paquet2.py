@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""paquet2.py : range le lot 2 (25 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
+"""paquet2.py : range le lot 2 (30 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
   paquet2.py journal <sorties> [slug...]  copie dans journal-assets/jeux/<slug>/ avec icône et captures réelles
   paquet2.py depot <sorties> <slug>...    écrit communication/ dans le dépôt du jeu : vidéos, images, sous-titres, textes, manifeste
   paquet2.py json <commit>                écrit ../journal-lot2.json (fiches à déposer en brouillon)"""
@@ -40,6 +40,11 @@ T2={
 "atelier-du-tapis-volant-3d":("Touche la bobine de la bonne couleur : le fil tisse un rang, le motif apparaît, et ton tapis s'envole.","300 tapis et 10 ateliers, avec Bobine la chouette tisserande, sans publicité et sans internet.","Tisse-le… il s'envole ! 🧵","TapisVolant JeuRelaxant JeuMobile JeuAndroid"),
 "boule-de-chantier-3d":("Bibo le castor court sur le chantier : glisse sous l'énorme boule, esquive, saute, au tout dernier moment.","200 niveaux et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.","Baisse la tête ! 🦫","BouleDeChantier Runner JeuMobile JeuAndroid"),
 "duel-des-siecles-3d":("Dix gorilles contre cent Romains ? Choisis tes deux camps, vote, et regarde la bataille devenir un petit film.","100 personnages, 12 décors et 120 niveaux, sans aucun sang, sans publicité et sans internet.","10 gorilles contre 100 Romains : qui gagne ? 🦍","DuelDesSiecles QuiGagne JeuMobile JeuAndroid"),
+"maitre-des-prompts-pro":("Prompto t'apprend à parler aux IA, métier par métier : choisis les bonnes cartes, teste ton prompt et vois ce qui manque.","10 métiers, 150 exercices et 300 modèles à copier. Un seul achat, sans abonnement.","Ton IA répond à côté ? 🤖","MaitreDesPrompts Prompt IA Android"),
+"circuit-des-cimes-gt-3d":("Prends le volant d'une GT, des sommets jusqu'à la mer : passe tes licences, gagne des courses et remplis ton garage.","30 voitures, 18 circuits et 120 courses, avec pluie, neige et nuit, sans publicité et sans internet.","Virage à fond : tu freines, ou tu tentes ? 🏁","CircuitDesCimes JeuDeCourse JeuMobile JeuAndroid"),
+"roulette-neon-3d":("Une simulation de roulette européenne en 3D : trois salons, six leçons sur le hasard, des limites et des pauses.","Jeu de simulation réservé aux plus de 18 ans : jetons fictifs, aucun argent réel, aucun gain. Aide : Joueurs Info Service, 09 74 75 13 13.","Où va tomber la bille ?","RouletteNeon Simulation Hasard JeuAndroid"),
+"fiesta-des-tables-3d":("Pose ton téléphone au milieu de la table : mime, vote secret, duel éclair, lampion brûlant, et une couronne à gagner.","6 jeux et 800 cartes, de 2 à 12 joueurs, dès 13 ans, sans publicité et sans internet.","Un téléphone, et toute la table joue ! 🎉","FiestaDesTables JeuDeSoiree EntreAmis JeuAndroid"),
+"solitaire-royal-3d":("Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une table vivante, au pied de cinq royaumes.","1000 parties toutes gagnables, 200 cartes à collectionner et un défi par jour, sans publicité et sans internet.","Encore une partie… la dernière. Promis ! 👑","SolitaireRoyal Solitaire JeuDeCartes JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
 def copier(a,b):
@@ -74,9 +79,9 @@ def textes(s):
     return {"TikTok, fil":f"{acc}\n{ph}\n{n}, {d[0].lower()+d[1:]}\n{h(4)}","Instagram, Reel":f"{acc}\n{ph}\n{fait}\n{fin}\n{d} Lien dans la bio.\n{h(4)}","Facebook, Reel ou fil":f"{acc}\n{ph}\n{fait}\n{d}\n{L['facebook']}\n{h(2)}",
      "YouTube, Short":f"Titre : {ti} #Shorts\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
      "YouTube, vidéo horizontale":f"Titre : {n} : le jeu en 45 secondes\nDescription :\n{hk}\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
-     "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nSondage : « Tu tentes ? » Oui / Évidemment"} if s!="salon-21-blackjack-3d" else {
+     "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nSondage : « Tu tentes ? » Oui / Évidemment"} if not A.get("adulte") else {
      "TikTok, fil":f"{acc}\n{ph}\n{fait}\n{n}, {d[0].lower()+d[1:]}\n{h(4)}","Instagram, Reel":f"{acc}\n{ph}\n{fait}\n{d} Lien dans la bio.\n{h(4)}","Facebook, Reel ou fil":f"{acc}\n{ph}\n{fait}\n{d}\n{L['facebook']}\n{h(2)}",
-     "YouTube, Short":f"Titre : {ti} #Shorts\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}","YouTube, vidéo horizontale":f"Titre : {n} : apprendre le blackjack, sans argent réel\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
+     "YouTube, Short":f"Titre : {ti} #Shorts\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}","YouTube, vidéo horizontale":f"Titre : {n} : {"apprendre le blackjack" if s.startswith("salon") else "une simulation"}, sans argent réel\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
      "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nMention : 18 ans et plus, jetons fictifs, aucun argent réel"}
 def depot(O,L):
     for s in L:
