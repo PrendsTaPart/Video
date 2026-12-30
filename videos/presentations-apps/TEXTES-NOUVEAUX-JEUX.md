@@ -1,4 +1,4 @@
-# Textes des 32 nouveaux jeux
+# Textes des 33 nouveaux jeux
 
 Pour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.
 
@@ -2047,5 +2047,69 @@ Glisse un bloc vers son pareil : ils fusionnent, attirent le suivant, et tout s'
 ```text
 Texte à l'écran : Un geste. Tout s'allume !
 Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.fusionneon3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Livreur de Nuit 3D
+
+**TikTok, fil**
+
+```text
+La ville dort… sauf toi ! 🛵
+Conduis le scooter de Biscotte, un raton laveur, et livre chaque colis bien droit à des clients en pyjama, sous les néons, la pluie et la neige.
+Livreur de Nuit 3D, 9,99 €, sur Google Play.
+#LivreurDeNuit #Scooter #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+La ville dort… sauf toi ! 🛵
+Conduis le scooter de Biscotte, un raton laveur, et livre chaque colis bien droit à des clients en pyjama, sous les néons, la pluie et la neige.
+60 missions et 5 quartiers, sans publicité et sans internet.
+Et surtout… ne réveille pas les voisins !
+9,99 €, sur Google Play. Lien dans la bio.
+#LivreurDeNuit #Scooter #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+La ville dort… sauf toi ! 🛵
+Conduis le scooter de Biscotte, un raton laveur, et livre chaque colis bien droit à des clients en pyjama, sous les néons, la pluie et la neige.
+60 missions et 5 quartiers, sans publicité et sans internet.
+9,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.livreurdenuit3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#LivreurDeNuit #Scooter
+```
+
+**YouTube, Short**
+
+```text
+Titre : Livreur de Nuit 3D · La ville dort… sauf toi ! #Shorts
+Description :
+Conduis le scooter de Biscotte, un raton laveur, et livre chaque colis bien droit à des clients en pyjama, sous les néons, la pluie et la neige.
+60 missions et 5 quartiers, sans publicité et sans internet.
+9,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.livreurdenuit3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#LivreurDeNuit #Scooter #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Livreur de Nuit 3D : le jeu en 45 secondes
+Description :
+Minuit. La ville dort… sauf toi !
+Conduis le scooter de Biscotte, un raton laveur, et livre chaque colis bien droit à des clients en pyjama, sous les néons, la pluie et la neige.
+60 missions et 5 quartiers, sans publicité et sans internet.
+9,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.livreurdenuit3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#LivreurDeNuit #Scooter #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : La ville dort… sauf toi !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.livreurdenuit3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
 Sondage : « Tu tentes ? » Oui / Évidemment
 ```
