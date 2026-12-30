@@ -108,6 +108,7 @@ def fiches(c):
     from PIL import Image
     U=lambda p:f"https://raw.githubusercontent.com/PrendsTaPart/Video/{c}/journal-assets/jeux/{p}"; out=[]
     for i,s in enumerate(APPS2):
+        if not os.path.exists(f"{BASE}/{s}/pub-tiktok-1080x1920.mp4"): continue
         A=APPS2[s]; n=A["nom"]; ph,fait,acc,_=T2[s]; tags=["jeux-braindcode",s]; S=PUBS2[s]["scenes"]; pub=est_public(A); v="Montage Braindcode à partir du vrai gameplay, voix de synthèse ElevenLabs"
         def a(cat,t,f,src,**k): return dict(projet_slug=s,url=U(f"{s}/{f}"),categorie=cat,titre=f"{n} · {t}",source=src,tags=tags,**k)
         P=U(f"{s}/couverture-tiktok-1080x1920.jpg"); L=[a("video","Pub verticale (fil)","pub-tiktok-1080x1920.mp4",v,largeur=1080,hauteur=1920,poster=P,sous_titres=U(f"{s}/sous-titres-pub-fr.vtt")),a("video","Story verticale","story-1080x1920.mp4",v,largeur=1080,hauteur=1920,poster=P,sous_titres=U(f"{s}/sous-titres-story-fr.vtt")),

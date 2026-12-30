@@ -313,13 +313,13 @@ PUBS2 = {
  ("Ascenseur Infini 3D, sur Google Play.", [], None, 0),
  ("La prochaine fois... prends l'escalier !", [], None, 1)],
 "tours-jumelles-grue-3d": [
- ("Deux tours, une grue... et un seul doigt !", [("G", 4.0)], "Un doigt !", 0),
+ ("Deux tours, une grue... et un seul doigt !", [("G", 24.6)], "Un doigt !", 0),
  ("Voici Grutine, la chouette grutière.", [("G", .2)], None, 0),
- ("Au bout de son câble, une pièce se balance. Touche l'écran au bon moment... et elle se pose. Pile au milieu ? Parfait !", [("C", .3)], "1. Touche", 0),
+ ("Au bout de son câble, une pièce se balance. Touche l'écran au bon moment... et elle se pose. Pile au milieu ? Parfait !", [("G", 3.9)], "1. Touche", 0),
  ("Soleil d'un côté, Lune de l'autre. Fais-les grandir ensemble, et une passerelle fleurie apparaît !", [("G", 21.6)], "2. Équilibre", 0),
  ("Et la grue accélère... encore, et encore !", [("G", 28.6)], "Plus vite !", 0),
  ("Pose les deux toits... et toutes les fenêtres s'illuminent !", [("G", 34.0)], "Bravo !", 1),
- ("Deux cents chantiers, dix quartiers, sans publicité et sans internet.", [("G", 8.0)], "200 chantiers", 0),
+ ("Deux cents chantiers, dix quartiers, sans publicité et sans internet.", [("C", 1.2)], "200 chantiers", 0),
  ("Tours Jumelles Grue 3D, sur Google Play.", [], None, 0),
  ("Le seul chantier... où la cheffe est vraiment perchée !", [], None, 1)],
 "horde-zombie-3d": [
