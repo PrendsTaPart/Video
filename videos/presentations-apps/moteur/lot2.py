@@ -154,6 +154,11 @@ APPS2 = {
   icone="communication/icones/icone-play-512.png", police="jeu/assets/polices/Baloo2.ttf", musique="jeu/assets/musique/royaume-0.ogg", fond="uni", fondcol="#8f1f35",
   sombre="#3a0f1f", accent="#ffc93c", vif="#1f7a4a", mascotte=["jeu/icone/avant-432.png"], decor=[],
   cadre=PLEIN, clips={k: (C + "clips/%s.mp4" % k, f) for k, f in dict(partie=30, victoire=12, album=5, spider=6, pyramide=6, pics=6, accueil=3).items()}, cles="s'envole solitaires royaumes combos bloqué main fête collectionner gagnables défi publicité dernière"),
+"tour-infinie-3d": dict(nom="Tour Infinie 3D", prix="2,99 €", paquet="com.braindcode.tourinfinie3d", hook="Ta tour. Jusqu'à l'espace !",
+  icone="docs/fiche-google-play/visuels/icone-512.png", police="jeu/polices/Baloo2-ExtraBold.ttf", musique="jeu/audio/musiques/etoiles.ogg", fond="uni", fondcol="#6a4596",
+  sombre="#3b2154", accent="#ffc061", vif="#e8622c", mascotte=[C + "cabriole/cabriole-%s.png" % c for c in ("saut", "salut", "surprise", "joie", "vise", "parapluie")], decor=[],
+  cadre=PLEIN, clips=seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 9.9, "02": 8.9, "03": 8.9, "04": 8.9, "05": 8.9, "06": 8.9, "07": 8.9, "08": 8.9, "09": 7.9, "10": 8.4}),
+  cles="bloc espace Cabriole milieu parfait dépasse fine parfaits élan nuages soir étoiles monde parapluie habillages défi publicité internet Juste"),
 }
 
 PUBS2 = {
@@ -440,6 +445,16 @@ PUBS2 = {
  ("Mille parties, toutes gagnables, un défi chaque jour, sans publicité et sans internet.", [("spider", 2.0), ("pyramide", 2.0), ("pics", 2.0)], "1000 parties", 0),
  ("Solitaire Royal, sur Google Play.", [], None, 0),
  ("Encore une partie... la dernière. Promis !", [], None, 1)],
+"tour-infinie-3d": [
+ ("Un bloc... puis un autre. Et ta tour monte jusqu'à l'espace !", [("08", 1.0)], "Jusqu'à l'espace", 0),
+ ("Voici Cabriole. Le bloc glisse, tu touches quand il est au milieu... parfait !", [("01", 1.4)], "1. Touche", 0),
+ ("Un peu à côté ? Ce qui dépasse tombe, et ta tour devient toute fine.", [("03", 2.6), ("09", .6)], "2. Vise bien", 0),
+ ("Mais enchaîne les parfaits... et le bloc regrandit : grand élan !", [("04", 1.2)], "Grand élan !", 1),
+ ("Les nuages, le ciel du soir, les étoiles : à chaque monde, le bloc bouge autrement.", [("05", 3.4), ("06", 2.4), ("07", 2.4)], "5 mondes", 0),
+ ("Et si tu rates... hop, parapluie !", [("10", 3.2)], "Parapluie !", 0),
+ ("Deux cents habillages, un défi chaque jour, sans publicité et sans internet.", [("02", 3.0), ("07", 5.0), ("08", 4.0)], "200 habillages", 0),
+ ("Tour Infinie, sur Google Play.", [], None, 0),
+ ("Allez... encore un bloc. Juste un !", [], None, 1)],
 }
 PUBS2 = {k: dict(scenes=v, cible=46) for k, v in PUBS2.items()}
 if __name__ == "__main__":
