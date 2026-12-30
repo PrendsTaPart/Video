@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""paquet2.py : range le lot 2 (20 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
+"""paquet2.py : range le lot 2 (25 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
   paquet2.py journal <sorties> [slug...]  copie dans journal-assets/jeux/<slug>/ avec icône et captures réelles
   paquet2.py depot <sorties> <slug>...    écrit communication/ dans le dépôt du jeu : vidéos, images, sous-titres, textes, manifeste
   paquet2.py json <commit>                écrit ../journal-lot2.json (fiches à déposer en brouillon)"""
@@ -35,6 +35,11 @@ T2={
 "planete-blagues":("Fais tourner la Terre, touche un pays et écoute sa blague, ou défie un copain.","Près de 600 blagues en français, sans publicité.","Appuie… et la Terre éclate de rire ! 🌍","PlaneteBlagues Blague Humour JeuAndroid"),
 "croix-des-nombres":("Des mots croisés de calculs : pose la bonne tuile de bois, et toute la ligne s'illumine.","500 grilles dans quatre lieux, avec Toc le pic-vert menuisier. Sans chronomètre et sans publicité.","5 + ? = 7. Facile… au début ! 🪵","CroixDesNombres JeuDeReflexion CalculMental JeuAndroid"),
 "ascenseur-infini-3d":("Glisse Pio à gauche et à droite : l'ascenseur descend, fait ding, puis remonte, toujours plus vite.","200 trajets, 10 immeubles et un mode infini, sans publicité et sans internet.","Il tombe, tombe, tombe… 🛗","AscenseurInfini Arcade JeuMobile JeuAndroid"),
+"tours-jumelles-grue-3d":("Touche l'écran au bon moment : la grue de Grutine la chouette pose chaque étage, et les deux tours grandissent ensemble.","200 chantiers et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.","Deux tours, une grue, un seul doigt ! 🏗️","ToursJumellesGrue Arcade JeuMobile JeuAndroid"),
+"horde-zombie-3d":("Guide Zaza et sa horde : saute, choisis la bonne porte, attrape les passants, et retourne même un bus !","320 niveaux dans 16 quartiers, un humour sans aucun sang, sans publicité et sans internet.","Un zombie. Puis dix. Puis cent ! 🧟","HordeZombie3D Runner JeuMobile JeuAndroid"),
+"atelier-du-tapis-volant-3d":("Touche la bobine de la bonne couleur : le fil tisse un rang, le motif apparaît, et ton tapis s'envole.","300 tapis et 10 ateliers, avec Bobine la chouette tisserande, sans publicité et sans internet.","Tisse-le… il s'envole ! 🧵","TapisVolant JeuRelaxant JeuMobile JeuAndroid"),
+"boule-de-chantier-3d":("Bibo le castor court sur le chantier : glisse sous l'énorme boule, esquive, saute, au tout dernier moment.","200 niveaux et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.","Baisse la tête ! 🦫","BouleDeChantier Runner JeuMobile JeuAndroid"),
+"duel-des-siecles-3d":("Dix gorilles contre cent Romains ? Choisis tes deux camps, vote, et regarde la bataille devenir un petit film.","100 personnages, 12 décors et 120 niveaux, sans aucun sang, sans publicité et sans internet.","10 gorilles contre 100 Romains : qui gagne ? 🦍","DuelDesSiecles QuiGagne JeuMobile JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
 def copier(a,b):
