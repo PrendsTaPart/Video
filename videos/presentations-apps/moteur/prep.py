@@ -21,7 +21,7 @@ def ecrire(p, x):
     with wave.open(p,"wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x,-1,1)*32767).astype("<i2").tobytes())
 
-NB = [("huit cent quarante","840"),("trois cent soixante-cinq","365"),("trois cent soixante","360"),("cinq cents","500"),("quatre-vingts","80"),("cent cinquante","150"),("deux mille","2 000"),("six cents","600"),("vingt-quatre","24"),("vingt et un.","21."),("vingt et un,","21,"),("cinquante","50"),("quarante-huit","48"),("cinquante-deux","52"),("cent vingt","120"),("quatre cents","400"),("deux cents","200"),("trois cents","300"),
+NB = [("trois cent vingt","320"),("huit cent quarante","840"),("trois cent soixante-cinq","365"),("trois cent soixante","360"),("cinq cents","500"),("quatre-vingts","80"),("cent cinquante","150"),("deux mille","2 000"),("six cents","600"),("vingt-quatre","24"),("vingt et un.","21."),("vingt et un,","21,"),("cinquante","50"),("quarante-huit","48"),("cinquante-deux","52"),("cent vingt","120"),("quatre cents","400"),("deux cents","200"),("trois cents","300"),
       ("quarante","40"),("soixante","60"),("cent ans.","100 ans."),("trois d,","3D,"),("trois d.","3D.")]
 def fusion(mots):
     """Colle la ponctuation isolée au mot précédent, écrit les grands nombres en chiffres."""
