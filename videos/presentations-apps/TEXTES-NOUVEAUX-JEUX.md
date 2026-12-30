@@ -1,4 +1,4 @@
-# Textes des 31 nouveaux jeux
+# Textes des 32 nouveaux jeux
 
 Pour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.
 
@@ -1983,5 +1983,69 @@ Empile les blocs en rythme avec Cabriole : la tour grandit de la ville aux nuage
 ```text
 Texte à l'écran : Ta tour. Jusqu'à l'espace !
 Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.tourinfinie3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Fusion Néon 3D
+
+**TikTok, fil**
+
+```text
+Un seul geste… et tout s'allume ! 💡
+Glisse un bloc vers son pareil : ils fusionnent, attirent le suivant, et tout s'enchaîne. Avec Filo, rallume la ville, enseigne après enseigne.
+Fusion Néon 3D, 2,99 €, sur Google Play.
+#FusionNeon #Puzzle #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Un seul geste… et tout s'allume ! 💡
+Glisse un bloc vers son pareil : ils fusionnent, attirent le suivant, et tout s'enchaîne. Avec Filo, rallume la ville, enseigne après enseigne.
+500 niveaux et 10 quartiers, sans publicité et sans internet.
+Et le dernier couché… éteint la lumière !
+2,99 €, sur Google Play. Lien dans la bio.
+#FusionNeon #Puzzle #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Un seul geste… et tout s'allume ! 💡
+Glisse un bloc vers son pareil : ils fusionnent, attirent le suivant, et tout s'enchaîne. Avec Filo, rallume la ville, enseigne après enseigne.
+500 niveaux et 10 quartiers, sans publicité et sans internet.
+2,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.fusionneon3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#FusionNeon #Puzzle
+```
+
+**YouTube, Short**
+
+```text
+Titre : Fusion Néon 3D · Un geste. Tout s'allume ! #Shorts
+Description :
+Glisse un bloc vers son pareil : ils fusionnent, attirent le suivant, et tout s'enchaîne. Avec Filo, rallume la ville, enseigne après enseigne.
+500 niveaux et 10 quartiers, sans publicité et sans internet.
+2,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.fusionneon3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#FusionNeon #Puzzle #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Fusion Néon 3D : le jeu en 45 secondes
+Description :
+Et si un seul geste… rallumait toute la ville ?
+Glisse un bloc vers son pareil : ils fusionnent, attirent le suivant, et tout s'enchaîne. Avec Filo, rallume la ville, enseigne après enseigne.
+500 niveaux et 10 quartiers, sans publicité et sans internet.
+2,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.fusionneon3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#FusionNeon #Puzzle #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Un geste. Tout s'allume !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.fusionneon3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
 Sondage : « Tu tentes ? » Oui / Évidemment
 ```
