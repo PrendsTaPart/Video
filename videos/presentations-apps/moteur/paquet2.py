@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""paquet2.py : range le lot 2 (18 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
+"""paquet2.py : range le lot 2 (20 jeux : vidéo du fil, Story, YouTube, couverture, miniature). Ne publie rien.
   paquet2.py journal <sorties> [slug...]  copie dans journal-assets/jeux/<slug>/ avec icône et captures réelles
   paquet2.py depot <sorties> <slug>...    écrit communication/ dans le dépôt du jeu : vidéos, images, sous-titres, textes, manifeste
   paquet2.py json <commit>                écrit ../journal-lot2.json (fiches à déposer en brouillon)"""
@@ -33,6 +33,8 @@ T2={
 "usine-des-lucioles":("Trace des tapis, pose des machines et fabrique les lanternes qui rallument la vallée.","12 ateliers et une usine à toi, sans publicité et sans internet.","Toute la vallée est dans le noir… 🏮","UsineDesLucioles JeuDUsine JeuCosy JeuAndroid"),
 "echelle-de-la-lune-3d":("Pose chaque bout au bon moment : le monde rétrécit, la Lune grandit, et Nilo le petit chat grimpe avec toi.","840 bouts et 12 zones, du jardin jusqu'à la Lune, sans publicité.","Combien de bouts jusqu'à la Lune ? 🌙","EchelleDeLaLune Arcade JeuMobile JeuAndroid"),
 "planete-blagues":("Fais tourner la Terre, touche un pays et écoute sa blague, ou défie un copain.","Près de 600 blagues en français, sans publicité.","Appuie… et la Terre éclate de rire ! 🌍","PlaneteBlagues Blague Humour JeuAndroid"),
+"croix-des-nombres":("Des mots croisés de calculs : pose la bonne tuile de bois, et toute la ligne s'illumine.","500 grilles dans quatre lieux, avec Toc le pic-vert menuisier. Sans chronomètre et sans publicité.","5 + ? = 7. Facile… au début ! 🪵","CroixDesNombres JeuDeReflexion CalculMental JeuAndroid"),
+"ascenseur-infini-3d":("Glisse Pio à gauche et à droite : l'ascenseur descend, fait ding, puis remonte, toujours plus vite.","200 trajets, 10 immeubles et un mode infini, sans publicité et sans internet.","Il tombe, tombe, tombe… 🛗","AscenseurInfini Arcade JeuMobile JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
 def copier(a,b):
@@ -45,7 +47,7 @@ def paq(A): p=A.get("paquet") or ""; return p if "." in p and " " not in p else 
 def est_public(A): return bool(paq(A)) and public(paq(A))
 def captures(s):
     R="/home/user/"+APPS2[s].get("depot",s)+"/"; f=[]
-    for m in ("docs/fiche-google-play/captures/*","docs/fiche-google-play/images/captures/*","docs/fiche-google-play/images/captures-telephone/*","docs/fiche-google-play/captures-punchline/*","communication/captures/*","docs/fiche-google-play/**/*telephone*","docs/fiche-google-play/**/telephone/*","docs/**/capture*"):
+    for m in ("docs/fiche-google-play/captures/*","docs/fiche-google-play/captures-telephone/*","docs/fiche-google-play/images/captures/*","docs/fiche-google-play/images/captures-telephone/*","docs/fiche-google-play/captures-punchline/*","communication/captures/*","docs/fiche-google-play/**/*telephone*","docs/fiche-google-play/**/telephone/*","docs/**/capture*"):
         f=sorted(x for x in glob.glob(R+m,recursive=True) if x.lower().endswith((".png",".jpg",".webp")) and "tablette" not in x)
         if len(f)>=3: break
     return f[:4]

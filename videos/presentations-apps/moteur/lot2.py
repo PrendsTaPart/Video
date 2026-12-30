@@ -98,6 +98,16 @@ APPS2 = {
   sombre="#14235a", accent="#ffc83d", vif="#e8452f", mascotte=[C + "nilo/%s.png" % c for c in ("montre", "salue", "plante", "tremble", "joie", "salue")], decor=[],
   cadre=PLEIN, clips={**seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 7, "02": 7, "03": 8, "05": 7, "06": 9, "07": 11.5, "08": 8, "09": 8, "10": 7, "11": 7, "12": 7}), **seq("", "vertical/%s.mp4", "horizontal/%s.mp4", {"04-plie": 6, "05-rafale": 5})},
   cles="Lune Nilo rêve balance moment pose vent plie rétrécit grandit marches 840 douze publicité redescendre"),
+"croix-des-nombres": dict(nom="Croix des Nombres", prix="4,99 €", paquet="com.braindcode.croixdesnombres", hook="C'est facile… au début !",
+  icone="docs/fiche-google-play/icone-512.png", police="assets/polices/Nunito.ttf", musique="assets/audio/musique1.ogg", fond=C + "decor-1-clairiere-vertical.png",
+  sombre="#23331d", accent="#ffc861", vif="#c8372d", mascotte=[C + "toc-%s.png" % c for c in ("reflechit", "bonjour", "montre", "sculpte", "joie", "surprise")], decor=[],
+  cadre=PLEIN, clips=seq("", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 6.5, "02": 6.6, "03": 7, "04": 8.8, "05": 6.2, "06": 6.2, "07": 7.7, "08": 7.8, "09": 10.8, "10": 6.5, "11": 7.3, "12": 6.8}),
+  cles="sept facile Toc menuisier mots croisés calculs tuile s'illumine Raté chronomètre toc sculpte hibou 500 quatre publicité internet creuse"),
+"ascenseur-infini-3d": dict(nom="Ascenseur Infini 3D", prix="3,99 €", paquet="com.braindcode.ascenseurinfini3d", hook="Il tombe, tombe, tombe…",
+  icone="communication/icone/icone-512.png", police=C + "police/LilitaOne-Regular.ttf", musique=C + "musique/theme1.ogg", fond=C + "decors/immeuble-1.png",
+  sombre="#0e3a43", accent="#f6b93b", vif="#d9482f", mascotte=[C + "pio/pio-%s.png" % c for c in ("chute", "salut", "clin", "choc", "joie", "montee")], decor=[],
+  cadre=PLEIN, clips=seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 9, "02": 8, "03": 8, "04": 6, "05": 7, "06": 8, "07": 7, "08": 8, "09": 7, "10": 7, "11": 7, "12": 8}),
+  cles="tombe jamais Pio cabine écharpe Glisse esquive Frôlé étoiles coussin repart Ding remonte 200 dix publicité internet escalier"),
 }
 
 PUBS2 = {
@@ -258,6 +268,25 @@ PUBS2 = {
  ("Huit cent quarante bouts, douze zones, et pas une seule publicité.", [("11", 1.0), ("07", 6.6)], "840 bouts", 0),
  ("Échelle de la Lune 3D, sur Google Play.", [], None, 0),
  ("Et pour redescendre ? Euh... on n'y avait pas pensé !", [], None, 1)],
+"croix-des-nombres": [
+ ("Cinq plus combien... égale sept ? Attention, c'est facile... au début !", [("01", 2.6), ("09", .2)], "5 + ? = 7", 0),
+ ("Voici Toc. Il est pic-vert... et menuisier.", [("12", 1.5)], None, 0),
+ ("Ici, les mots croisés sont des calculs. Pose une tuile de bois, et la ligne s'illumine !", [("05", .4), ("02", 2.6)], "1. Pose", 0),
+ ("Raté ? Aucun chronomètre, aucune vie perdue. Tu reprends la tuile, et tu continues.", [("03", .9)], "2. Corrige", 0),
+ ("Et quand la grille est finie... toc, toc, toc ! Il te sculpte un hibou !", [("04", .5)], "Bravo !", 1),
+ ("Cinq cents grilles, quatre lieux, sans publicité et sans internet.", [("06", 1), ("08", 2), ("11", 1.5)], "500 grilles", 0),
+ ("Croix des Nombres, sur Google Play.", [], None, 0),
+ ("Le seul jeu... où même le pic-vert se creuse la tête !", [], None, 1)],
+"ascenseur-infini-3d": [
+ ("Cet ascenseur tombe, tombe, tombe... et il ne s'arrête jamais !", [("02", .3)], "Accroche-toi !", 0),
+ ("Voici Pio. Une cabine dorée, une écharpe au vent, et un passager à bord.", [("07", 1.5)], None, 0),
+ ("Glisse ton doigt à gauche, à droite, et esquive tout ce qui arrive !", [("01", .3)], "1. Glisse", 0),
+ ("Tu passes tout près ? Frôlé ! Et tu gagnes plus d'étoiles.", [("03", 2.6)], "2. Frôle", 0),
+ ("Et si ça cogne... un coussin, des étoiles, et on repart !", [("04", .2)], "Oups !", 0),
+ ("Ding ! Un passager descend, un autre monte... et maintenant, on remonte !", [("07", .5), ("08", .5)], "Ding !", 1),
+ ("Deux cents trajets, dix immeubles, sans publicité et sans internet.", [("10", 1), ("11", 1)], "200 trajets", 0),
+ ("Ascenseur Infini 3D, sur Google Play.", [], None, 0),
+ ("La prochaine fois... prends l'escalier !", [], None, 1)],
 "planete-blagues": [
  ("Appuie sur ce bouton... et la Terre entière éclate de rire !", [("04", .2)], "Appuie !", 0),
  ("Voici Grillon Rigolo. Il court sur la planète comme sur un ballon.", [("01", .4)], None, 0),
