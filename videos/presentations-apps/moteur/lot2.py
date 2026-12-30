@@ -402,13 +402,13 @@ PUBS2 = {
  ("Maître des Prompts Pro, sur Google Play.", [], None, 0),
  ("Et maintenant... c'est ton IA qui va te demander conseil !", [], None, 1)],
 "circuit-des-cimes-gt-3d": [
- ("Virage à fond... tu freines, ou tu tentes ?", [("virage", 1.0)], "À fond !", 0),
+ ("Virage à fond... tu freines, ou tu tentes ?", [("virage", 2.2)], "À fond !", 0),
  ("Bienvenue au Circuit des Cimes, des sommets jusqu'à la mer.", [("helico", .2)], None, 0),
  ("Deux flèches, un gros frein : à toi de piloter !", [("depart", 3.0)], "Pilote", 0),
  ("Soleil, pluie, neige... et même la nuit : chaque course change tout.", [("pluie", 1.0), ("neige", 1.0), ("nuit", 1.0)], "La météo change", 0),
  ("Passe tes licences, gagne des courses, et remplis ton garage.", [("garage", .2)], "Ton garage", 0),
  ("Et si tu gagnes... à toi le podium !", [("podium", .8)], "Gagné !", 1),
- ("Trente voitures, dix-huit circuits, cent vingt courses, sans publicité et sans internet.", [("roue", .2), ("virage", 2.5)], "30 voitures", 0),
+ ("Trente voitures, dix-huit circuits, cent vingt courses, sans publicité et sans internet.", [("roue", .2), ("virage", .2)], "30 voitures", 0),
  ("Circuit des Cimes GT, sur Google Play.", [], None, 0),
  ("Alors... tu as freiné ?", [], None, 1)],
 "roulette-neon-3d": [
