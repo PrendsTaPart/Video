@@ -46,6 +46,7 @@ T2={
 "fiesta-des-tables-3d":("Pose ton téléphone au milieu de la table : mime, vote secret, duel éclair, lampion brûlant, et une couronne à gagner.","6 jeux et 800 cartes, de 2 à 12 joueurs, dès 13 ans, sans publicité et sans internet.","Un téléphone, et toute la table joue ! 🎉","FiestaDesTables JeuDeSoiree EntreAmis JeuAndroid"),
 "solitaire-royal-3d":("Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une table vivante, au pied de cinq royaumes.","1000 parties toutes gagnables, 200 cartes à collectionner et un défi par jour, sans publicité et sans internet.","Encore une partie… la dernière. Promis ! 👑","SolitaireRoyal Solitaire JeuDeCartes JeuAndroid"),
 "tour-infinie-3d":("Empile les blocs en rythme avec Cabriole : la tour grandit de la ville aux nuages, puis aux étoiles et jusqu'à l'espace.","200 habillages, 5 mondes et un défi par jour, sans publicité et sans internet.","Allez… encore un bloc. Juste un ! 🐐","TourInfinie Arcade JeuMobile JeuAndroid"),
+"fusion-neon-3d":("Glisse un bloc vers son pareil : ils fusionnent, attirent le suivant, et tout s'enchaîne. Avec Filo, rallume la ville, enseigne après enseigne.","500 niveaux et 10 quartiers, sans publicité et sans internet.","Un seul geste… et tout s'allume ! 💡","FusionNeon Puzzle JeuMobile JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
 def copier(a,b):

@@ -159,6 +159,11 @@ APPS2 = {
   sombre="#3b2154", accent="#ffc061", vif="#e8622c", mascotte=[C + "cabriole/cabriole-%s.png" % c for c in ("saut", "salut", "surprise", "joie", "vise", "parapluie")], decor=[],
   cadre=PLEIN, clips=seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 9.9, "02": 8.9, "03": 8.9, "04": 8.9, "05": 8.9, "06": 8.9, "07": 8.9, "08": 8.9, "09": 7.9, "10": 8.4}),
   cles="bloc espace Cabriole milieu parfait dépasse fine parfaits élan nuages soir étoiles monde parapluie habillages défi publicité internet Juste"),
+"fusion-neon-3d": dict(nom="Fusion Néon 3D", prix="2,99 €", paquet="com.braindcode.fusionneon3d", hook="Un geste. Tout s'allume !",
+  icone="docs/fiche-google-play/visuels/icone-512.png", police="jeu/polices/Nunito-800.ttf", musique="jeu/audio/musiques/jeu.ogg", fond="uni", fondcol="#17606b",
+  sombre="#0b2229", accent="#ffb347", vif="#ff6b35", mascotte=[C + "filo/filo-%s.png" % c for c in ("surprise", "salut", "montre", "reflechit", "joie", "dort")], decor=[],
+  cadre=PLEIN, clips=seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 10.9, "02": 8.9, "03": 9.9, "04": 9.9, "05": 9.9, "06": 9.9, "07": 9.9, "08": 9.9, "09": 7.9, "10": 10.9}),
+  cles="geste ville Filo Glisse fusionnent attire chaîne glace portails lourds quartier coincé Recule rallume enseigne niveaux publicité internet éteint lumière"),
 }
 
 PUBS2 = {
@@ -455,6 +460,16 @@ PUBS2 = {
  ("Deux cents habillages, un défi chaque jour, sans publicité et sans internet.", [("02", 3.0), ("07", 5.0), ("08", 4.0)], "200 habillages", 0),
  ("Tour Infinie, sur Google Play.", [], None, 0),
  ("Allez... encore un bloc. Juste un !", [], None, 1)],
+"fusion-neon-3d": [
+ ("Et si un seul geste... rallumait toute la ville ?", [("02", 5.2)], "Un seul geste", 0),
+ ("Voici Filo. Glisse un bloc vers son pareil, et ils fusionnent !", [("01", .4)], "1. Glisse", 0),
+ ("Le nouveau bloc attire le suivant, et encore un autre... réaction en chaîne !", [("02", 4.0)], "Combo ×5 !", 1),
+ ("De la glace, des portails, des blocs trop lourds : chaque quartier a son idée.", [("03", 3.6), ("04", 4.4), ("05", 5.2)], "10 quartiers", 0),
+ ("Tu es coincé ? Recule, et trouve le bon coup.", [("10", 2.0)], "On recule", 0),
+ ("Et la ville se rallume... enseigne après enseigne !", [("09", 4.2)], "Ça s'allume !", 1),
+ ("Cinq cents niveaux, sans publicité et sans internet.", [("07", 3.6), ("08", 1.0)], "500 niveaux", 0),
+ ("Fusion Néon, sur Google Play.", [], None, 0),
+ ("Et le dernier couché... éteint la lumière !", [], None, 1)],
 }
 PUBS2 = {k: dict(scenes=v, cible=46) for k, v in PUBS2.items()}
 if __name__ == "__main__":
