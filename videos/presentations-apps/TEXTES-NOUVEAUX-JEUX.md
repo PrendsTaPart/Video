@@ -1,4 +1,4 @@
-# Textes des 30 nouveaux jeux
+# Textes des 31 nouveaux jeux
 
 Pour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.
 
@@ -1919,5 +1919,69 @@ Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une tab
 ```text
 Texte à l'écran : Touche... elle s'envole !
 Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.solitaireroyal3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Tour Infinie 3D
+
+**TikTok, fil**
+
+```text
+Allez… encore un bloc. Juste un ! 🐐
+Empile les blocs en rythme avec Cabriole : la tour grandit de la ville aux nuages, puis aux étoiles et jusqu'à l'espace.
+Tour Infinie 3D, 2,99 €, sur Google Play.
+#TourInfinie #Arcade #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Allez… encore un bloc. Juste un ! 🐐
+Empile les blocs en rythme avec Cabriole : la tour grandit de la ville aux nuages, puis aux étoiles et jusqu'à l'espace.
+200 habillages, 5 mondes et un défi par jour, sans publicité et sans internet.
+Allez… encore un bloc. Juste un !
+2,99 €, sur Google Play. Lien dans la bio.
+#TourInfinie #Arcade #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Allez… encore un bloc. Juste un ! 🐐
+Empile les blocs en rythme avec Cabriole : la tour grandit de la ville aux nuages, puis aux étoiles et jusqu'à l'espace.
+200 habillages, 5 mondes et un défi par jour, sans publicité et sans internet.
+2,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.tourinfinie3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TourInfinie #Arcade
+```
+
+**YouTube, Short**
+
+```text
+Titre : Tour Infinie 3D · Ta tour. Jusqu'à l'espace ! #Shorts
+Description :
+Empile les blocs en rythme avec Cabriole : la tour grandit de la ville aux nuages, puis aux étoiles et jusqu'à l'espace.
+200 habillages, 5 mondes et un défi par jour, sans publicité et sans internet.
+2,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.tourinfinie3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TourInfinie #Arcade #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Tour Infinie 3D : le jeu en 45 secondes
+Description :
+Un bloc… puis un autre. Et ta tour monte jusqu'à l'espace !
+Empile les blocs en rythme avec Cabriole : la tour grandit de la ville aux nuages, puis aux étoiles et jusqu'à l'espace.
+200 habillages, 5 mondes et un défi par jour, sans publicité et sans internet.
+2,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.tourinfinie3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TourInfinie #Arcade #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Ta tour. Jusqu'à l'espace !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.tourinfinie3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
 Sondage : « Tu tentes ? » Oui / Évidemment
 ```
