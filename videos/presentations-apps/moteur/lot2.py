@@ -164,6 +164,11 @@ APPS2 = {
   sombre="#0b2229", accent="#ffb347", vif="#ff6b35", mascotte=[C + "filo/filo-%s.png" % c for c in ("surprise", "salut", "montre", "reflechit", "joie", "dort")], decor=[],
   cadre=PLEIN, clips=seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 10.9, "02": 8.9, "03": 9.9, "04": 9.9, "05": 9.9, "06": 9.9, "07": 9.9, "08": 9.9, "09": 7.9, "10": 10.9}),
   cles="geste ville Filo Glisse fusionnent attire chaîne glace portails lourds quartier coincé Recule rallume enseigne niveaux publicité internet éteint lumière"),
+"livreur-de-nuit-3d": dict(nom="Livreur de Nuit 3D", prix="9,99 €", paquet="com.braindcode.livreurdenuit3d", hook="La ville dort… sauf toi !",
+  icone="docs/fiche-google-play/visuels/icone-512.png", police="jeu/polices/Rubik.ttf", musique="jeu/audio/musiques/theme.ogg", fond="uni", fondcol="#43307d",
+  sombre="#1a1238", accent="#ffc65c", vif="#f0605a", mascotte=[C + "biscotte/biscotte-%s.png" % c for c in ("conduit", "salut", "profil", "virage", "joie", "salut")], decor=[],
+  cadre=PLEIN, clips=seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 8.9, "02": 7.9, "03": 6.9, "04": 7.9, "05": 8.9, "06": 7.9, "07": 8.9, "08": 7.9, "09": 7.9, "10": 8.9, "11": 6.9, "12": 5.9}),
+  cles="Minuit dort Biscotte raton laveur nuit pouce scooter néons penche douceur redresse pyjama joie Pluie neige canetons Soixante cinq quartiers publicité internet réveille voisins"),
 }
 
 PUBS2 = {
@@ -470,6 +475,16 @@ PUBS2 = {
  ("Cinq cents niveaux, sans publicité et sans internet.", [("07", 3.6), ("08", 1.0)], "500 niveaux", 0),
  ("Fusion Néon, sur Google Play.", [], None, 0),
  ("Et le dernier couché... éteint la lumière !", [], None, 1)],
+"livreur-de-nuit-3d": [
+ ("Minuit. La ville dort... sauf toi !", [("04", 4.2)], "Minuit", 0),
+ ("Voici Biscotte, le raton laveur qui livre toute la nuit.", [("12", 3.0)], None, 0),
+ ("Un seul pouce, et ton scooter file sous les néons.", [("01", .4), ("04", 4.4)], "Un pouce", 0),
+ ("Mais attention, le colis penche ! Roule en douceur, il se redresse.", [("02", 2.2)], "Ça penche !", 0),
+ ("Et à l'arrivée... un client en pyjama qui saute de joie !", [("03", 1.0)], "Livré !", 1),
+ ("Pluie, neige, canetons à raccompagner : aucune nuit ne se ressemble.", [("04", 1.0), ("08", 4.0), ("09", 1.0)], None, 0),
+ ("Soixante missions, cinq quartiers, sans publicité et sans internet.", [("10", 5.0), ("06", 3.0)], "60 missions", 0),
+ ("Livreur de Nuit, sur Google Play.", [], None, 0),
+ ("Et surtout... ne réveille pas les voisins !", [], None, 1)],
 }
 PUBS2 = {k: dict(scenes=v, cible=46) for k, v in PUBS2.items()}
 if __name__ == "__main__":

@@ -47,6 +47,7 @@ T2={
 "solitaire-royal-3d":("Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une table vivante, au pied de cinq royaumes.","1000 parties toutes gagnables, 200 cartes à collectionner et un défi par jour, sans publicité et sans internet.","Encore une partie… la dernière. Promis ! 👑","SolitaireRoyal Solitaire JeuDeCartes JeuAndroid"),
 "tour-infinie-3d":("Empile les blocs en rythme avec Cabriole : la tour grandit de la ville aux nuages, puis aux étoiles et jusqu'à l'espace.","200 habillages, 5 mondes et un défi par jour, sans publicité et sans internet.","Allez… encore un bloc. Juste un ! 🐐","TourInfinie Arcade JeuMobile JeuAndroid"),
 "fusion-neon-3d":("Glisse un bloc vers son pareil : ils fusionnent, attirent le suivant, et tout s'enchaîne. Avec Filo, rallume la ville, enseigne après enseigne.","500 niveaux et 10 quartiers, sans publicité et sans internet.","Un seul geste… et tout s'allume ! 💡","FusionNeon Puzzle JeuMobile JeuAndroid"),
+"livreur-de-nuit-3d":("Conduis le scooter de Biscotte, un raton laveur, et livre chaque colis bien droit à des clients en pyjama, sous les néons, la pluie et la neige.","60 missions et 5 quartiers, sans publicité et sans internet.","La ville dort… sauf toi ! 🛵","LivreurDeNuit Scooter JeuMobile JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
 def copier(a,b):
