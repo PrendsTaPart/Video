@@ -1,4 +1,4 @@
-# Textes des 18 nouveaux jeux
+# Textes des 30 nouveaux jeux
 
 Pour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.
 
@@ -1152,5 +1152,772 @@ Pose chaque bout au bon moment : le monde rétrécit, la Lune grandit, et Nilo l
 ```text
 Texte à l'écran : Combien de bouts jusqu'à la Lune ?
 Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.echelledelalune3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Croix des Nombres
+
+**TikTok, fil**
+
+```text
+5 + ? = 7. Facile… au début ! 🪵
+Des mots croisés de calculs : pose la bonne tuile de bois, et toute la ligne s'illumine.
+Croix des Nombres, 4,99 €, sur Google Play.
+#CroixDesNombres #JeuDeReflexion #CalculMental #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+5 + ? = 7. Facile… au début ! 🪵
+Des mots croisés de calculs : pose la bonne tuile de bois, et toute la ligne s'illumine.
+500 grilles dans quatre lieux, avec Toc le pic-vert menuisier. Sans chronomètre et sans publicité.
+Le seul jeu… où même le pic-vert se creuse la tête !
+4,99 €, sur Google Play. Lien dans la bio.
+#CroixDesNombres #JeuDeReflexion #CalculMental #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+5 + ? = 7. Facile… au début ! 🪵
+Des mots croisés de calculs : pose la bonne tuile de bois, et toute la ligne s'illumine.
+500 grilles dans quatre lieux, avec Toc le pic-vert menuisier. Sans chronomètre et sans publicité.
+4,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.croixdesnombres&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CroixDesNombres #JeuDeReflexion
+```
+
+**YouTube, Short**
+
+```text
+Titre : Croix des Nombres · C'est facile… au début ! #Shorts
+Description :
+Des mots croisés de calculs : pose la bonne tuile de bois, et toute la ligne s'illumine.
+500 grilles dans quatre lieux, avec Toc le pic-vert menuisier. Sans chronomètre et sans publicité.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.croixdesnombres&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CroixDesNombres #JeuDeReflexion #CalculMental
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Croix des Nombres : le jeu en 45 secondes
+Description :
+Cinq plus combien… égale sept ? Attention, c'est facile… au début !
+Des mots croisés de calculs : pose la bonne tuile de bois, et toute la ligne s'illumine.
+500 grilles dans quatre lieux, avec Toc le pic-vert menuisier. Sans chronomètre et sans publicité.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.croixdesnombres&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CroixDesNombres #JeuDeReflexion #CalculMental
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : C'est facile… au début !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.croixdesnombres&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Ascenseur Infini 3D
+
+**TikTok, fil**
+
+```text
+Il tombe, tombe, tombe… 🛗
+Glisse Pio à gauche et à droite : l'ascenseur descend, fait ding, puis remonte, toujours plus vite.
+Ascenseur Infini 3D, 3,99 €, sur Google Play.
+#AscenseurInfini #Arcade #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Il tombe, tombe, tombe… 🛗
+Glisse Pio à gauche et à droite : l'ascenseur descend, fait ding, puis remonte, toujours plus vite.
+200 trajets, 10 immeubles et un mode infini, sans publicité et sans internet.
+La prochaine fois… prends l'escalier !
+3,99 €, sur Google Play. Lien dans la bio.
+#AscenseurInfini #Arcade #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Il tombe, tombe, tombe… 🛗
+Glisse Pio à gauche et à droite : l'ascenseur descend, fait ding, puis remonte, toujours plus vite.
+200 trajets, 10 immeubles et un mode infini, sans publicité et sans internet.
+3,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.ascenseurinfini3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AscenseurInfini #Arcade
+```
+
+**YouTube, Short**
+
+```text
+Titre : Ascenseur Infini 3D · Il tombe, tombe, tombe… #Shorts
+Description :
+Glisse Pio à gauche et à droite : l'ascenseur descend, fait ding, puis remonte, toujours plus vite.
+200 trajets, 10 immeubles et un mode infini, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.ascenseurinfini3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AscenseurInfini #Arcade #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Ascenseur Infini 3D : le jeu en 45 secondes
+Description :
+Cet ascenseur tombe, tombe, tombe… et il ne s'arrête jamais !
+Glisse Pio à gauche et à droite : l'ascenseur descend, fait ding, puis remonte, toujours plus vite.
+200 trajets, 10 immeubles et un mode infini, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.ascenseurinfini3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AscenseurInfini #Arcade #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Il tombe, tombe, tombe…
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.ascenseurinfini3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Tours Jumelles Grue 3D
+
+**TikTok, fil**
+
+```text
+Deux tours, une grue, un seul doigt ! 🏗️
+Touche l'écran au bon moment : la grue de Grutine la chouette pose chaque étage, et les deux tours grandissent ensemble.
+Tours Jumelles Grue 3D, 3,99 €, sur Google Play.
+#ToursJumellesGrue #Arcade #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Deux tours, une grue, un seul doigt ! 🏗️
+Touche l'écran au bon moment : la grue de Grutine la chouette pose chaque étage, et les deux tours grandissent ensemble.
+200 chantiers et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.
+Le seul chantier… où la cheffe est vraiment perchée !
+3,99 €, sur Google Play. Lien dans la bio.
+#ToursJumellesGrue #Arcade #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Deux tours, une grue, un seul doigt ! 🏗️
+Touche l'écran au bon moment : la grue de Grutine la chouette pose chaque étage, et les deux tours grandissent ensemble.
+200 chantiers et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.
+3,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.toursjumellesgrue3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#ToursJumellesGrue #Arcade
+```
+
+**YouTube, Short**
+
+```text
+Titre : Tours Jumelles Grue 3D · Un doigt. Deux tours. Une grue. #Shorts
+Description :
+Touche l'écran au bon moment : la grue de Grutine la chouette pose chaque étage, et les deux tours grandissent ensemble.
+200 chantiers et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.toursjumellesgrue3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#ToursJumellesGrue #Arcade #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Tours Jumelles Grue 3D : le jeu en 45 secondes
+Description :
+Deux tours, une grue… et un seul doigt !
+Touche l'écran au bon moment : la grue de Grutine la chouette pose chaque étage, et les deux tours grandissent ensemble.
+200 chantiers et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.toursjumellesgrue3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#ToursJumellesGrue #Arcade #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Un doigt. Deux tours. Une grue.
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.toursjumellesgrue3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Horde Zombie 3D
+
+**TikTok, fil**
+
+```text
+Un zombie. Puis dix. Puis cent ! 🧟
+Guide Zaza et sa horde : saute, choisis la bonne porte, attrape les passants, et retourne même un bus !
+Horde Zombie 3D, 4,99 €, sur Google Play.
+#HordeZombie3D #Runner #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Un zombie. Puis dix. Puis cent ! 🧟
+Guide Zaza et sa horde : saute, choisis la bonne porte, attrape les passants, et retourne même un bus !
+320 niveaux dans 16 quartiers, un humour sans aucun sang, sans publicité et sans internet.
+Ici, les zombies ne mordent pas… ils recrutent !
+4,99 €, sur Google Play. Lien dans la bio.
+#HordeZombie3D #Runner #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Un zombie. Puis dix. Puis cent ! 🧟
+Guide Zaza et sa horde : saute, choisis la bonne porte, attrape les passants, et retourne même un bus !
+320 niveaux dans 16 quartiers, un humour sans aucun sang, sans publicité et sans internet.
+4,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.hordezombie3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#HordeZombie3D #Runner
+```
+
+**YouTube, Short**
+
+```text
+Titre : Horde Zombie 3D · Et c'est toi qui mènes la bande ! #Shorts
+Description :
+Guide Zaza et sa horde : saute, choisis la bonne porte, attrape les passants, et retourne même un bus !
+320 niveaux dans 16 quartiers, un humour sans aucun sang, sans publicité et sans internet.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.hordezombie3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#HordeZombie3D #Runner #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Horde Zombie 3D : le jeu en 45 secondes
+Description :
+Un zombie. Puis dix. Puis cent ! Et c'est toi… qui mènes la bande !
+Guide Zaza et sa horde : saute, choisis la bonne porte, attrape les passants, et retourne même un bus !
+320 niveaux dans 16 quartiers, un humour sans aucun sang, sans publicité et sans internet.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.hordezombie3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#HordeZombie3D #Runner #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Et c'est toi qui mènes la bande !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.hordezombie3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Atelier du Tapis Volant 3D
+
+**TikTok, fil**
+
+```text
+Tisse-le… il s'envole ! 🧵
+Touche la bobine de la bonne couleur : le fil tisse un rang, le motif apparaît, et ton tapis s'envole.
+Atelier du Tapis Volant 3D, 3,99 €, sur Google Play.
+#TapisVolant #JeuRelaxant #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Tisse-le… il s'envole ! 🧵
+Touche la bobine de la bonne couleur : le fil tisse un rang, le motif apparaît, et ton tapis s'envole.
+300 tapis et 10 ateliers, avec Bobine la chouette tisserande, sans publicité et sans internet.
+Attention au décollage… on n'a pas prévu de ceinture !
+3,99 €, sur Google Play. Lien dans la bio.
+#TapisVolant #JeuRelaxant #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Tisse-le… il s'envole ! 🧵
+Touche la bobine de la bonne couleur : le fil tisse un rang, le motif apparaît, et ton tapis s'envole.
+300 tapis et 10 ateliers, avec Bobine la chouette tisserande, sans publicité et sans internet.
+3,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.atelierdutapisvolant3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TapisVolant #JeuRelaxant
+```
+
+**YouTube, Short**
+
+```text
+Titre : Atelier du Tapis Volant 3D · Tisse-le, il s'envole ! #Shorts
+Description :
+Touche la bobine de la bonne couleur : le fil tisse un rang, le motif apparaît, et ton tapis s'envole.
+300 tapis et 10 ateliers, avec Bobine la chouette tisserande, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.atelierdutapisvolant3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TapisVolant #JeuRelaxant #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Atelier du Tapis Volant 3D : le jeu en 45 secondes
+Description :
+Ce tapis va s'envoler… mais d'abord, c'est à toi de le tisser !
+Touche la bobine de la bonne couleur : le fil tisse un rang, le motif apparaît, et ton tapis s'envole.
+300 tapis et 10 ateliers, avec Bobine la chouette tisserande, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.atelierdutapisvolant3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TapisVolant #JeuRelaxant #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Tisse-le, il s'envole !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.atelierdutapisvolant3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Boule de Chantier 3D
+
+**TikTok, fil**
+
+```text
+Baisse la tête ! 🦫
+Bibo le castor court sur le chantier : glisse sous l'énorme boule, esquive, saute, au tout dernier moment.
+Boule de Chantier 3D, 4,99 €, sur Google Play.
+#BouleDeChantier #Runner #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Baisse la tête ! 🦫
+Bibo le castor court sur le chantier : glisse sous l'énorme boule, esquive, saute, au tout dernier moment.
+200 niveaux et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.
+Et surtout… garde bien la tête baissée !
+4,99 €, sur Google Play. Lien dans la bio.
+#BouleDeChantier #Runner #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Baisse la tête ! 🦫
+Bibo le castor court sur le chantier : glisse sous l'énorme boule, esquive, saute, au tout dernier moment.
+200 niveaux et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.
+4,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.bouledechantier3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#BouleDeChantier #Runner
+```
+
+**YouTube, Short**
+
+```text
+Titre : Boule de Chantier 3D · Baisse la tête ! #Shorts
+Description :
+Bibo le castor court sur le chantier : glisse sous l'énorme boule, esquive, saute, au tout dernier moment.
+200 niveaux et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.bouledechantier3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#BouleDeChantier #Runner #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Boule de Chantier 3D : le jeu en 45 secondes
+Description :
+Une énorme boule de chantier… et elle arrive droit sur toi !
+Bibo le castor court sur le chantier : glisse sous l'énorme boule, esquive, saute, au tout dernier moment.
+200 niveaux et 10 quartiers, avec un mode infini et un mode zen, sans publicité et sans internet.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.bouledechantier3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#BouleDeChantier #Runner #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Baisse la tête !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.bouledechantier3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Duel des Siècles 3D
+
+**TikTok, fil**
+
+```text
+10 gorilles contre 100 Romains : qui gagne ? 🦍
+Dix gorilles contre cent Romains ? Choisis tes deux camps, vote, et regarde la bataille devenir un petit film.
+Duel des Siècles 3D, 6,99 €, sur Google Play.
+#DuelDesSiecles #QuiGagne #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+10 gorilles contre 100 Romains : qui gagne ? 🦍
+Dix gorilles contre cent Romains ? Choisis tes deux camps, vote, et regarde la bataille devenir un petit film.
+100 personnages, 12 décors et 120 niveaux, sans aucun sang, sans publicité et sans internet.
+Alors… tu es plutôt gorille, ou Romain ?
+6,99 €, sur Google Play. Lien dans la bio.
+#DuelDesSiecles #QuiGagne #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+10 gorilles contre 100 Romains : qui gagne ? 🦍
+Dix gorilles contre cent Romains ? Choisis tes deux camps, vote, et regarde la bataille devenir un petit film.
+100 personnages, 12 décors et 120 niveaux, sans aucun sang, sans publicité et sans internet.
+6,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.dueldessiecles3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#DuelDesSiecles #QuiGagne
+```
+
+**YouTube, Short**
+
+```text
+Titre : Duel des Siècles 3D · Qui gagne ? #Shorts
+Description :
+Dix gorilles contre cent Romains ? Choisis tes deux camps, vote, et regarde la bataille devenir un petit film.
+100 personnages, 12 décors et 120 niveaux, sans aucun sang, sans publicité et sans internet.
+6,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.dueldessiecles3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#DuelDesSiecles #QuiGagne #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Duel des Siècles 3D : le jeu en 45 secondes
+Description :
+Dix gorilles… contre cent Romains. À ton avis, qui gagne ?
+Dix gorilles contre cent Romains ? Choisis tes deux camps, vote, et regarde la bataille devenir un petit film.
+100 personnages, 12 décors et 120 niveaux, sans aucun sang, sans publicité et sans internet.
+6,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.dueldessiecles3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#DuelDesSiecles #QuiGagne #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Qui gagne ?
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.dueldessiecles3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Maître des Prompts Pro
+
+**TikTok, fil**
+
+```text
+Ton IA répond à côté ? 🤖
+Prompto t'apprend à parler aux IA, métier par métier : choisis les bonnes cartes, teste ton prompt et vois ce qui manque.
+Maître des Prompts Pro, 19,99 €, sur Google Play.
+#MaitreDesPrompts #Prompt #IA #Android
+```
+
+**Instagram, Reel**
+
+```text
+Ton IA répond à côté ? 🤖
+Prompto t'apprend à parler aux IA, métier par métier : choisis les bonnes cartes, teste ton prompt et vois ce qui manque.
+10 métiers, 150 exercices et 300 modèles à copier. Un seul achat, sans abonnement.
+Et maintenant… c'est ton IA qui va te demander conseil !
+19,99 €, sur Google Play. Lien dans la bio.
+#MaitreDesPrompts #Prompt #IA #Android
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Ton IA répond à côté ? 🤖
+Prompto t'apprend à parler aux IA, métier par métier : choisis les bonnes cartes, teste ton prompt et vois ce qui manque.
+10 métiers, 150 exercices et 300 modèles à copier. Un seul achat, sans abonnement.
+19,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.maitredespromptspro&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#MaitreDesPrompts #Prompt
+```
+
+**YouTube, Short**
+
+```text
+Titre : Maître des Prompts Pro · Ton IA répond à côté ? #Shorts
+Description :
+Prompto t'apprend à parler aux IA, métier par métier : choisis les bonnes cartes, teste ton prompt et vois ce qui manque.
+10 métiers, 150 exercices et 300 modèles à copier. Un seul achat, sans abonnement.
+19,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.maitredespromptspro&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#MaitreDesPrompts #Prompt #IA
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Maître des Prompts Pro : le jeu en 45 secondes
+Description :
+Ton IA répond à côté ? Le problème… c'est peut-être ta question !
+Prompto t'apprend à parler aux IA, métier par métier : choisis les bonnes cartes, teste ton prompt et vois ce qui manque.
+10 métiers, 150 exercices et 300 modèles à copier. Un seul achat, sans abonnement.
+19,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.maitredespromptspro&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#MaitreDesPrompts #Prompt #IA
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Ton IA répond à côté ?
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.maitredespromptspro&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Circuit des Cimes GT 3D
+
+**TikTok, fil**
+
+```text
+Virage à fond : tu freines, ou tu tentes ? 🏁
+Prends le volant d'une GT, des sommets jusqu'à la mer : passe tes licences, gagne des courses et remplis ton garage.
+Circuit des Cimes GT 3D, 9,99 €, sur Google Play.
+#CircuitDesCimes #JeuDeCourse #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Virage à fond : tu freines, ou tu tentes ? 🏁
+Prends le volant d'une GT, des sommets jusqu'à la mer : passe tes licences, gagne des courses et remplis ton garage.
+30 voitures, 18 circuits et 120 courses, avec pluie, neige et nuit, sans publicité et sans internet.
+Alors… tu as freiné ?
+9,99 €, sur Google Play. Lien dans la bio.
+#CircuitDesCimes #JeuDeCourse #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Virage à fond : tu freines, ou tu tentes ? 🏁
+Prends le volant d'une GT, des sommets jusqu'à la mer : passe tes licences, gagne des courses et remplis ton garage.
+30 voitures, 18 circuits et 120 courses, avec pluie, neige et nuit, sans publicité et sans internet.
+9,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.circuitdescimesgt3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CircuitDesCimes #JeuDeCourse
+```
+
+**YouTube, Short**
+
+```text
+Titre : Circuit des Cimes GT 3D · Tu freines, ou tu tentes ? #Shorts
+Description :
+Prends le volant d'une GT, des sommets jusqu'à la mer : passe tes licences, gagne des courses et remplis ton garage.
+30 voitures, 18 circuits et 120 courses, avec pluie, neige et nuit, sans publicité et sans internet.
+9,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.circuitdescimesgt3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CircuitDesCimes #JeuDeCourse #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Circuit des Cimes GT 3D : le jeu en 45 secondes
+Description :
+Virage à fond… tu freines, ou tu tentes ?
+Prends le volant d'une GT, des sommets jusqu'à la mer : passe tes licences, gagne des courses et remplis ton garage.
+30 voitures, 18 circuits et 120 courses, avec pluie, neige et nuit, sans publicité et sans internet.
+9,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.circuitdescimesgt3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CircuitDesCimes #JeuDeCourse #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Tu freines, ou tu tentes ?
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.circuitdescimesgt3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Roulette Néon 3D
+
+**TikTok, fil**
+
+```text
+Où va tomber la bille ?
+Une simulation de roulette européenne en 3D : trois salons, six leçons sur le hasard, des limites et des pauses.
+Jeu de simulation réservé aux plus de 18 ans : jetons fictifs, aucun argent réel, aucun gain. Aide : Joueurs Info Service, 09 74 75 13 13.
+Roulette Néon 3D, 4,99 €, sur Google Play.
+#RouletteNeon #Simulation #Hasard #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Où va tomber la bille ?
+Une simulation de roulette européenne en 3D : trois salons, six leçons sur le hasard, des limites et des pauses.
+Jeu de simulation réservé aux plus de 18 ans : jetons fictifs, aucun argent réel, aucun gain. Aide : Joueurs Info Service, 09 74 75 13 13.
+4,99 €, sur Google Play. Lien dans la bio.
+#RouletteNeon #Simulation #Hasard #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Où va tomber la bille ?
+Une simulation de roulette européenne en 3D : trois salons, six leçons sur le hasard, des limites et des pauses.
+Jeu de simulation réservé aux plus de 18 ans : jetons fictifs, aucun argent réel, aucun gain. Aide : Joueurs Info Service, 09 74 75 13 13.
+4,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.rouletteneon3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#RouletteNeon #Simulation
+```
+
+**YouTube, Short**
+
+```text
+Titre : Roulette Néon 3D · Où va tomber la bille ? #Shorts
+Description :
+Une simulation de roulette européenne en 3D : trois salons, six leçons sur le hasard, des limites et des pauses.
+Jeu de simulation réservé aux plus de 18 ans : jetons fictifs, aucun argent réel, aucun gain. Aide : Joueurs Info Service, 09 74 75 13 13.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.rouletteneon3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#RouletteNeon #Simulation #Hasard
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Roulette Néon 3D : une simulation, sans argent réel
+Description :
+Une simulation de roulette européenne en 3D : trois salons, six leçons sur le hasard, des limites et des pauses.
+Jeu de simulation réservé aux plus de 18 ans : jetons fictifs, aucun argent réel, aucun gain. Aide : Joueurs Info Service, 09 74 75 13 13.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.rouletteneon3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#RouletteNeon #Simulation #Hasard
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Où va tomber la bille ?
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.rouletteneon3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Mention : 18 ans et plus, jetons fictifs, aucun argent réel
+```
+
+## Fiesta des Tables 3D
+
+**TikTok, fil**
+
+```text
+Un téléphone, et toute la table joue ! 🎉
+Pose ton téléphone au milieu de la table : mime, vote secret, duel éclair, lampion brûlant, et une couronne à gagner.
+Fiesta des Tables 3D, 9,99 €, sur Google Play.
+#FiestaDesTables #JeuDeSoiree #EntreAmis #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Un téléphone, et toute la table joue ! 🎉
+Pose ton téléphone au milieu de la table : mime, vote secret, duel éclair, lampion brûlant, et une couronne à gagner.
+6 jeux et 800 cartes, de 2 à 12 joueurs, dès 13 ans, sans publicité et sans internet.
+Et celui qui n'a rien deviné… débarrasse la table !
+9,99 €, sur Google Play. Lien dans la bio.
+#FiestaDesTables #JeuDeSoiree #EntreAmis #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Un téléphone, et toute la table joue ! 🎉
+Pose ton téléphone au milieu de la table : mime, vote secret, duel éclair, lampion brûlant, et une couronne à gagner.
+6 jeux et 800 cartes, de 2 à 12 joueurs, dès 13 ans, sans publicité et sans internet.
+9,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.fiestadestables3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#FiestaDesTables #JeuDeSoiree
+```
+
+**YouTube, Short**
+
+```text
+Titre : Fiesta des Tables 3D · Un téléphone. Toute la table. #Shorts
+Description :
+Pose ton téléphone au milieu de la table : mime, vote secret, duel éclair, lampion brûlant, et une couronne à gagner.
+6 jeux et 800 cartes, de 2 à 12 joueurs, dès 13 ans, sans publicité et sans internet.
+9,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.fiestadestables3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#FiestaDesTables #JeuDeSoiree #EntreAmis
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Fiesta des Tables 3D : le jeu en 45 secondes
+Description :
+Pose ton téléphone au milieu de la table… et la fiesta commence !
+Pose ton téléphone au milieu de la table : mime, vote secret, duel éclair, lampion brûlant, et une couronne à gagner.
+6 jeux et 800 cartes, de 2 à 12 joueurs, dès 13 ans, sans publicité et sans internet.
+9,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.fiestadestables3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#FiestaDesTables #JeuDeSoiree #EntreAmis
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Un téléphone. Toute la table.
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.fiestadestables3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Solitaire Royal 3D
+
+**TikTok, fil**
+
+```text
+Encore une partie… la dernière. Promis ! 👑
+Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une table vivante, au pied de cinq royaumes.
+Solitaire Royal 3D, 3,99 €, sur Google Play.
+#SolitaireRoyal #Solitaire #JeuDeCartes #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Encore une partie… la dernière. Promis ! 👑
+Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une table vivante, au pied de cinq royaumes.
+1000 parties toutes gagnables, 200 cartes à collectionner et un défi par jour, sans publicité et sans internet.
+Encore une partie… la dernière. Promis !
+3,99 €, sur Google Play. Lien dans la bio.
+#SolitaireRoyal #Solitaire #JeuDeCartes #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Encore une partie… la dernière. Promis ! 👑
+Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une table vivante, au pied de cinq royaumes.
+1000 parties toutes gagnables, 200 cartes à collectionner et un défi par jour, sans publicité et sans internet.
+3,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.solitaireroyal3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#SolitaireRoyal #Solitaire
+```
+
+**YouTube, Short**
+
+```text
+Titre : Solitaire Royal 3D · Touche... elle s'envole ! #Shorts
+Description :
+Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une table vivante, au pied de cinq royaumes.
+1000 parties toutes gagnables, 200 cartes à collectionner et un défi par jour, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.solitaireroyal3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#SolitaireRoyal #Solitaire #JeuDeCartes
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Solitaire Royal 3D : le jeu en 45 secondes
+Description :
+Touche une carte… elle s'envole toute seule !
+Touche une carte, elle s'envole et trouve sa place : cinq solitaires sur une table vivante, au pied de cinq royaumes.
+1000 parties toutes gagnables, 200 cartes à collectionner et un défi par jour, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.solitaireroyal3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#SolitaireRoyal #Solitaire #JeuDeCartes
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Touche... elle s'envole !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.solitaireroyal3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
 Sondage : « Tu tentes ? » Oui / Évidemment
 ```
