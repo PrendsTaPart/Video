@@ -78,7 +78,7 @@ def ecrire_textes():
 ecrire_textes()
 def ligne(s):
     a=journal.APPS[s]; r="App-flutter-renardo" if s=="riko" else s
-    return f"| {a['nom']}{' **(18+)**' if s in A18 else ''} | {a['prix']} | [fiche](https://play.google.com/store/apps/details?id={a['paquet']}) | [pub]({J(s,'pub-tiktok-1080x1920.mp4')}) | [YouTube]({J(s,'presentation-youtube-1920x1080.mp4')}) | [verticale]({J(s,'presentation-verticale-1080x1920.mp4')}) | [textes]({'https://github.com/braindcode1/'+r+'/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md'}) · [PR]({prs[s]}) |"
+    return f"| {a['nom']}{' **(18+)**' if s in A18 else ''} | {a['prix']} | [fiche](https://play.google.com/store/apps/details?id={a['paquet']}) | [pub]({J(s,'pub-tiktok-1080x1920.mp4')}) | [YouTube]({J(s,'presentation-youtube-1920x1080.mp4')}) | [verticale]({J(s,'presentation-verticale-1080x1920.mp4')}) | [textes]({'https://github.com/braindcode1/'+r+'/blob/'+('claude/renardeau-payant' if s=='ecole-de-riko' else 'claude/festive-bardeen-xxwl0r' if s=='phare-des-brumes' else 'main')+'/communication/PRESENTATION-TEXTES.md'}) · [PR]({prs[s]}) |"
 C=f"{R}{CT}/videos/presentations-apps/collection/"
 noms={s:journal.APPS[s]["nom"] for s in journal.ORDRE}
 cal=[]; k=0
@@ -96,6 +96,11 @@ open("../PROMPT-MUSE.md","w").write(f"""# Prompt Muse : publier les vidéos Brai
 ---
 
 Tu es Muse. Tu publies mes vidéos Braindcode sur TikTok, Instagram, Facebook et YouTube. Les vidéos existent déjà et leurs liens directs sont ci-dessous : ne crée, ne remonte et ne remplace aucune image, voix ou musique. Réponds-moi en français, court.
+
+## Informations complètes de chaque jeu
+
+- Fiches Google Play (titre, textes court et long, catégorie, âge, prix, images, vidéos, page du jeu) : https://raw.githubusercontent.com/PrendsTaPart/Video/refs/heads/claude/upbeat-feynman-tr6usw/store/fiches-google-play.json
+- Publications réseau par réseau : https://raw.githubusercontent.com/PrendsTaPart/Video/refs/heads/claude/upbeat-feynman-tr6usw/store/catalogue.json
 
 ## 1. Ce qui est prêt maintenant
 
