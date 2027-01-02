@@ -1,4 +1,4 @@
-# Textes des 33 nouveaux jeux
+# Textes des 38 nouveaux jeux
 
 Pour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.
 
@@ -2111,5 +2111,325 @@ Conduis le scooter de Biscotte, un raton laveur, et livre chaque colis bien droi
 ```text
 Texte à l'écran : La ville dort… sauf toi !
 Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.livreurdenuit3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Aiguilleur des Rêves 3D
+
+**TikTok, fil**
+
+```text
+Vite, la flèche… le rêve est en route ! 🚂
+Guide des trains pleins de rêves avec Pompon, le chef de gare : touche la flèche, le train change de voie et rejoint la gare de son dessin.
+Aiguilleur des Rêves 3D, 3,99 €, sur Google Play.
+#AiguilleurDesReves #Train #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Vite, la flèche… le rêve est en route ! 🚂
+Guide des trains pleins de rêves avec Pompon, le chef de gare : touche la flèche, le train change de voie et rejoint la gare de son dessin.
+200 niveaux et 10 mondes, sans publicité et sans internet.
+Bonne nuit… et attention au départ !
+3,99 €, sur Google Play. Lien dans la bio.
+#AiguilleurDesReves #Train #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Vite, la flèche… le rêve est en route ! 🚂
+Guide des trains pleins de rêves avec Pompon, le chef de gare : touche la flèche, le train change de voie et rejoint la gare de son dessin.
+200 niveaux et 10 mondes, sans publicité et sans internet.
+3,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.aiguilleurdesreves3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AiguilleurDesReves #Train
+```
+
+**YouTube, Short**
+
+```text
+Titre : Aiguilleur des Rêves 3D · Vite, la flèche ! #Shorts
+Description :
+Guide des trains pleins de rêves avec Pompon, le chef de gare : touche la flèche, le train change de voie et rejoint la gare de son dessin.
+200 niveaux et 10 mondes, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.aiguilleurdesreves3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AiguilleurDesReves #Train #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Aiguilleur des Rêves 3D : le jeu en 45 secondes
+Description :
+Vite, la flèche ! Ce train fonce vers la mauvaise gare !
+Guide des trains pleins de rêves avec Pompon, le chef de gare : touche la flèche, le train change de voie et rejoint la gare de son dessin.
+200 niveaux et 10 mondes, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.aiguilleurdesreves3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AiguilleurDesReves #Train #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Vite, la flèche !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.aiguilleurdesreves3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Orbites en Folie 3D
+
+**TikTok, fil**
+
+```text
+Tire, vise… lâche ! 🪐
+Lance Toupie, une petite sonde factrice : la gravité des planètes courbe son vol jusqu'à la boîte aux lettres. Bulles, portails et trou noir gourmand en chemin.
+Orbites en Folie 3D, 3,99 €, sur Google Play.
+#OrbitesEnFolie #Espace #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Tire, vise… lâche ! 🪐
+Lance Toupie, une petite sonde factrice : la gravité des planètes courbe son vol jusqu'à la boîte aux lettres. Bulles, portails et trou noir gourmand en chemin.
+200 niveaux et 10 mondes, sans publicité et sans internet.
+Le courrier est en retard ? C'est la faute du trou noir !
+3,99 €, sur Google Play. Lien dans la bio.
+#OrbitesEnFolie #Espace #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Tire, vise… lâche ! 🪐
+Lance Toupie, une petite sonde factrice : la gravité des planètes courbe son vol jusqu'à la boîte aux lettres. Bulles, portails et trou noir gourmand en chemin.
+200 niveaux et 10 mondes, sans publicité et sans internet.
+3,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.orbitesenfolie3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#OrbitesEnFolie #Espace
+```
+
+**YouTube, Short**
+
+```text
+Titre : Orbites en Folie 3D · Tire, vise… lâche ! #Shorts
+Description :
+Lance Toupie, une petite sonde factrice : la gravité des planètes courbe son vol jusqu'à la boîte aux lettres. Bulles, portails et trou noir gourmand en chemin.
+200 niveaux et 10 mondes, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.orbitesenfolie3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#OrbitesEnFolie #Espace #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Orbites en Folie 3D : le jeu en 45 secondes
+Description :
+Tu vises à côté ? Oups… et tu recommences !
+Lance Toupie, une petite sonde factrice : la gravité des planètes courbe son vol jusqu'à la boîte aux lettres. Bulles, portails et trou noir gourmand en chemin.
+200 niveaux et 10 mondes, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.orbitesenfolie3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#OrbitesEnFolie #Espace #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Tire, vise… lâche !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.orbitesenfolie3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Ponts des Vallées 3D
+
+**TikTok, fil**
+
+```text
+Ça passe… ou plouf ? 🌉
+Pose tes poutres, lance le train et regarde les couleurs : vert, ça tient ; rouge, ça force. Et si ça craque, on répare.
+Ponts des Vallées 3D, 4,99 €, sur Google Play.
+#PontsDesVallees #Construction #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Ça passe… ou plouf ? 🌉
+Pose tes poutres, lance le train et regarde les couleurs : vert, ça tient ; rouge, ça force. Et si ça craque, on répare.
+200 ponts et 10 mondes, sans publicité et sans internet.
+Et si ça craque… dis que c'était un plongeoir !
+4,99 €, sur Google Play. Lien dans la bio.
+#PontsDesVallees #Construction #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Ça passe… ou plouf ? 🌉
+Pose tes poutres, lance le train et regarde les couleurs : vert, ça tient ; rouge, ça force. Et si ça craque, on répare.
+200 ponts et 10 mondes, sans publicité et sans internet.
+4,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.pontsdesvallees3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#PontsDesVallees #Construction
+```
+
+**YouTube, Short**
+
+```text
+Titre : Ponts des Vallées 3D · Ça passe… ou plouf ? #Shorts
+Description :
+Pose tes poutres, lance le train et regarde les couleurs : vert, ça tient ; rouge, ça force. Et si ça craque, on répare.
+200 ponts et 10 mondes, sans publicité et sans internet.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.pontsdesvallees3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#PontsDesVallees #Construction #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Ponts des Vallées 3D : le jeu en 45 secondes
+Description :
+Ça passe… ça passe… plouf !
+Pose tes poutres, lance le train et regarde les couleurs : vert, ça tient ; rouge, ça force. Et si ça craque, on répare.
+200 ponts et 10 mondes, sans publicité et sans internet.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.pontsdesvallees3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#PontsDesVallees #Construction #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Ça passe… ou plouf ?
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.pontsdesvallees3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Régate Vents Contraires 3D
+
+**TikTok, fil**
+
+```text
+Le vent est contre toi ? Fonce en zigzag ! ⛵
+Tourne la barre, règle la voile et remonte le vent en zigzag avec Ploc, entre les bouées et devant les autres voiliers.
+Régate Vents Contraires 3D, 4,99 €, sur Google Play.
+#RegateVentsContraires #Voile #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Le vent est contre toi ? Fonce en zigzag ! ⛵
+Tourne la barre, règle la voile et remonte le vent en zigzag avec Ploc, entre les bouées et devant les autres voiliers.
+200 courses et 10 mers, sans publicité et sans internet.
+Le vent contraire ? C'est juste le vent qui veut jouer !
+4,99 €, sur Google Play. Lien dans la bio.
+#RegateVentsContraires #Voile #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Le vent est contre toi ? Fonce en zigzag ! ⛵
+Tourne la barre, règle la voile et remonte le vent en zigzag avec Ploc, entre les bouées et devant les autres voiliers.
+200 courses et 10 mers, sans publicité et sans internet.
+4,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.regateventscontraires3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#RegateVentsContraires #Voile
+```
+
+**YouTube, Short**
+
+```text
+Titre : Régate Vents Contraires 3D · Le vent est contre toi ! #Shorts
+Description :
+Tourne la barre, règle la voile et remonte le vent en zigzag avec Ploc, entre les bouées et devant les autres voiliers.
+200 courses et 10 mers, sans publicité et sans internet.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.regateventscontraires3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#RegateVentsContraires #Voile #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Régate Vents Contraires 3D : le jeu en 45 secondes
+Description :
+Le vent est contre toi ? Alors… fonce en zigzag !
+Tourne la barre, règle la voile et remonte le vent en zigzag avec Ploc, entre les bouées et devant les autres voiliers.
+200 courses et 10 mers, sans publicité et sans internet.
+4,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.regateventscontraires3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#RegateVentsContraires #Voile #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Le vent est contre toi !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.regateventscontraires3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+Sondage : « Tu tentes ? » Oui / Évidemment
+```
+
+## Théâtre des Ombres 3D
+
+**TikTok, fil**
+
+```text
+Ça ne ressemble à rien ? Tourne ! 🎭
+Tourne, glisse et penche l'objet devant la lampe de Lucio, la luciole : l'ombre bouge pour de vrai, puis l'image cachée prend ses couleurs.
+Théâtre des Ombres 3D, 3,99 €, sur Google Play.
+#TheatreDesOmbres #CasseTete #JeuMobile #JeuAndroid
+```
+
+**Instagram, Reel**
+
+```text
+Ça ne ressemble à rien ? Tourne ! 🎭
+Tourne, glisse et penche l'objet devant la lampe de Lucio, la luciole : l'ombre bouge pour de vrai, puis l'image cachée prend ses couleurs.
+200 tableaux et 10 spectacles, sans chrono, sans publicité et sans internet.
+Et ce soir, regarde bien ton mur… on ne sait jamais !
+3,99 €, sur Google Play. Lien dans la bio.
+#TheatreDesOmbres #CasseTete #JeuMobile #JeuAndroid
+```
+
+**Facebook, Reel ou fil**
+
+```text
+Ça ne ressemble à rien ? Tourne ! 🎭
+Tourne, glisse et penche l'objet devant la lampe de Lucio, la luciole : l'ombre bouge pour de vrai, puis l'image cachée prend ses couleurs.
+200 tableaux et 10 spectacles, sans chrono, sans publicité et sans internet.
+3,99 €, sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.theatredesombres3d&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TheatreDesOmbres #CasseTete
+```
+
+**YouTube, Short**
+
+```text
+Titre : Théâtre des Ombres 3D · Ça ne ressemble à rien ? Tourne ! #Shorts
+Description :
+Tourne, glisse et penche l'objet devant la lampe de Lucio, la luciole : l'ombre bouge pour de vrai, puis l'image cachée prend ses couleurs.
+200 tableaux et 10 spectacles, sans chrono, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.theatredesombres3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TheatreDesOmbres #CasseTete #JeuMobile
+```
+
+**YouTube, vidéo horizontale**
+
+```text
+Titre : Théâtre des Ombres 3D : le jeu en 45 secondes
+Description :
+Ça ne ressemble à rien ? Attends… tourne !
+Tourne, glisse et penche l'objet devant la lampe de Lucio, la luciole : l'ombre bouge pour de vrai, puis l'image cachée prend ses couleurs.
+200 tableaux et 10 spectacles, sans chrono, sans publicité et sans internet.
+3,99 €, sur Google Play. https://play.google.com/store/apps/details?id=com.braindcode.theatredesombres3d&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#TheatreDesOmbres #CasseTete #JeuMobile
+```
+
+**Story (TikTok, Instagram, Facebook)**
+
+```text
+Texte à l'écran : Ça ne ressemble à rien ? Tourne !
+Autocollant lien : « Voir le jeu » → https://play.google.com/store/apps/details?id=com.braindcode.theatredesombres3d&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
 Sondage : « Tu tentes ? » Oui / Évidemment
 ```

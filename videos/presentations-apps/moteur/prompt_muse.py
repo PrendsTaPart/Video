@@ -1,7 +1,7 @@
 """Écrit ../PROMPT-MUSE.md : python3 prompt_muse.py <commit-jeux> <commit-tutos> <commit-lot2>
-Écrit aussi ../TEXTES-NOUVEAUX-JEUX.md (textes des 33 jeux du lot 2, lisibles par Muse sans accès aux dépôts privés).
+Écrit aussi ../TEXTES-NOUVEAUX-JEUX.md (textes des jeux du lot 2, lisibles par Muse sans accès aux dépôts privés).
 Relit l'état des fiches Google Play et recopie les textes des dépôts (gh api)."""
-import sys,json,subprocess,re,journal
+import os,sys,json,subprocess,re,journal
 CJ,CT,C2=sys.argv[1:4]; R="https://raw.githubusercontent.com/PrendsTaPart/Video/"
 J=lambda s,f:f"{R}{CJ}/journal-assets/jeux/{'ecole-de-riko' if s=='riko' else s}/{f}"
 T=lambda f:f"{R}{CT}/videos/tutos-jeux-3d/{f}"
@@ -62,6 +62,7 @@ Titre YouTube : {ti}
 
 {bloc(f"{ti}{chr(10)}{tx}{chr(10)}Commente {m}, et je t'envoie {c}.{chr(10)}#Claude #JeuVideo #3D #CreationDeJeux")}"""
 import paquet2; from lot2 import APPS2
+APPS2={s:a for s,a in APPS2.items() if os.path.exists(f'/home/user/Video/journal-assets/jeux/{s}/youtube-1920x1080.mp4')}  # seulement les jeux montés
 N=lambda s,f:f"{R}{C2}/journal-assets/jeux/{s}/{f}"
 TX=f"{R}claude/upbeat-feynman-tr6usw/videos/presentations-apps/TEXTES-NOUVEAUX-JEUX.md"
 pub2={s:paquet2.est_public(APPS2[s]) for s in APPS2}; pr2=[s for s in APPS2 if pub2[s]]
@@ -69,7 +70,7 @@ def ligne2(s):
     A=APPS2[s]; p=paquet2.paq(A)
     return f"| {A['nom']}{' **(18+)**' if A.get('adulte') else ''} | {A['prix'] or 'à décider'} | {f'[fiche](https://play.google.com/store/apps/details?id={p})' if p else 'à créer'} | [fil]({N(s,'pub-tiktok-1080x1920.mp4')}) | [Story]({N(s,'story-1080x1920.mp4')}) | [YouTube]({N(s,'youtube-1920x1080.mp4')}) | [couverture]({N(s,'couverture-tiktok-1080x1920.jpg')}) | [miniature]({N(s,'miniature-youtube-1280x720.jpg')}) |"
 def ecrire_textes():
-    d="# Textes des 33 nouveaux jeux\n\nPour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.\n"
+    d=f"# Textes des {len(APPS2)} nouveaux jeux\n\nPour chaque jeu : un texte par réseau et par format. Rien n'est publié sans le oui écrit de Mika, et jamais avant que la fiche Google Play soit en ligne au prix indiqué.\n"
     for s in APPS2:
         d+=f"\n## {APPS2[s]['nom']}\n"+(f"\n{paquet2.ENV[s]}\n" if s in paquet2.ENV else "")
         for k,v in paquet2.textes(s).items(): d+=f"\n**{k}**\n\n{bloc(v)}\n"
@@ -164,7 +165,7 @@ Avant Pronoclip et Album Mondial, demande-moi de confirmer les droits : on y voi
 - Couvertures : {C}couverture-verticale-1080x1920.jpg et {C}miniature-youtube-1280x720.jpg
 - Textes : {C}TEXTES.md
 
-## 7. Les 33 nouveaux jeux : fil, Story et YouTube
+## 7. Les {len(APPS2)} nouveaux jeux : fil, Story et YouTube
 
 Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écrit. Contrôle les fiches chaque matin et préviens-moi dès qu'une s'ouvre.
 

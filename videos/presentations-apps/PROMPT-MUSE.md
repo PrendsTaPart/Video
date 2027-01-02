@@ -8,10 +8,10 @@ Tu es Muse. Tu publies mes vidéos Braindcode sur TikTok, Instagram, Facebook et
 
 ## 1. Ce qui est prêt maintenant
 
-- **3 jeux** dont la fiche Google Play est en ligne : L'école de Riko, Végéfruité, Suspens & Légumes. Trois vidéos par jeu, section 4.
+- **12 jeux** dont la fiche Google Play est en ligne : L'école de Riko, Végéfruité, Suspens & Légumes, Végéfruité Monde, Cube Jardin, Course des Toits, Pelotes & Tricots, Café des Marées, Nuit de la Chauve-Souris, Album Mondial, Clavier Magique, Pronoclip. Trois vidéos par jeu, section 4.
 - **7 tutos 3D**, qui ne dépendent d'aucune fiche Google Play, section 5.
-- **14 autres jeux** : vidéos prêtes, mais à garder tant que leur fiche n'est pas en ligne, section 6.
-- **33 nouveaux jeux** : quatre formats par jeu (fil, Story, YouTube horizontale, couvertures), section 7. 0 fiche en ligne au contrôle.
+- **5 autres jeux** : vidéos prêtes, mais à garder tant que leur fiche n'est pas en ligne, section 6.
+- **38 nouveaux jeux** : quatre formats par jeu (fil, Story, YouTube horizontale, couvertures), section 7. 0 fiche en ligne au contrôle.
 
 Télécharge chaque fichier avec son lien direct. Aucun accès GitHub n'est nécessaire pour les sections 4, 5 et 7. Si un lien ne marche pas, dis-moi lequel et passe au suivant.
 
@@ -27,8 +27,17 @@ Jour 1 = le jour où je te dis oui.
 | 4 | tuto CHEF ; présentation verticale de L'école de Riko |
 | 5 | pub et vidéo YouTube de Suspens & Légumes ; tuto ÉQUIPE |
 | 6 | tuto MONDE ; présentation verticale de Végéfruité |
-| 7 | tuto LIBRE |
+| 7 | pub et vidéo YouTube de Végéfruité Monde ; tuto LIBRE |
 | 8 | présentation verticale de Suspens & Légumes |
+| 10 | présentation verticale de Végéfruité Monde |
+| 12 | présentation verticale de Cube Jardin |
+| 14 | présentation verticale de Course des Toits |
+| 16 | présentation verticale de Pelotes & Tricots |
+| 18 | présentation verticale de Café des Marées |
+| 20 | présentation verticale de Nuit de la Chauve-Souris |
+| 22 | présentation verticale de Album Mondial |
+| 24 | présentation verticale de Clavier Magique |
+| 26 | présentation verticale de Pronoclip |
 
 Chaque tuto va sur TikTok, Reel Instagram, Reel Facebook et Short YouTube, avec le même texte.
 
@@ -325,6 +334,816 @@ https://play.google.com/store/apps/details?id=com.braindcode.suspenslegumes&refe
 #SuspensEtLegumes #MiniSerie
 ```
 
+### Jeu 4 : Végéfruité Monde, 4,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+C'est une fraise. Lui, c'est un géant qui lance des patates. Et devine qui va gagner ?
+Enfin des légumes... dont tout le monde va redemander !
+Végéfruité Monde, 4,99 € sur Google Play.
+#VegefruiteMonde #JeuMobile #JeuDePlateforme #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+C'est une fraise. Lui, c'est un géant qui lance des patates. Et devine qui va gagner ?
+Explore un grand potager en 3D : saute, cours, deviens géant et saute sur le Baron Doryphore.
+Enfin des légumes... dont tout le monde va redemander !
+Six héros à débloquer, sans publicité, même sans internet.
+4,99 €, disponible sur Google Play. Lien dans la bio.
+#VegefruiteMonde #JeuMobile #JeuDePlateforme #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+C'est une fraise. Lui, c'est un géant qui lance des patates. Et devine qui va gagner ?
+Explore un grand potager en 3D : saute, cours, deviens géant et saute sur le Baron Doryphore.
+Six héros à débloquer, sans publicité, même sans internet.
+Enfin des légumes... dont tout le monde va redemander !
+4,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#VegefruiteMonde #JeuMobile
+```
+
+YouTube, Short :
+```text
+Titre : Végéfruité Monde : comment on joue
+Description :
+C'est une fraise. Lui, c'est un géant qui lance des patates. Et devine qui va gagner ?
+Explore un grand potager en 3D : saute, cours, deviens géant et saute sur le Baron Doryphore.
+Six héros à débloquer, sans publicité, même sans internet.
+Prix : 4,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#VegefruiteMonde #JeuMobile #JeuDePlateforme
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Végéfruité Monde · Une fraise. Une mission. Sauver les graines !
+Description :
+Explore un grand potager en 3D : saute, cours, deviens géant et saute sur le Baron Doryphore.
+Six héros à débloquer, sans publicité, même sans internet.
+Prix : 4,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#VegefruiteMonde #JeuMobile #JeuDePlateforme
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Une fraise, une mission : sauver les graines ! 🍓 Végéfruité Monde, 4,99 € sur Google Play.
+#VegefruiteMonde #JeuMobile #JeuDePlateforme #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Une fraise, une mission : sauver les graines ! 🍓
+Végéfruité Monde : explore un grand potager en 3D : saute, cours, deviens géant et saute sur le Baron Doryphore.
+Six héros à débloquer, sans publicité, même sans internet.
+4,99 €, disponible sur Google Play. Lien dans la bio.
+#VegefruiteMonde #JeuMobile #JeuDePlateforme #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Une fraise, une mission : sauver les graines ! 🍓
+Explore un grand potager en 3D : saute, cours, deviens géant et saute sur le Baron Doryphore.
+Six héros à débloquer, sans publicité, même sans internet.
+4,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#VegefruiteMonde #JeuMobile
+```
+
+### Jeu 5 : Cube Jardin, 2,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=com.braindcode.cubejardin
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+Presque plus de place. Cette grille est perdue... sauf si tu fais ça !
+Après ça, tu ne regarderas plus jamais... une tomate de la même façon !
+Cube Jardin, 2,99 € sur Google Play.
+#CubeJardin #Puzzle #JeuMobile #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Presque plus de place. Cette grille est perdue... sauf si tu fais ça !
+Pose tes semis, remplis un rang et compose un bouquet. Plus de place ? Fais tomber la pluie.
+Après ça, tu ne regarderas plus jamais... une tomate de la même façon !
+200 niveaux, sans chrono, même sans internet.
+2,99 €, disponible sur Google Play. Lien dans la bio.
+#CubeJardin #Puzzle #JeuMobile #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Presque plus de place. Cette grille est perdue... sauf si tu fais ça !
+Pose tes semis, remplis un rang et compose un bouquet. Plus de place ? Fais tomber la pluie.
+200 niveaux, sans chrono, même sans internet.
+Après ça, tu ne regarderas plus jamais... une tomate de la même façon !
+2,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.cubejardin&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CubeJardin #Puzzle
+```
+
+YouTube, Short :
+```text
+Titre : Cube Jardin : comment on joue
+Description :
+Presque plus de place. Cette grille est perdue... sauf si tu fais ça !
+Pose tes semis, remplis un rang et compose un bouquet. Plus de place ? Fais tomber la pluie.
+200 niveaux, sans chrono, même sans internet.
+Prix : 2,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.cubejardin&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CubeJardin #Puzzle #JeuMobile
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Cube Jardin · Un rang plein… et tout fleurit !
+Description :
+Pose tes semis, remplis un rang et compose un bouquet. Plus de place ? Fais tomber la pluie.
+200 niveaux, sans chrono, même sans internet.
+Prix : 2,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.cubejardin&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CubeJardin #Puzzle #JeuMobile
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Un rang plein… et tout fleurit ! 🌸 Cube Jardin, 2,99 € sur Google Play.
+#CubeJardin #Puzzle #JeuMobile #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Un rang plein… et tout fleurit ! 🌸
+Cube Jardin : pose tes semis, remplis un rang et compose un bouquet. Plus de place ? Fais tomber la pluie.
+200 niveaux, sans chrono, même sans internet.
+2,99 €, disponible sur Google Play. Lien dans la bio.
+#CubeJardin #Puzzle #JeuMobile #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Un rang plein… et tout fleurit ! 🌸
+Pose tes semis, remplis un rang et compose un bouquet. Plus de place ? Fais tomber la pluie.
+200 niveaux, sans chrono, même sans internet.
+2,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.cubejardin&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CubeJardin #Puzzle
+```
+
+### Jeu 6 : Course des Toits, 5,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+Une pigeonne géante te poursuit. Et elle ne veut qu'une chose : tes croissants !
+Allez, cours ! Et surtout... garde un croissant pour toi !
+Course des Toits, 5,99 € sur Google Play.
+#CourseDesToits #Runner #JeuMobile #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Une pigeonne géante te poursuit. Et elle ne veut qu'une chose : tes croissants !
+Change de voie, saute, roule, file en tyrolienne et traverse quatre quartiers.
+Allez, cours ! Et surtout... garde un croissant pour toi !
+Six livreurs à débloquer, sans compte et hors ligne.
+5,99 €, disponible sur Google Play. Lien dans la bio.
+#CourseDesToits #Runner #JeuMobile #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Une pigeonne géante te poursuit. Et elle ne veut qu'une chose : tes croissants !
+Change de voie, saute, roule, file en tyrolienne et traverse quatre quartiers.
+Six livreurs à débloquer, sans compte et hors ligne.
+Allez, cours ! Et surtout... garde un croissant pour toi !
+5,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CourseDesToits #Runner
+```
+
+YouTube, Short :
+```text
+Titre : Course des Toits : comment on joue
+Description :
+Une pigeonne géante te poursuit. Et elle ne veut qu'une chose : tes croissants !
+Change de voie, saute, roule, file en tyrolienne et traverse quatre quartiers.
+Six livreurs à débloquer, sans compte et hors ligne.
+Prix : 5,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CourseDesToits #Runner #JeuMobile
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Course des Toits · La pigeonne veut tes croissants !
+Description :
+Change de voie, saute, roule, file en tyrolienne et traverse quatre quartiers.
+Six livreurs à débloquer, sans compte et hors ligne.
+Prix : 5,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CourseDesToits #Runner #JeuMobile
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Cours, Milo ! La pigeonne veut tes croissants ! 🥐 Course des Toits, 5,99 € sur Google Play.
+#CourseDesToits #Runner #JeuMobile #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Cours, Milo ! La pigeonne veut tes croissants ! 🥐
+Course des Toits : change de voie, saute, roule, file en tyrolienne et traverse quatre quartiers.
+Six livreurs à débloquer, sans compte et hors ligne.
+5,99 €, disponible sur Google Play. Lien dans la bio.
+#CourseDesToits #Runner #JeuMobile #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Cours, Milo ! La pigeonne veut tes croissants ! 🥐
+Change de voie, saute, roule, file en tyrolienne et traverse quatre quartiers.
+Six livreurs à débloquer, sans compte et hors ligne.
+5,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CourseDesToits #Runner
+```
+
+### Jeu 7 : Pelotes & Tricots, 3,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+Tu ranges tranquillement tes pelotes... et quelqu'un a décidé de t'aider.
+Tu ne sais pas tricoter ? Le chat non plus... et ça marche quand même !
+Pelotes & Tricots, 3,99 € sur Google Play.
+#PelotesEtTricots #JeuDeTri #JeuMobile #Tricot
+```
+
+Instagram, Reel :
+```text
+Tu ranges tranquillement tes pelotes... et quelqu'un a décidé de t'aider.
+Range les pelotes par couleur : quatre pareilles, et le panier se ferme. Attention, le chat arrive !
+Tu ne sais pas tricoter ? Le chat non plus... et ça marche quand même !
+60 tricots à collectionner, sans chrono, sans publicité, sans internet.
+3,99 €, disponible sur Google Play. Lien dans la bio.
+#PelotesEtTricots #JeuDeTri #JeuMobile #Tricot
+```
+
+Facebook, Reel :
+```text
+Tu ranges tranquillement tes pelotes... et quelqu'un a décidé de t'aider.
+Range les pelotes par couleur : quatre pareilles, et le panier se ferme. Attention, le chat arrive !
+60 tricots à collectionner, sans chrono, sans publicité, sans internet.
+Tu ne sais pas tricoter ? Le chat non plus... et ça marche quand même !
+3,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#PelotesEtTricots #JeuDeTri
+```
+
+YouTube, Short :
+```text
+Titre : Pelotes & Tricots : comment on joue
+Description :
+Tu ranges tranquillement tes pelotes... et quelqu'un a décidé de t'aider.
+Range les pelotes par couleur : quatre pareilles, et le panier se ferme. Attention, le chat arrive !
+60 tricots à collectionner, sans chrono, sans publicité, sans internet.
+Prix : 3,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#PelotesEtTricots #JeuDeTri #JeuMobile
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Pelotes & Tricots · Touche une pelote… elle rejoint sa couleur !
+Description :
+Range les pelotes par couleur : quatre pareilles, et le panier se ferme. Attention, le chat arrive !
+60 tricots à collectionner, sans chrono, sans publicité, sans internet.
+Prix : 3,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#PelotesEtTricots #JeuDeTri #JeuMobile
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Touche une pelote… elle rejoint sa couleur ! 🧶 Pelotes & Tricots, 3,99 € sur Google Play.
+#PelotesEtTricots #JeuDeTri #JeuMobile #Tricot
+```
+
+Instagram, Reel :
+```text
+Touche une pelote… elle rejoint sa couleur ! 🧶
+Pelotes & Tricots : range les pelotes par couleur : quatre pareilles, et le panier se ferme. Attention, le chat arrive !
+60 tricots à collectionner, sans chrono, sans publicité, sans internet.
+3,99 €, disponible sur Google Play. Lien dans la bio.
+#PelotesEtTricots #JeuDeTri #JeuMobile #Tricot
+```
+
+Facebook, Reel :
+```text
+Touche une pelote… elle rejoint sa couleur ! 🧶
+Range les pelotes par couleur : quatre pareilles, et le panier se ferme. Attention, le chat arrive !
+60 tricots à collectionner, sans chrono, sans publicité, sans internet.
+3,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#PelotesEtTricots #JeuDeTri
+```
+
+### Jeu 8 : Café des Marées, 7,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+Elle hérite d'un café poussiéreux... et quelqu'un habite déjà dedans !
+Voilà, le café est à toi. Enfin... surtout au chat !
+Café des Marées, 7,99 € sur Google Play.
+#CafeDesMarees #JeuDeFusion #JeuMobile #JeuCosy
+```
+
+Instagram, Reel :
+```text
+Elle hérite d'un café poussiéreux... et quelqu'un habite déjà dedans !
+Glisse deux objets pareils : ils fusionnent. Sers les habitants du port et rénove le café, la terrasse et le phare.
+Voilà, le café est à toi. Enfin... surtout au chat !
+60 chapitres, sans publicité, même hors ligne.
+7,99 €, disponible sur Google Play. Lien dans la bio.
+#CafeDesMarees #JeuDeFusion #JeuMobile #JeuCosy
+```
+
+Facebook, Reel :
+```text
+Elle hérite d'un café poussiéreux... et quelqu'un habite déjà dedans !
+Glisse deux objets pareils : ils fusionnent. Sers les habitants du port et rénove le café, la terrasse et le phare.
+60 chapitres, sans publicité, même hors ligne.
+Voilà, le café est à toi. Enfin... surtout au chat !
+7,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CafeDesMarees #JeuDeFusion
+```
+
+YouTube, Short :
+```text
+Titre : Café des Marées : comment on joue
+Description :
+Elle hérite d'un café poussiéreux... et quelqu'un habite déjà dedans !
+Glisse deux objets pareils : ils fusionnent. Sers les habitants du port et rénove le café, la terrasse et le phare.
+60 chapitres, sans publicité, même hors ligne.
+Prix : 7,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CafeDesMarees #JeuDeFusion #JeuMobile
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Café des Marées · Elle hérite d'un café… et d'un chat
+Description :
+Glisse deux objets pareils : ils fusionnent. Sers les habitants du port et rénove le café, la terrasse et le phare.
+60 chapitres, sans publicité, même hors ligne.
+Prix : 7,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CafeDesMarees #JeuDeFusion #JeuMobile
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Elle hérite d'un café… et d'un chat ☕ Café des Marées, 7,99 € sur Google Play.
+#CafeDesMarees #JeuDeFusion #JeuMobile #JeuCosy
+```
+
+Instagram, Reel :
+```text
+Elle hérite d'un café… et d'un chat ☕
+Café des Marées : glisse deux objets pareils : ils fusionnent. Sers les habitants du port et rénove le café, la terrasse et le phare.
+60 chapitres, sans publicité, même hors ligne.
+7,99 €, disponible sur Google Play. Lien dans la bio.
+#CafeDesMarees #JeuDeFusion #JeuMobile #JeuCosy
+```
+
+Facebook, Reel :
+```text
+Elle hérite d'un café… et d'un chat ☕
+Glisse deux objets pareils : ils fusionnent. Sers les habitants du port et rénove le café, la terrasse et le phare.
+60 chapitres, sans publicité, même hors ligne.
+7,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#CafeDesMarees #JeuDeFusion
+```
+
+### Jeu 9 : Nuit de la Chauve-Souris, 2,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+Ces fantômes te poursuivent. Mais dans une minute... c'est toi qui vas les attraper !
+Bonne nuit, petits fantômes... la chauve-souris est réveillée !
+Nuit de la Chauve-Souris, 2,99 € sur Google Play.
+#NuitDeLaChauveSouris #JeuMobile #Labyrinthe #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Ces fantômes te poursuivent. Mais dans une minute... c'est toi qui vas les attraper !
+Mange les cerises, évite les fantômes… une cerise, et c'est eux qui ont peur !
+Bonne nuit, petits fantômes... la chauve-souris est réveillée !
+40 missions, sans publicité, même sans internet.
+2,99 €, disponible sur Google Play. Lien dans la bio.
+#NuitDeLaChauveSouris #JeuMobile #Labyrinthe #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Ces fantômes te poursuivent. Mais dans une minute... c'est toi qui vas les attraper !
+Mange les cerises, évite les fantômes… une cerise, et c'est eux qui ont peur !
+40 missions, sans publicité, même sans internet.
+Bonne nuit, petits fantômes... la chauve-souris est réveillée !
+2,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#NuitDeLaChauveSouris #JeuMobile
+```
+
+YouTube, Short :
+```text
+Titre : Nuit de la Chauve-Souris : comment on joue
+Description :
+Ces fantômes te poursuivent. Mais dans une minute... c'est toi qui vas les attraper !
+Mange les cerises, évite les fantômes… une cerise, et c'est eux qui ont peur !
+40 missions, sans publicité, même sans internet.
+Prix : 2,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#NuitDeLaChauveSouris #JeuMobile #Labyrinthe
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Nuit de la Chauve-Souris · Chut… la ville noire s'est endormie
+Description :
+Mange les cerises, évite les fantômes… une cerise, et c'est eux qui ont peur !
+40 missions, sans publicité, même sans internet.
+Prix : 2,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#NuitDeLaChauveSouris #JeuMobile #Labyrinthe
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Chut… la ville noire s'est endormie 🦇 Nuit de la Chauve-Souris, 2,99 € sur Google Play.
+#NuitDeLaChauveSouris #JeuMobile #Labyrinthe #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Chut… la ville noire s'est endormie 🦇
+Nuit de la Chauve-Souris : mange les cerises, évite les fantômes… une cerise, et c'est eux qui ont peur !
+40 missions, sans publicité, même sans internet.
+2,99 €, disponible sur Google Play. Lien dans la bio.
+#NuitDeLaChauveSouris #JeuMobile #Labyrinthe #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Chut… la ville noire s'est endormie 🦇
+Mange les cerises, évite les fantômes… une cerise, et c'est eux qui ont peur !
+40 missions, sans publicité, même sans internet.
+2,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#NuitDeLaChauveSouris #JeuMobile
+```
+
+### Jeu 10 : Album Mondial, 4,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=com.braindcode.albummondial
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+Une pochette. Cinq cartes. Et peut-être celle qui te manque...
+Et ce soir, à table... c'est toi qui poses les questions !
+Album Mondial, 4,99 € sur Google Play.
+#AlbumMondial #Collection #Drapeaux #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Une pochette. Cinq cartes. Et peut-être celle qui te manque...
+Ouvre des pochettes, collectionne les cartes de 48 pays et joue aux drapeaux.
+Et ce soir, à table... c'est toi qui poses les questions !
+Sans publicité et sans compte.
+4,99 €, disponible sur Google Play. Lien dans la bio.
+#AlbumMondial #Collection #Drapeaux #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Une pochette. Cinq cartes. Et peut-être celle qui te manque...
+Ouvre des pochettes, collectionne les cartes de 48 pays et joue aux drapeaux.
+Sans publicité et sans compte.
+Et ce soir, à table... c'est toi qui poses les questions !
+4,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.albummondial&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AlbumMondial #Collection
+```
+
+YouTube, Short :
+```text
+Titre : Album Mondial : comment on joue
+Description :
+Une pochette. Cinq cartes. Et peut-être celle qui te manque...
+Ouvre des pochettes, collectionne les cartes de 48 pays et joue aux drapeaux.
+Sans publicité et sans compte.
+Prix : 4,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.albummondial&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AlbumMondial #Collection #Drapeaux
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Album Mondial · Qui se cache dans la pochette ?
+Description :
+Ouvre des pochettes, collectionne les cartes de 48 pays et joue aux drapeaux.
+Sans publicité et sans compte.
+Prix : 4,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.albummondial&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AlbumMondial #Collection #Drapeaux
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Qui se cache dans la pochette ? ⚽ Album Mondial, 4,99 € sur Google Play.
+#AlbumMondial #Collection #Drapeaux #JeuAndroid
+```
+
+Instagram, Reel :
+```text
+Qui se cache dans la pochette ? ⚽
+Album Mondial : ouvre des pochettes, collectionne les cartes de 48 pays et joue aux drapeaux.
+Sans publicité et sans compte.
+4,99 €, disponible sur Google Play. Lien dans la bio.
+#AlbumMondial #Collection #Drapeaux #JeuAndroid
+```
+
+Facebook, Reel :
+```text
+Qui se cache dans la pochette ? ⚽
+Ouvre des pochettes, collectionne les cartes de 48 pays et joue aux drapeaux.
+Sans publicité et sans compte.
+4,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.albummondial&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#AlbumMondial #Collection
+```
+
+### Jeu 11 : Clavier Magique, 39,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=com.braindcode.claviermagique
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+Tu n'as jamais touché un piano ? Parfait. Écoute ce que tu vas jouer !
+Préviens tes voisins... ils vont demander un rappel !
+Clavier Magique, 39,99 € sur Google Play.
+#ClavierMagique #Piano #ApprendreLePiano #Musique
+```
+
+Instagram, Reel :
+```text
+Tu n'as jamais touché un piano ? Parfait. Écoute ce que tu vas jouer !
+Suis la touche dorée : si tu hésites, la musique t'attend.
+Préviens tes voisins... ils vont demander un rappel !
+40 petites leçons, 52 morceaux et un studio. Un seul achat, sans abonnement.
+39,99 €, disponible sur Google Play. Lien dans la bio.
+#ClavierMagique #Piano #ApprendreLePiano #Musique
+```
+
+Facebook, Reel :
+```text
+Tu n'as jamais touché un piano ? Parfait. Écoute ce que tu vas jouer !
+Suis la touche dorée : si tu hésites, la musique t'attend.
+40 petites leçons, 52 morceaux et un studio. Un seul achat, sans abonnement.
+Préviens tes voisins... ils vont demander un rappel !
+39,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.claviermagique&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#ClavierMagique #Piano
+```
+
+YouTube, Short :
+```text
+Titre : Clavier Magique : comment on joue
+Description :
+Tu n'as jamais touché un piano ? Parfait. Écoute ce que tu vas jouer !
+Suis la touche dorée : si tu hésites, la musique t'attend.
+40 petites leçons, 52 morceaux et un studio. Un seul achat, sans abonnement.
+Prix : 39,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.claviermagique&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#ClavierMagique #Piano #ApprendreLePiano
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Clavier Magique · Ta première chanson au piano ?
+Description :
+Suis la touche dorée : si tu hésites, la musique t'attend.
+40 petites leçons, 52 morceaux et un studio. Un seul achat, sans abonnement.
+Prix : 39,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.claviermagique&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#ClavierMagique #Piano #ApprendreLePiano
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Ta première chanson au piano ? 🎹 Clavier Magique, 39,99 € sur Google Play.
+#ClavierMagique #Piano #ApprendreLePiano #Musique
+```
+
+Instagram, Reel :
+```text
+Ta première chanson au piano ? 🎹
+Clavier Magique : suis la touche dorée : si tu hésites, la musique t'attend.
+40 petites leçons, 52 morceaux et un studio. Un seul achat, sans abonnement.
+39,99 €, disponible sur Google Play. Lien dans la bio.
+#ClavierMagique #Piano #ApprendreLePiano #Musique
+```
+
+Facebook, Reel :
+```text
+Ta première chanson au piano ? 🎹
+Suis la touche dorée : si tu hésites, la musique t'attend.
+40 petites leçons, 52 morceaux et un studio. Un seul achat, sans abonnement.
+39,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.claviermagique&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#ClavierMagique #Piano
+```
+
+### Jeu 12 : Pronoclip (18 ans et plus), 9,99 €
+
+Fiche : https://play.google.com/store/apps/details?id=com.braindcode.pronoclip
+
+**Pub verticale**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/pub-tiktok-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/couverture-pub-1080x1920.jpg
+
+TikTok :
+```text
+Ce match n'a jamais eu lieu. Et pourtant... regarde cette action !
+Tu peux te tromper de score... mais au moins, avec style !
+Pronoclip, 9,99 € sur Google Play. Réservé aux plus de 18 ans.
+#Pronoclip #Football #CreationVideo #Supporters
+```
+
+Instagram, Reel :
+```text
+Ce match n'a jamais eu lieu. Et pourtant... regarde cette action !
+Choisis un match, puis ton prono : l'action s'anime en 3D et ta vidéo est prête à partager.
+Tu peux te tromper de score... mais au moins, avec style !
+Réservé aux plus de 18 ans. Aucun pari, aucun argent : juste pour le plaisir. Aide : Joueurs Info Service, 09 74 75 13 13.
+9,99 €, disponible sur Google Play. Lien dans la bio.
+#Pronoclip #Football #CreationVideo #Supporters
+```
+
+Facebook, Reel :
+```text
+Ce match n'a jamais eu lieu. Et pourtant... regarde cette action !
+Choisis un match, puis ton prono : l'action s'anime en 3D et ta vidéo est prête à partager.
+Réservé aux plus de 18 ans. Aucun pari, aucun argent : juste pour le plaisir. Aide : Joueurs Info Service, 09 74 75 13 13.
+Tu peux te tromper de score... mais au moins, avec style !
+9,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.pronoclip&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#Pronoclip #Football
+```
+
+YouTube, Short :
+```text
+Titre : Pronoclip : comment on joue
+Description :
+Ce match n'a jamais eu lieu. Et pourtant... regarde cette action !
+Choisis un match, puis ton prono : l'action s'anime en 3D et ta vidéo est prête à partager.
+Réservé aux plus de 18 ans. Aucun pari, aucun argent : juste pour le plaisir. Aide : Joueurs Info Service, 09 74 75 13 13.
+Prix : 9,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.pronoclip&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#Pronoclip #Football #CreationVideo
+```
+
+**Présentation horizontale, pour YouTube**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/presentation-youtube-1920x1080.mp4
+- Miniature : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/miniature-youtube-1280x720.jpg
+
+```text
+Titre : Pronoclip · Ton prono de foot, en vidéo !
+Description :
+Choisis un match, puis ton prono : l'action s'anime en 3D et ta vidéo est prête à partager.
+Réservé aux plus de 18 ans. Aucun pari, aucun argent : juste pour le plaisir. Aide : Joueurs Info Service, 09 74 75 13 13.
+Prix : 9,99 €. Disponible sur Google Play : https://play.google.com/store/apps/details?id=com.braindcode.pronoclip&referrer=utm_source%3Dyoutube%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#Pronoclip #Football #CreationVideo
+```
+
+**Présentation verticale, trois jours après la pub**
+- Vidéo : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/presentation-verticale-1080x1920.mp4
+- Couverture : https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/couverture-presentation-1080x1920.jpg
+
+TikTok :
+```text
+Ton prono de foot, en vidéo ! 🎥 Pronoclip, 9,99 € sur Google Play. Réservé aux plus de 18 ans.
+#Pronoclip #Football #CreationVideo #Supporters
+```
+
+Instagram, Reel :
+```text
+Ton prono de foot, en vidéo ! 🎥
+Pronoclip : choisis un match, puis ton prono : l'action s'anime en 3D et ta vidéo est prête à partager.
+Réservé aux plus de 18 ans. Aucun pari, aucun argent : juste pour le plaisir. Aide : Joueurs Info Service, 09 74 75 13 13.
+9,99 €, disponible sur Google Play. Lien dans la bio.
+#Pronoclip #Football #CreationVideo #Supporters
+```
+
+Facebook, Reel :
+```text
+Ton prono de foot, en vidéo ! 🎥
+Choisis un match, puis ton prono : l'action s'anime en 3D et ta vidéo est prête à partager.
+Réservé aux plus de 18 ans. Aucun pari, aucun argent : juste pour le plaisir. Aide : Joueurs Info Service, 09 74 75 13 13.
+9,99 €, disponible sur Google Play.
+https://play.google.com/store/apps/details?id=com.braindcode.pronoclip&referrer=utm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dlancement
+#Pronoclip #Football
+```
+
 ## 5. Les tutos 3D
 
 Chaque vidéo promet un guide aux personnes qui commentent le mot. N'envoie aucun message privé toi-même : chaque jour, donne-moi la liste des personnes qui ont commenté, avec le lien du guide et une réponse courte prête à copier. Je décide de l'envoi.
@@ -452,20 +1271,11 @@ Vérifie leurs fiches chaque matin. Dès qu'une fiche est en ligne, préviens-mo
 
 | Jeu | Prix | Google Play | Pub | Horizontale | Verticale | Textes |
 |---|---|---|---|---|---|---|
-| Végéfruité Monde | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.vegefruitemonde) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/vegefruite-monde/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/vegefruite-monde/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/vegefruite-monde/pull/3) |
-| Cube Jardin | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.cubejardin) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cube-jardin/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/cube-jardin/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/cube-jardin/pull/4) |
-| Course des Toits | 5,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.coursedestoits) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-toits/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/course-des-toits/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/course-des-toits/pull/3) |
-| Pelotes & Tricots | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.pelotesettricots) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pelotes-et-tricots/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/pelotes-et-tricots/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/pelotes-et-tricots/pull/2) |
 | Sortie des Lucioles | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.sortiedeslucioles) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/sortie-des-lucioles/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/sortie-des-lucioles/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/sortie-des-lucioles/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/sortie-des-lucioles/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/sortie-des-lucioles/pull/2) |
 | Phare des Brumes | 5,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.pharedesbrumes) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/phare-des-brumes/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/phare-des-brumes/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/phare-des-brumes/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/phare-des-brumes/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/phare-des-brumes/pull/1) |
 | Atelier des Merveilles | 6,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.atelier_des_merveilles) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/atelier-des-merveilles/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/atelier-des-merveilles/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/atelier-des-merveilles/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/atelier-des-merveilles/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/atelier-des-merveilles/pull/4) |
-| Café des Marées | 7,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.cafedesmarees) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/cafe-des-marees/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/cafe-des-marees/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/cafe-des-marees/pull/3) |
 | Course des Quatre Jardins | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=fr.braindcode.course_des_quatre_jardins) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-quatre-jardins/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-quatre-jardins/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/course-des-quatre-jardins/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/course-des-quatre-jardins/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/course-des-quatre-jardins/pull/4) |
-| Nuit de la Chauve-Souris | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=fr.braindcode.nuitdelachauvesouris) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/nuit-chauve-souris/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/nuit-chauve-souris/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/nuit-chauve-souris/pull/5) |
 | Colonie Soleil | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.coloniesoleil) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/colonie-soleil/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/colonie-soleil/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/colonie-soleil/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/colonie-soleil/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/colonie-soleil/pull/2) |
-| Album Mondial | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.albummondial) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/album-mondial/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/album-mondial/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/album-mondial/pull/6) |
-| Clavier Magique | 39,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.claviermagique) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/clavier-magique/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/clavier-magique/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/clavier-magique/pull/4) |
-| Pronoclip **(18+)** | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.pronoclip) | [pub](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/pub-tiktok-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/presentation-youtube-1920x1080.mp4) | [verticale](https://raw.githubusercontent.com/PrendsTaPart/Video/f0baf26/journal-assets/jeux/pronoclip/presentation-verticale-1080x1920.mp4) | [textes](https://github.com/braindcode1/pronoclip/blob/claude/videos-presentation/communication/PRESENTATION-TEXTES.md) · [PR](https://github.com/braindcode1/pronoclip/pull/5) |
 
 La couverture est dans le même dossier que chaque vidéo : `couverture-pub-1080x1920.jpg`, `miniature-youtube-1280x720.jpg` et `couverture-presentation-1080x1920.jpg`.
 
@@ -477,7 +1287,7 @@ Avant Pronoclip et Album Mondial, demande-moi de confirmer les droits : on y voi
 - Couvertures : https://raw.githubusercontent.com/PrendsTaPart/Video/4409a98/videos/presentations-apps/collection/couverture-verticale-1080x1920.jpg et https://raw.githubusercontent.com/PrendsTaPart/Video/4409a98/videos/presentations-apps/collection/miniature-youtube-1280x720.jpg
 - Textes : https://raw.githubusercontent.com/PrendsTaPart/Video/4409a98/videos/presentations-apps/collection/TEXTES.md
 
-## 7. Les 33 nouveaux jeux : fil, Story et YouTube
+## 7. Les 38 nouveaux jeux : fil, Story et YouTube
 
 Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écrit. Contrôle les fiches chaque matin et préviens-moi dès qu'une s'ouvre.
 
@@ -485,39 +1295,44 @@ Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écr
 
 | Jeu | Prix provisoire | Google Play | Fil 9:16 | Story 9:16 | YouTube 16:9 | Couverture | Miniature |
 |---|---|---|---|---|---|---|---|
-| Course des Quais | 5,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.coursedesquais) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/course-des-quais/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/course-des-quais/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/course-des-quais/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/course-des-quais/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/course-des-quais/miniature-youtube-1280x720.jpg) |
-| Cerveau en Fête | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.cerveauenfete) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/cerveau-en-fete/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/cerveau-en-fete/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/cerveau-en-fete/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/cerveau-en-fete/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/cerveau-en-fete/miniature-youtube-1280x720.jpg) |
-| Étincelle Quotidienne | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.etincellequotidienne) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/etincelle-quotidienne/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/etincelle-quotidienne/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/etincelle-quotidienne/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/etincelle-quotidienne/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/etincelle-quotidienne/miniature-youtube-1280x720.jpg) |
-| Convoi Arc-en-Ciel | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.convoiarcenciel) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/convoi-arc-en-ciel/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/convoi-arc-en-ciel/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/convoi-arc-en-ciel/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/convoi-arc-en-ciel/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/convoi-arc-en-ciel/miniature-youtube-1280x720.jpg) |
-| Ferme de la Lune | 6,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.fermedelalune) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ferme-de-la-lune/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ferme-de-la-lune/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ferme-de-la-lune/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ferme-de-la-lune/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ferme-de-la-lune/miniature-youtube-1280x720.jpg) |
-| Flèches des Étoiles | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.flechesdesetoiles) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fleches-des-etoiles/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fleches-des-etoiles/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fleches-des-etoiles/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fleches-des-etoiles/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fleches-des-etoiles/miniature-youtube-1280x720.jpg) |
-| Tri des Saisons | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.tridessaisons) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tri-des-saisons/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tri-des-saisons/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tri-des-saisons/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tri-des-saisons/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tri-des-saisons/miniature-youtube-1280x720.jpg) |
-| Blocs du Potager | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.blocsdupotager) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/blocs-du-potager/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/blocs-du-potager/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/blocs-du-potager/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/blocs-du-potager/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/blocs-du-potager/miniature-youtube-1280x720.jpg) |
-| Comptoir en Fête 3D | 19,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.comptoirenfete3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/comptoir-en-fete-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/comptoir-en-fete-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/comptoir-en-fete-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/comptoir-en-fete-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/comptoir-en-fete-3d/miniature-youtube-1280x720.jpg) |
-| Camping Soleil Party 3D | 14,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.campingsoleilparty3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/camping-soleil-party-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/camping-soleil-party-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/camping-soleil-party-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/camping-soleil-party-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/camping-soleil-party-3d/miniature-youtube-1280x720.jpg) |
-| Salon 21 Blackjack 3D **(18+)** | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.salon21blackjack3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/salon-21-blackjack-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/salon-21-blackjack-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/salon-21-blackjack-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/salon-21-blackjack-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/salon-21-blackjack-3d/miniature-youtube-1280x720.jpg) |
-| Prompt Quest IA | 14,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.promptquestia) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/prompt-quest-ia/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/prompt-quest-ia/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/prompt-quest-ia/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/prompt-quest-ia/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/prompt-quest-ia/miniature-youtube-1280x720.jpg) |
-| Port Soleil Missions 3D | 14,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.portsoleilmissions3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/port-soleil-missions-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/port-soleil-missions-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/port-soleil-missions-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/port-soleil-missions-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/port-soleil-missions-3d/miniature-youtube-1280x720.jpg) |
-| Braindcode Academy | 19,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.academy) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/braindcode-academy/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/braindcode-academy/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/braindcode-academy/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/braindcode-academy/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/braindcode-academy/miniature-youtube-1280x720.jpg) |
-| Pétanque des Cimes | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.petanquedescimes) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/petanque-des-cimes/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/petanque-des-cimes/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/petanque-des-cimes/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/petanque-des-cimes/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/petanque-des-cimes/miniature-youtube-1280x720.jpg) |
-| Usine des Lucioles | 7,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.usinedeslucioles) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/usine-des-lucioles/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/usine-des-lucioles/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/usine-des-lucioles/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/usine-des-lucioles/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/usine-des-lucioles/miniature-youtube-1280x720.jpg) |
-| Planète Blagues | à décider | à créer | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/planete-blagues/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/planete-blagues/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/planete-blagues/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/planete-blagues/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/planete-blagues/miniature-youtube-1280x720.jpg) |
-| Échelle de la Lune 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.echelledelalune3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/echelle-de-la-lune-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/echelle-de-la-lune-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/echelle-de-la-lune-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/echelle-de-la-lune-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/echelle-de-la-lune-3d/miniature-youtube-1280x720.jpg) |
-| Croix des Nombres | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.croixdesnombres) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/croix-des-nombres/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/croix-des-nombres/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/croix-des-nombres/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/croix-des-nombres/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/croix-des-nombres/miniature-youtube-1280x720.jpg) |
-| Ascenseur Infini 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.ascenseurinfini3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ascenseur-infini-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ascenseur-infini-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ascenseur-infini-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ascenseur-infini-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/ascenseur-infini-3d/miniature-youtube-1280x720.jpg) |
-| Tours Jumelles Grue 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.toursjumellesgrue3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tours-jumelles-grue-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tours-jumelles-grue-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tours-jumelles-grue-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tours-jumelles-grue-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tours-jumelles-grue-3d/miniature-youtube-1280x720.jpg) |
-| Horde Zombie 3D | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.hordezombie3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/horde-zombie-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/horde-zombie-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/horde-zombie-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/horde-zombie-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/horde-zombie-3d/miniature-youtube-1280x720.jpg) |
-| Atelier du Tapis Volant 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.atelierdutapisvolant3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/atelier-du-tapis-volant-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/atelier-du-tapis-volant-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/atelier-du-tapis-volant-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/atelier-du-tapis-volant-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/atelier-du-tapis-volant-3d/miniature-youtube-1280x720.jpg) |
-| Boule de Chantier 3D | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.bouledechantier3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/boule-de-chantier-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/boule-de-chantier-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/boule-de-chantier-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/boule-de-chantier-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/boule-de-chantier-3d/miniature-youtube-1280x720.jpg) |
-| Duel des Siècles 3D | 6,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.dueldessiecles3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/duel-des-siecles-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/duel-des-siecles-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/duel-des-siecles-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/duel-des-siecles-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/duel-des-siecles-3d/miniature-youtube-1280x720.jpg) |
-| Maître des Prompts Pro | 19,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.maitredespromptspro) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/maitre-des-prompts-pro/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/maitre-des-prompts-pro/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/maitre-des-prompts-pro/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/maitre-des-prompts-pro/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/maitre-des-prompts-pro/miniature-youtube-1280x720.jpg) |
-| Circuit des Cimes GT 3D | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.circuitdescimesgt3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/circuit-des-cimes-gt-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/circuit-des-cimes-gt-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/circuit-des-cimes-gt-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/circuit-des-cimes-gt-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/circuit-des-cimes-gt-3d/miniature-youtube-1280x720.jpg) |
-| Roulette Néon 3D **(18+)** | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.rouletteneon3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/roulette-neon-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/roulette-neon-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/roulette-neon-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/roulette-neon-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/roulette-neon-3d/miniature-youtube-1280x720.jpg) |
-| Fiesta des Tables 3D | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.fiestadestables3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fiesta-des-tables-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fiesta-des-tables-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fiesta-des-tables-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fiesta-des-tables-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fiesta-des-tables-3d/miniature-youtube-1280x720.jpg) |
-| Solitaire Royal 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.solitaireroyal3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/solitaire-royal-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/solitaire-royal-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/solitaire-royal-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/solitaire-royal-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/solitaire-royal-3d/miniature-youtube-1280x720.jpg) |
-| Tour Infinie 3D | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.tourinfinie3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tour-infinie-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tour-infinie-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tour-infinie-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tour-infinie-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/tour-infinie-3d/miniature-youtube-1280x720.jpg) |
-| Fusion Néon 3D | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.fusionneon3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fusion-neon-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fusion-neon-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fusion-neon-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fusion-neon-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/fusion-neon-3d/miniature-youtube-1280x720.jpg) |
-| Livreur de Nuit 3D | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.livreurdenuit3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/livreur-de-nuit-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/livreur-de-nuit-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/livreur-de-nuit-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/livreur-de-nuit-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/12d907b53d/journal-assets/jeux/livreur-de-nuit-3d/miniature-youtube-1280x720.jpg) |
+| Course des Quais | 5,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.coursedesquais) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/course-des-quais/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/course-des-quais/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/course-des-quais/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/course-des-quais/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/course-des-quais/miniature-youtube-1280x720.jpg) |
+| Cerveau en Fête | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.cerveauenfete) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/cerveau-en-fete/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/cerveau-en-fete/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/cerveau-en-fete/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/cerveau-en-fete/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/cerveau-en-fete/miniature-youtube-1280x720.jpg) |
+| Étincelle Quotidienne | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.etincellequotidienne) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/etincelle-quotidienne/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/etincelle-quotidienne/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/etincelle-quotidienne/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/etincelle-quotidienne/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/etincelle-quotidienne/miniature-youtube-1280x720.jpg) |
+| Convoi Arc-en-Ciel | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.convoiarcenciel) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/convoi-arc-en-ciel/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/convoi-arc-en-ciel/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/convoi-arc-en-ciel/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/convoi-arc-en-ciel/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/convoi-arc-en-ciel/miniature-youtube-1280x720.jpg) |
+| Ferme de la Lune | 6,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.fermedelalune) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ferme-de-la-lune/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ferme-de-la-lune/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ferme-de-la-lune/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ferme-de-la-lune/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ferme-de-la-lune/miniature-youtube-1280x720.jpg) |
+| Flèches des Étoiles | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.flechesdesetoiles) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fleches-des-etoiles/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fleches-des-etoiles/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fleches-des-etoiles/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fleches-des-etoiles/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fleches-des-etoiles/miniature-youtube-1280x720.jpg) |
+| Tri des Saisons | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.tridessaisons) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tri-des-saisons/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tri-des-saisons/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tri-des-saisons/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tri-des-saisons/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tri-des-saisons/miniature-youtube-1280x720.jpg) |
+| Blocs du Potager | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.blocsdupotager) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/blocs-du-potager/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/blocs-du-potager/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/blocs-du-potager/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/blocs-du-potager/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/blocs-du-potager/miniature-youtube-1280x720.jpg) |
+| Comptoir en Fête 3D | 19,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.comptoirenfete3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/comptoir-en-fete-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/comptoir-en-fete-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/comptoir-en-fete-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/comptoir-en-fete-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/comptoir-en-fete-3d/miniature-youtube-1280x720.jpg) |
+| Camping Soleil Party 3D | 14,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.campingsoleilparty3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/camping-soleil-party-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/camping-soleil-party-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/camping-soleil-party-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/camping-soleil-party-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/camping-soleil-party-3d/miniature-youtube-1280x720.jpg) |
+| Salon 21 Blackjack 3D **(18+)** | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.salon21blackjack3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/salon-21-blackjack-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/salon-21-blackjack-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/salon-21-blackjack-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/salon-21-blackjack-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/salon-21-blackjack-3d/miniature-youtube-1280x720.jpg) |
+| Prompt Quest IA | 14,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.promptquestia) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/prompt-quest-ia/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/prompt-quest-ia/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/prompt-quest-ia/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/prompt-quest-ia/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/prompt-quest-ia/miniature-youtube-1280x720.jpg) |
+| Port Soleil Missions 3D | 14,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.portsoleilmissions3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/port-soleil-missions-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/port-soleil-missions-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/port-soleil-missions-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/port-soleil-missions-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/port-soleil-missions-3d/miniature-youtube-1280x720.jpg) |
+| Braindcode Academy | 19,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.academy) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/braindcode-academy/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/braindcode-academy/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/braindcode-academy/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/braindcode-academy/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/braindcode-academy/miniature-youtube-1280x720.jpg) |
+| Pétanque des Cimes | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.petanquedescimes) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/petanque-des-cimes/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/petanque-des-cimes/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/petanque-des-cimes/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/petanque-des-cimes/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/petanque-des-cimes/miniature-youtube-1280x720.jpg) |
+| Usine des Lucioles | 7,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.usinedeslucioles) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/usine-des-lucioles/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/usine-des-lucioles/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/usine-des-lucioles/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/usine-des-lucioles/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/usine-des-lucioles/miniature-youtube-1280x720.jpg) |
+| Planète Blagues | à décider | à créer | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/planete-blagues/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/planete-blagues/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/planete-blagues/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/planete-blagues/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/planete-blagues/miniature-youtube-1280x720.jpg) |
+| Échelle de la Lune 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.echelledelalune3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/echelle-de-la-lune-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/echelle-de-la-lune-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/echelle-de-la-lune-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/echelle-de-la-lune-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/echelle-de-la-lune-3d/miniature-youtube-1280x720.jpg) |
+| Croix des Nombres | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.croixdesnombres) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/croix-des-nombres/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/croix-des-nombres/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/croix-des-nombres/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/croix-des-nombres/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/croix-des-nombres/miniature-youtube-1280x720.jpg) |
+| Ascenseur Infini 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.ascenseurinfini3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ascenseur-infini-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ascenseur-infini-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ascenseur-infini-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ascenseur-infini-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ascenseur-infini-3d/miniature-youtube-1280x720.jpg) |
+| Tours Jumelles Grue 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.toursjumellesgrue3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tours-jumelles-grue-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tours-jumelles-grue-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tours-jumelles-grue-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tours-jumelles-grue-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tours-jumelles-grue-3d/miniature-youtube-1280x720.jpg) |
+| Horde Zombie 3D | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.hordezombie3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/horde-zombie-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/horde-zombie-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/horde-zombie-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/horde-zombie-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/horde-zombie-3d/miniature-youtube-1280x720.jpg) |
+| Atelier du Tapis Volant 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.atelierdutapisvolant3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/atelier-du-tapis-volant-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/atelier-du-tapis-volant-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/atelier-du-tapis-volant-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/atelier-du-tapis-volant-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/atelier-du-tapis-volant-3d/miniature-youtube-1280x720.jpg) |
+| Boule de Chantier 3D | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.bouledechantier3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/boule-de-chantier-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/boule-de-chantier-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/boule-de-chantier-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/boule-de-chantier-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/boule-de-chantier-3d/miniature-youtube-1280x720.jpg) |
+| Duel des Siècles 3D | 6,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.dueldessiecles3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/duel-des-siecles-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/duel-des-siecles-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/duel-des-siecles-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/duel-des-siecles-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/duel-des-siecles-3d/miniature-youtube-1280x720.jpg) |
+| Maître des Prompts Pro | 19,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.maitredespromptspro) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/maitre-des-prompts-pro/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/maitre-des-prompts-pro/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/maitre-des-prompts-pro/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/maitre-des-prompts-pro/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/maitre-des-prompts-pro/miniature-youtube-1280x720.jpg) |
+| Circuit des Cimes GT 3D | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.circuitdescimesgt3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/circuit-des-cimes-gt-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/circuit-des-cimes-gt-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/circuit-des-cimes-gt-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/circuit-des-cimes-gt-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/circuit-des-cimes-gt-3d/miniature-youtube-1280x720.jpg) |
+| Roulette Néon 3D **(18+)** | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.rouletteneon3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/roulette-neon-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/roulette-neon-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/roulette-neon-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/roulette-neon-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/roulette-neon-3d/miniature-youtube-1280x720.jpg) |
+| Fiesta des Tables 3D | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.fiestadestables3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fiesta-des-tables-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fiesta-des-tables-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fiesta-des-tables-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fiesta-des-tables-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fiesta-des-tables-3d/miniature-youtube-1280x720.jpg) |
+| Solitaire Royal 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.solitaireroyal3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/solitaire-royal-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/solitaire-royal-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/solitaire-royal-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/solitaire-royal-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/solitaire-royal-3d/miniature-youtube-1280x720.jpg) |
+| Tour Infinie 3D | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.tourinfinie3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tour-infinie-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tour-infinie-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tour-infinie-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tour-infinie-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/tour-infinie-3d/miniature-youtube-1280x720.jpg) |
+| Fusion Néon 3D | 2,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.fusionneon3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fusion-neon-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fusion-neon-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fusion-neon-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fusion-neon-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/fusion-neon-3d/miniature-youtube-1280x720.jpg) |
+| Livreur de Nuit 3D | 9,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.livreurdenuit3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/livreur-de-nuit-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/livreur-de-nuit-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/livreur-de-nuit-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/livreur-de-nuit-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/livreur-de-nuit-3d/miniature-youtube-1280x720.jpg) |
+| Aiguilleur des Rêves 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.aiguilleurdesreves3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/aiguilleur-des-reves-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/aiguilleur-des-reves-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/aiguilleur-des-reves-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/aiguilleur-des-reves-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/aiguilleur-des-reves-3d/miniature-youtube-1280x720.jpg) |
+| Orbites en Folie 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.orbitesenfolie3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/orbites-en-folie-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/orbites-en-folie-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/orbites-en-folie-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/orbites-en-folie-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/orbites-en-folie-3d/miniature-youtube-1280x720.jpg) |
+| Ponts des Vallées 3D | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.pontsdesvallees3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ponts-des-vallees-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ponts-des-vallees-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ponts-des-vallees-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ponts-des-vallees-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/ponts-des-vallees-3d/miniature-youtube-1280x720.jpg) |
+| Régate Vents Contraires 3D | 4,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.regateventscontraires3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/regate-vents-contraires-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/regate-vents-contraires-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/regate-vents-contraires-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/regate-vents-contraires-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/regate-vents-contraires-3d/miniature-youtube-1280x720.jpg) |
+| Théâtre des Ombres 3D | 3,99 € | [fiche](https://play.google.com/store/apps/details?id=com.braindcode.theatredesombres3d) | [fil](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/theatre-des-ombres-3d/pub-tiktok-1080x1920.mp4) | [Story](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/theatre-des-ombres-3d/story-1080x1920.mp4) | [YouTube](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/theatre-des-ombres-3d/youtube-1920x1080.mp4) | [couverture](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/theatre-des-ombres-3d/couverture-tiktok-1080x1920.jpg) | [miniature](https://raw.githubusercontent.com/PrendsTaPart/Video/8763113806/journal-assets/jeux/theatre-des-ombres-3d/miniature-youtube-1280x720.jpg) |
 
 **Où va chaque fichier**
 
@@ -537,6 +1352,7 @@ Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écr
 - La couverture est déjà la première image des vidéos verticales. Sur TikTok, choisis cette première image, ou envoie le fichier de couverture.
 - Un seul lien par Story. Jamais de lien tant que la fiche n'est pas en ligne.
 - Salon 21 et Roulette Néon : **18 ans et plus**. Garde « jetons fictifs, aucun argent réel, aucun gain » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
+- Shooter Bar 500 : **18 ans et plus**, restriction d'âge activée partout. Ne coupe jamais « L'abus d'alcool est dangereux pour la santé. À consommer avec modération. 18+ ». Aucune publicité payante, aucun ciblage de mineurs. Si un réseau refuse le contenu lié à l'alcool, ne publie pas et préviens Mika.
 - Planète Blagues : prix et fiche à décider. Ne prépare rien avant que je te les donne.
 - Pour les 17 premiers jeux (sections 4 et 6), la pub verticale dure moins de 60 secondes : elle peut servir de Story telle quelle.
 
@@ -544,4 +1360,4 @@ Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écr
 
 Donne-moi un tableau : vidéo, réseau, état (publiée avec le lien, programmée avec l'heure, ou bloquée avec la cause).
 
-Commence maintenant : vérifie les 3 fiches Google Play de la section 4, puis montre-moi l'aperçu complet du jour 1. Ne publie rien avant mon oui.
+Commence maintenant : vérifie les 12 fiches Google Play de la section 4, puis montre-moi l'aperçu complet du jour 1. Ne publie rien avant mon oui.
