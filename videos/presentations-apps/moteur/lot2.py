@@ -294,6 +294,11 @@ APPS2 = {
   sombre="#12222f", accent="#ffc84a", vif="#e0614f", mascotte=["assets/plic/plic-%d.png" % n for n in (1, 2, 3, 4, 5, 6)], decor=[],
   cadre=PLEIN, clips={"G": (G, 27.8), "P": (P, 35.8)},
   cles="pluie musique Plic salamandre orchestre goutte flaque anneau note doigt parapluies mélodie mondes partitions publicité internet salle bain"),
+"service-soda-3d": dict(nom="Service Soda 3D", prix="4,99 €", paquet="com.braindcode.servicesoda3d", hook="Pile au trait ?",
+  icone=I, police="jeu/polices/Fredoka-700.ttf", musique="jeu/audio/musiques/theme1.ogg", fond="uni", fondcol="#14645f",
+  sombre="#0b2f33", accent="#ffc53d", vif="#e0392f", mascotte=["docs/lovable/images/fizz-joie.png", "docs/lovable/images/fizz-pouce.png"], decor=[],
+  cadre=PLEIN, clips=seq("sequences/", "%s-*-vertical.mp4", "%s-*-horizontal.mp4", {"01": 10, "02": 8, "03": 9, "04": 7, "05": 7, "06": 9, "07": 9, "08": 9, "09": 11, "10": 8, "11": 8, "12": 9}),
+  cles="déborde trait Fizz robot comptoir pompe lâche moment verre commande clients Mélange glaçons paille citron série parfait services lieux train espace publicité internet éponge"),
 }
 
 PUBS2 = {
@@ -857,6 +862,16 @@ PUBS2 = {
  ("Deux cents partitions, dix mondes, sans publicité et sans internet.", [("P", 20.3, 1, (0, 480, 1080, 1440)), ("P", 24.3, 1, (0, 480, 1080, 1440))], "200 partitions", 0),
  ("Orchestre des Pluies, sur Google Play.", [], None, 0),
  ("Et pour une fois... on espère qu'il va pleuvoir tout le week-end !", [], None, 1)],
+"service-soda-3d": [
+ ("Oups... ça déborde ! Tu ferais mieux, toi ?", [("04", 1.2)], "Oups !", 0),
+ ("Voici Fizz, le robot du comptoir. Et ce soir, c'est toi qui sers !", [("08", .3)], None, 0),
+ ("Tiens la pompe... et lâche au bon moment. Pile au trait !", [("01", 3.2)], "1. Verse", 0),
+ ("Mais attention : chaque client veut sa boisson, dans le bon verre !", [("05", 2.6)], "2. Regarde", 0),
+ ("Mélange, glaçons, paille, citron... et le tapis ne s'arrête jamais !", [("03", 2.5), ("07", 1.0)], "Ça file !", 0),
+ ("Service parfait ! Tout le comptoir fait la fête !", [("09", 3.6)], "Parfait !", 1),
+ ("Deux cents services, dix lieux, sans publicité et sans internet.", [("10", 1.0), ("11", 1.0)], "200 services", 0),
+ ("Service Soda, sur Google Play.", [], None, 0),
+ ("Et si tu renverses tout... promis, c'est Fizz qui passe l'éponge !", [], None, 1)],
 }
 PUBS2 = {k: dict(scenes=v, cible=46) for k, v in PUBS2.items()}
 if __name__ == "__main__":

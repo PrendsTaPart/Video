@@ -73,6 +73,7 @@ T2={
 "domino-royal-3d":("Pose le bon domino, marque des points et défie tes amis en tournoi, avec Domi, le renard qui t'explique tout.","200 niveaux et 10 salons, sans publicité et sans compte.","Plus qu'un domino… 🁫","DominoRoyal3D Dominos JeuMobile JeuAndroid"),
 "shooter-bar-500":("Des fiches qui se versent sous vos yeux, dose par dose, et toujours une version sans alcool. Avec un quiz, une roue et un défi des couches où l'on peut toujours passer.","Réservé aux adultes. L'abus d'alcool est dangereux pour la santé. À consommer avec modération. 18+","Un drapeau… dans un verre ?","ShooterBar500 SansAlcool Barman QuizDrapeaux"),
 "orchestre-des-pluies":("Une goutte tombe, l'anneau se ferme, tu touches la flaque : la pluie joue ta mélodie, avec Plic, la petite salamandre.","200 partitions et 10 mondes, sans publicité et sans internet.","Et si la pluie jouait avec toi ? 🌧️","OrchestreDesPluies Pluie JeuMobile JeuAndroid"),
+"service-soda-3d":("Le tapis avance : tiens la pompe, lâche au bon moment et sers la bonne boisson dans le bon verre, avec Fizz, le robot du comptoir.","200 services et 10 lieux, sans publicité et sans internet.","Pile au trait ? 🥤","ServiceSoda3D Soda JeuMobile JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
 def copier(a,b):
