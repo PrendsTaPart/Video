@@ -799,7 +799,7 @@ PUBS2 = {
  ("Ici, les pièces sont vivantes. Et elles comptent sur toi !", [("P", 12.2, 1, (0, 360, 1080, 1560)), ("P", 14.3, 1, (0, 360, 1080, 1560))], None, 0),
  ("Touche une pièce : elle te montre où elle peut aller.", [("G", 2.2)], "1. Touche", 0),
  ("Trouve le bon coup, et gagne en un, deux ou trois coups.", [("G", 28.2)], "2. Trouve", 0),
- ("Une licorne, un dragonnet, une catapulte... chaque royaume a son nouvel ami !", [("P", 16.6, 1, (0, 360, 1080, 1560)), ("P", 20.2, 1, (0, 240, 1080, 1680))], "12 personnages", 0),
+ ("Une licorne, un dragonnet, une catapulte... chaque royaume a son nouvel ami !", [("P", 16.6, 1, (0, 360, 1080, 1560)), ("P", 19.0, .8, (0, 240, 1080, 1680))], "12 personnages", 0),
  ("Prêt ? Alors, défie le jeu en duel royal !", [("P", 28.3, 1, (0, 360, 1080, 1560))], "Duel royal", 0),
  ("Deux cents niveaux, dix royaumes, sans publicité et sans internet.", [("P", 22.3, 1, (0, 360, 1080, 1560)), ("G", 12.4)], "200 niveaux", 0),
  ("Échecs, Royaumes Vivants, sur Google Play.", [], None, 0),
@@ -816,7 +816,7 @@ PUBS2 = {
  ("Et le mélange marron ? Aucun danger... c'est du chocolat !", [], None, 1)],
 "maitre-cerfs-volants-3d": [
  ("Pose ton doigt... et tout le ciel est à toi !", [("P", .3, 1, (0, 760, 1080, 1160))], "Le vent se lève !", 0),
- ("Voici Brise, le petit renard. Et voici ton cerf-volant !", [("P", 4.3, 1, (0, 560, 1080, 1360))], None, 0),
+ ("Voici Brise, le petit renard. Et voici ton cerf-volant !", [("P", 2.7, .6, (0, 560, 1080, 1360))], None, 0),
  ("Attrape les rubans, et dessine des boucles, des étoiles... et même des cœurs !", [("G", 6.3), ("G", 32.3)], "1. Dessine", 0),
  ("La corde devient rouge ? Lâche un peu ! Et gare à la rafale !", [("P", 10.3, 1, (0, 0, 1080, 1480)), ("P", 14.2, 1, (0, 0, 1080, 1480))], "2. Lâche !", 0),
  ("Puis pose-toi, tout en douceur, juste sur la cible.", [("G", 18.6)], "3. Atterris", 1),
@@ -825,7 +825,7 @@ PUBS2 = {
  ("Et promis... celui-là ne finira pas dans un arbre ! Enfin... presque !", [], None, 1)],
 "forgeron-des-volcans-3d": [
  ("Oh non... trop chaud ! Et crac !", [("P", 1.0, 1, (0, 480, 1080, 1440))], "Crac !", 0),
- ("Voici Tizou, le forgeron des volcans. Et aujourd'hui, c'est toi qui tiens la lave !", [("P", 4.3, 1, (0, 420, 1080, 1060))], None, 0),
+ ("Voici Tizou, le forgeron des volcans. Et aujourd'hui, c'est toi qui tiens la lave !", [("P", 4.3, 1, (0, 420, 1080, 980))], None, 0),
  ("Chauffe le métal... puis verse-le dans le moule, sans déborder !", [("G", .4), ("G", 2.6)], "1. Chauffe", 0),
  ("Attends le bon moment... et un bon coup de marteau !", [("G", 6.4)], "2. Démoule", 1),
  ("Trop facile ? Alors, vise un moule qui bouge !", [("G", 30.2)], "Ça bouge !", 0),
