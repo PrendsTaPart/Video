@@ -192,6 +192,7 @@ Même règle : une fiche en ligne au bon prix, puis l'aperçu, puis mon oui écr
 - La couverture est déjà la première image des vidéos verticales. Sur TikTok, choisis cette première image, ou envoie le fichier de couverture.
 - Un seul lien par Story. Jamais de lien tant que la fiche n'est pas en ligne.
 - Salon 21 et Roulette Néon : **18 ans et plus**. Garde « jetons fictifs, aucun argent réel, aucun gain » et l'aide Joueurs Info Service, 09 74 75 13 13. Aucune publicité payante.
+- Shooter Bar 500 : **18 ans et plus**, restriction d'âge activée partout. Ne coupe jamais « L'abus d'alcool est dangereux pour la santé. À consommer avec modération. 18+ ». Aucune publicité payante, aucun ciblage de mineurs. Si un réseau refuse le contenu lié à l'alcool, ne publie pas et préviens Mika.
 - Planète Blagues : prix et fiche à décider. Ne prépare rien avant que je te les donne.
 - Pour les 17 premiers jeux (sections 4 et 6), la pub verticale dure moins de 60 secondes : elle peut servir de Story telle quelle.
 
