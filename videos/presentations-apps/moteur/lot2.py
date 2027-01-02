@@ -289,6 +289,11 @@ APPS2 = {
   sombre="#160d09", accent="#ffb347", vif="#c2502e", mascotte=[], decor=[],
   cadre=PLEIN, clips={"G": (G, 31.5), "P": (P, 29.5)},
   cles="drapeau verre sans alcool fiches version dose couches lourd fond quiz roue passer bar adultes téléphone"),
+"orchestre-des-pluies": dict(nom="Orchestre des Pluies", prix="3,99 €", paquet="com.braindcode.orchestredespluies", hook="Et si la pluie jouait avec toi ?",
+  icone=I, police="assets/fonts/baloo2-800.ttf", musique="@voix/_musique-piano.mp3", fond="uni", fondcol="#2b5b6e",
+  sombre="#12222f", accent="#ffc84a", vif="#e0614f", mascotte=["assets/plic/plic-%d.png" % n for n in (1, 2, 3, 4, 5, 6)], decor=[],
+  cadre=PLEIN, clips={"G": (G, 27.8), "P": (P, 35.8)},
+  cles="pluie musique Plic salamandre orchestre goutte flaque anneau note doigt parapluies mélodie mondes partitions publicité internet salle bain"),
 }
 
 PUBS2 = {
@@ -842,6 +847,16 @@ PUBS2 = {
  ("Et dans Mon bar, vous trouvez les fiches qui vont avec vos bouteilles.", [("P", 16.3, 1, (0, 230, 1080, 1560))], "Mon bar", 0),
  ("Shooter Bar 500, réservé aux adultes, sur Google Play.", [], None, 0),
  ("Et si vous renversez tout... pas de panique : c'est dans le téléphone !", [], None, 0)],
+"orchestre-des-pluies": [
+ ("Écoute... et si la pluie jouait de la musique ?", [("P", .4, 1, (0, 520, 1080, 1400))], "Écoute !", 0),
+ ("Voici Plic, la salamandre chef d'orchestre. Et l'orchestre... c'est toi !", [("P", 16.3, 1, (0, 480, 1080, 1440))], None, 0),
+ ("Une goutte tombe, l'anneau se ferme... touche la flaque ! Et la note s'envole.", [("G", 9.0)], "1. Touche", 0),
+ ("Garde le doigt pour une note longue, glisse au fil de l'eau...", [("P", 8.3, 1, (0, 480, 1080, 1440)), ("P", 12.3, 1, (0, 480, 1080, 1440))], "2. Glisse", 0),
+ ("Et gare aux parapluies : ils dévient les gouttes !", [("G", 15.0)], "Parapluies !", 0),
+ ("Merveilleux ! Ta mélodie est finie, et tu peux la réécouter.", [("G", 25.9)], "Merveilleux !", 1),
+ ("Deux cents partitions, dix mondes, sans publicité et sans internet.", [("P", 20.3, 1, (0, 480, 1080, 1440)), ("P", 24.3, 1, (0, 480, 1080, 1440))], "200 partitions", 0),
+ ("Orchestre des Pluies, sur Google Play.", [], None, 0),
+ ("Et pour une fois... on espère qu'il va pleuvoir tout le week-end !", [], None, 1)],
 }
 PUBS2 = {k: dict(scenes=v, cible=46) for k, v in PUBS2.items()}
 if __name__ == "__main__":
