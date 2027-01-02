@@ -83,6 +83,16 @@ T2={
 "drift-riviera-3d":("Appuie d'un côté, la voiture glisse de ce côté : enchaîne les virages au bord de la mer et fais grimper le combo.","20 voitures inventées, 12 zones et 60 défis, sans publicité et sans internet.","En travers… et ça tient ! 🌴","DriftRiviera3D Drift JeuMobile JeuAndroid"),
 "arene-des-amis-3d":("Un seul téléphone posé à plat, jusqu'à quatre amis en même temps, chacun son coin et son gros bouton.","30 mini-jeux, sans publicité et sans internet.","Pouf ! C'est pour toi ! 🥔","AreneDesAmis3D JeuEntreAmis JeuMobile JeuAndroid"),
 "royaume-des-ateliers":("Aligne les objets d'artisans, fais tourner les machines du plateau et répare les ateliers de Reine Miette.","400 niveaux et 20 ateliers, sans publicité et sans internet.","Quelle dégringolade ! 🐭","RoyaumeDesAteliers Puzzle JeuMobile JeuAndroid"),
+"colibri-des-mosaiques-3d":("Touche les colibris dans le bon ordre : chacun pose les tesselles de sa couleur, et l'image cachée apparaît sous tes yeux.", "200 niveaux, 10 mondes et une mosaïque par jour, sans publicité et sans internet.", "Qu'est-ce qui se cache dessous ? 🦉", "ColibriDesMosaiques3D Mosaique JeuMobile JeuAndroid"),
+"ferrailleur-des-ports-3d":("Prends les commandes d'une grue à aimant géant avec Magnéto, le crabe grutier, et trie chaque métal dans le bon wagon.", "200 niveaux et 10 ports qui reprennent vie, sans publicité et sans internet.", "Tout colle à l'aimant ! 🧲", "FerrailleurDesPorts3D Grue JeuMobile JeuAndroid"),
+"reparateur-de-parapluies-3d":("Répare les parapluies panneau par panneau avec Averse le hérisson, puis penche-les du côté de la pluie pour garder tout le monde au sec.", "200 niveaux et 10 mondes, sans publicité et sans internet.", "Il pleut… vite, répare ! ☔", "ReparateurDeParapluies3D Pluie JeuMobile JeuAndroid"),
+"eclusier-des-canaux-3d":("Porte, vanne, porte : avec Marinette la loutre, fais monter et descendre l'eau pour faire passer les bateaux.", "200 écluses et 10 canaux, sans publicité et sans internet.", "Comment ça monte, une péniche ? 🚢", "EclusierDesCanaux3D Peniche JeuMobile JeuAndroid"),
+"patissier-des-tours-3d":("Choisis la bonne part, vise et lâche : avec Chantilly, le chat pâtissier, empile des gâteaux géants sans les faire tomber.", "200 commandes et 10 mondes, sans publicité et sans internet.", "Ouh là, ça penche ! 🎂", "PatissierDesTours3D Gateau JeuMobile JeuAndroid"),
+"dresseur-de-vagues-3d":("Lève la vague d'un doigt, fais sauter Houle, la tortue surfeuse, traverse les anneaux et ramasse les perles.", "200 niveaux, 10 mondes et un album de 50 photos, sans publicité et sans internet.", "Une vague, un seul doigt ! 🌊", "DresseurDeVagues3D Surf JeuMobile JeuAndroid"),
+"conducteur-de-montgolfiere-3d":("Pas de volant : avec Alizé, le renard aéronaute, monte ou descends pour trouver le bon vent et lâche tes colis en parachute.", "200 vols et 10 mondes, sans publicité et sans internet.", "Ça se conduit comment, une montgolfière ? 🎈", "ConducteurDeMontgolfiere3D Montgolfiere JeuMobile JeuAndroid"),
+"plombier-des-fontaines-3d":("Tourne les tuyaux avec Robinet la grenouille, amène l'eau jusqu'à chaque jet et fais refleurir toute la place.", "200 niveaux, 10 mondes et des fontaines musicales, sans publicité et sans internet.", "La fontaine est à sec ! ⛲", "PlombierDesFontaines3D Fontaine JeuMobile JeuAndroid"),
+"sonneur-des-clochers-3d":("Tire la corde quand la perle touche l'étoile : avec Campane la chouette, fais sonner les cloches et réveille tout le village.", "200 mélodies et 10 clochers, sans publicité et sans internet.", "Ding, dong ! 🔔", "SonneurDesClochers3D Cloches JeuMobile JeuAndroid"),
+"tailleur-de-pierre-lunaire-3d":("Burin, scie de lumière, pointe fine : avec Sélène la chouette, taille la pierre de lune et révèle la sculpture cachée.", "200 sculptures et 10 mondes lunaires, sans publicité et sans internet.", "Qu'est-ce qui se cache dedans ? 🌙", "TailleurDePierreLunaire3D Sculpture JeuMobile JeuAndroid"),
 }
 ENV={"planete-blagues":"Fiche, prix et identifiant du paquet encore à décider : la vidéo n'affiche donc aucun prix."}
 def copier(a,b):
@@ -123,11 +133,11 @@ def textes(s):
      "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nMention : {"18+. L'abus d'alcool est dangereux pour la santé. À consommer avec modération." if s.startswith("shooter") else "18 ans et plus, jetons fictifs, aucun argent réel"}"}
 def depot(O,L):
     for s in L:
-        A=APPS2[s]; C=os.environ.get("DEP","/home/user")+"/"+s+"/communication"; pub=est_public(A); lig=[]
+        A=APPS2[s]; C=os.environ.get("DEP","/home/user")+"/"+A.get("depot",s)+"/communication"; pub=est_public(A); lig=[]
         for f,d,ty,res in F:
             os.makedirs(f"{C}/{d}",exist_ok=True); copier(f"{O}/{s}/{f}",f"{C}/{d}/{f}"); dim,du=("—",0) if f.endswith("srt") else sonde(f"{C}/{d}/{f}"); n=os.path.getsize(f"{C}/{d}/{f}")
             lig.append(f"| `{d}/{f}` | {ty} | {dim} | {f'{du:.1f} s'.replace('.',',') if du>1 else '—'} | {f'{n/1e6:.1f} Mo'.replace('.',',')if n>1e6 else f'{max(1,n//1000)} Ko'} | {res} | {'à valider' if pub else 'bloqué'} |")
-        av="" if pub else "\n\n⚠️ La fiche Google Play n'était pas publique au contrôle du 29 décembre 2026. La carte de fin dit « Disponible sur Google Play » : ne rien publier avant que la fiche soit en ligne et que le prix soit confirmé."
+        av="" if pub else "\n\n⚠️ La fiche Google Play n'était pas publique au dernier contrôle. La carte de fin dit « Disponible sur Google Play » : ne rien publier avant que la fiche soit en ligne et que le prix soit confirmé."
         if s in ENV: av+="\n\n"+ENV[s]
         doc=f"# Textes des vidéos : {A['nom']}\n\n**Rien n'est publié.** Chaque publication attend le oui écrit de Mika.{av}\n\nVoix de synthèse (ElevenLabs, « Simon ») : activer l'étiquette « contenu généré par IA » quand le réseau la propose. La couverture est aussi la première image des deux vidéos verticales.\n"
         for k,v in textes(s).items(): doc+=f"\n## {k}\n\n```text\n{v}\n```\n"
@@ -139,7 +149,7 @@ def depot(O,L):
 |---|---|---|---|---|---|---|
 """+"\n".join(lig)+f"""
 
-- **Fiche** : `{paq(A) or 'paquet à décider'}`, {'publique' if pub else '**non publique**'} au 29 décembre 2026. Prix écrit : {A['prix'] or 'aucun'} (non dit par la voix : il se change sans refaire l'audio).
+- **Fiche** : `{paq(A) or 'paquet à décider'}`, {'publique' if pub else '**non publique**'} au dernier contrôle. Prix écrit : {A['prix'] or 'aucun'} (non dit par la voix : il se change sans refaire l'audio).
 - **Images** : vrai gameplay de ce dépôt, sans image inventée. Sources : {', '.join('`'+x+'`' for x in src)}.
 - **Voix** : ElevenLabs, « Simon », une seule prise pour les trois formats. Texte exact et minutage : `videos/presentations-apps/voix/{s}-pub.json` du dépôt PrendsTaPart/Video.
 - **Musique** : {"piano de fond ajouté au montage ; ce n'est pas la musique du jeu (voir le dossier du montage)." if A['musique'].startswith('@voix') else "`"+A['musique'].replace('@@','')+"`, fichier du projet."}
