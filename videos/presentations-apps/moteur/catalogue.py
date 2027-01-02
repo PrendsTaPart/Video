@@ -31,6 +31,7 @@ with ThreadPoolExecutor(8) as x:
     TX=dict(zip([s for s,_ in old],x.map(lambda q:textes1(q[1]),old)))
 fiche1={x["slug"]:x for x in json.load(open("../journal.json"))}
 ordre=sorted([*P1,*P2],key=lambda s:(not EN[s],not E(f"journal-assets/jeux/{s}/pub-tiktok-1080x1920.mp4"))); jour=0
+PAGES=json.load(open(f"{RAC}/store/pages-web.json"))  # pages publiques des jeux, adresses vérifiées
 for n,s in enumerate(ordre):
     D=f"journal-assets/jeux/{s}"; os.makedirs(f"{RAC}/{D}",exist_ok=True); neuf=s in APPS2
     if neuf:
@@ -46,7 +47,7 @@ for n,s in enumerate(ordre):
     caps=[U(f"{D}/{os.path.basename(c)}") for c in sorted(glob.glob(f"{RAC}/{D}/capture-*"))]
     V=dict(pub=f("pub-tiktok-1080x1920.mp4"),story=f("story-1080x1920.mp4") if neuf else f("presentation-verticale-1080x1920.mp4"),youtube=f("youtube-1920x1080.mp4") if neuf else f("presentation-youtube-1920x1080.mp4"))
     cv=f("couverture-tiktok-1080x1920.jpg") or f("couverture-pub-1080x1920.jpg"); mi=f("miniature-youtube-1280x720.jpg"); V["tutoriel"]=f("tutoriel-1080x1920.mp4"); pq=P1.get(s) or P2.get(s)
-    JEUX.append(dict(slug=s,nom=nom,categorie=cat(s),statut="en_ligne" if EN[s] else "bientot",adulte=s in ADULTE,mention_legale=MENTION.get(ADULTE.get(s)),accroche=hook,punchline=pun,description=desc,prix=prix or None,prix_confirme=EN[s],couleurs=dict(principale=ch[0],accent=ch[1],fond=ch[2]),icone_url=f("icone-officielle-512.png"),captures=caps,couverture_verticale_url=cv,miniature_youtube_url=mi,videos=V,google_play_url=f"https://play.google.com/store/apps/details?id={pq}" if EN[s] else None,ordre=n+1))
+    JEUX.append(dict(slug=s,nom=nom,categorie=cat(s),statut="en_ligne" if EN[s] else "bientot",adulte=s in ADULTE,mention_legale=MENTION.get(ADULTE.get(s)),accroche=hook,punchline=pun,description=desc,prix=prix or None,prix_confirme=EN[s],couleurs=dict(principale=ch[0],accent=ch[1],fond=ch[2]),icone_url=f("icone-officielle-512.png"),captures=caps,couverture_verticale_url=cv,miniature_youtube_url=mi,videos=V,google_play_url=f"https://play.google.com/store/apps/details?id={pq}" if EN[s] else None,page_web_url=PAGES.get(s),ordre=n+1))
     if not V["pub"]: continue
     jour+=1; b="" if EN[s] else ATT; st=f("sous-titres-pub-fr.vtt")
     if neuf:

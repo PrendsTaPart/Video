@@ -26,7 +26,7 @@ for j in C["jeux"]:
     e=EX.get(j["slug"],{}); co,lo=net(e.get("courte")),net(e.get("longue")); ti=net(e.get("titre"))
     if ti and len(ti)>30: ti=None
     V={k:v for k,v in j["videos"].items() if v}
-    OUT.append(dict(slug=j["slug"],nom=j["nom"],statut=j["statut"],google_play_url=j["google_play_url"],prix=j["prix"],prix_confirme=j["prix_confirme"],adulte=j["adulte"],mention_legale=j["mention_legale"],
+    OUT.append(dict(slug=j["slug"],nom=j["nom"],statut=j["statut"],google_play_url=j["google_play_url"],page_web_url=j.get("page_web_url"),prix=j["prix"],prix_confirme=j["prix_confirme"],adulte=j["adulte"],mention_legale=j["mention_legale"],
       fiche=dict(titre=ti or j["nom"],description_courte=co if co and len(co)<=80 else None,description_complete=lo or j["description"],complete=bool(lo),notes_de_version=net(e.get("notes")),categorie=(re.split(r"\*\*|\. |\(| : |, au choix",e.get("categorie") or "")[0].strip(" .") or None) if "remplir" not in (e.get("categorie") or "") else None),
       accroche=j["accroche"],punchline=j["punchline"],visuels=dict(icone=j["icone_url"],presentation_1024x500=visuel(j["slug"]),captures=j["captures"],couverture_verticale=j["couverture_verticale_url"],miniature_youtube=j["miniature_youtube_url"]),videos=V,publications=PUBS.get(j["slug"],[])))
 pub=json.loads(json.dumps(OUT))
@@ -39,6 +39,7 @@ for n,x in enumerate(OUT,1):
     f=x["fiche"]; v=x["visuels"]; L+=[f"## {n}. {x['nom']}","",f"**{ST[x['statut']]}**"+(" · **18+**" if x["adulte"] else ""),""]
     L+=[f"- Titre Google Play : {f['titre']}",f"- Description courte : {f['description_courte'] or 'à écrire'}",f"- Catégorie : {f['categorie'] or 'à choisir'}",f"- Prix : {x['prix'] or 'à fixer'}"+("" if x["prix_confirme"] else " (prévu, à confirmer)")]
     if x["google_play_url"]: L.append(f"- Google Play : {x['google_play_url']}")
+    if x["page_web_url"]: L.append(f"- Page du jeu : {x['page_web_url']}")
     if x["mention_legale"]: L.append(f"- Mention obligatoire : {x['mention_legale']}")
     L+=[f"- Accroche : {x['accroche']}",f"- Punchline : {x['punchline']}","","Description complète"+("" if f["complete"] else " (résumé : la fiche du dépôt n'est pas remplie)")+" :","","\n".join("> "+l for l in (f["description_complete"] or "").split("\n")),""]
     if f["notes_de_version"]: L+=["Notes de version : "+f["notes_de_version"].replace("\n"," "),""]
