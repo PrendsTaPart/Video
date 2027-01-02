@@ -1698,7 +1698,7 @@
   "projet": {
    "slug": "atelier-des-merveilles",
    "nom": "Atelier des Merveilles",
-   "url": "https://play.google.com/store/apps/details?id=com.braindcode.atelier_des_merveilles",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.atelierdesmerveilles",
    "categorie": "moi",
    "hook": "Cet atelier dort depuis 100 ans",
    "punchline": "Pour une fois, tu vas adorer... ranger des jouets !",
@@ -2070,7 +2070,7 @@
   "projet": {
    "slug": "course-des-quatre-jardins",
    "nom": "Course des Quatre Jardins",
-   "url": "https://play.google.com/store/apps/details?id=fr.braindcode.course_des_quatre_jardins",
+   "url": "https://play.google.com/store/apps/details?id=com.braindcode.coursedesquatresjardins",
    "categorie": "moi",
    "hook": "Lance le dé ! Qui rentrera en premier ?",
    "punchline": "La famille, c'est sacré. Sauf... quand c'est toi qui as le dé !",

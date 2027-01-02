@@ -99,7 +99,7 @@ APPS = {
   scenes=[("Ton prono",[("R",28.3),("R",42.6,0.85)]),("Avec",[("img:docs/ecrans/ecran-1.png",),("img:docs/ecrans/ecran-2.png",)]),("Des tirs",[("R",12.0,0.6),("R",23.5,0.75),("R",40.0,0.8)]),("Ta vidéo",[("img:docs/ecrans/ecran-3.png",),("img:docs/ecrans/ecran-4.png",)]),("Aucun",[("R",45.2,0.8),("R",16.7,0.7)])],
   cles="prono vidéo Pronoclip, match, prono. tirs, arrêts, ralentis 3D. partager. pari, argent plaisir."),
 "course-des-quatre-jardins": dict(
-  nom="Course des Quatre Jardins", prix="3,99 €", paquet="fr.braindcode.course_des_quatre_jardins", hook="Lance le dé ! Qui rentrera en premier ?",
+  nom="Course des Quatre Jardins", prix="3,99 €", paquet="com.braindcode.coursedesquatresjardins", hook="Lance le dé ! Qui rentrera en premier ?",
   icone="docs/fiche-google-play/icone-512.png", police="assets/fonts/Grandstander.ttf", musique="assets/audio/musique_jardin.ogg", fond="assets/images/fond_printemps.webp",
   sombre="#1e4a1a", accent="#ffe14a", vif="#c9302c", mascotte=["assets/images/taupe_%s.webp"%c for c in ("sifflet","pointe","surprise","joie","salut","trophee")],
   decor=["assets/images/%s.webp"%c for c in ("de_02_fraise","pion_fraise_1","pion_citron_1","pion_myrtille_1","pion_menthe_1","de_05_menthe")],
@@ -107,7 +107,7 @@ APPS = {
   scenes=[("Lance",[("1",2.7),("1",5.2)]),("Dans",[("3",0.2),("2",3.3)]),("Un tunnel",[("2",0.2),("2",8.6)]),("Jusqu'à",[("3",3.2),("1",0.2)]),("Sans",[("5",3.7),("5",6.0),("6",7.2)])],
   cles="dé premier Quatre Jardins, fruits course. tunnel, arrosoir, pluie surprises 4 joueurs, écran. publicité, compte, ligne."),
 "atelier-des-merveilles": dict(
-  nom="Atelier des Merveilles", prix="6,99 €", paquet="com.braindcode.atelier_des_merveilles", hook="Cet atelier dort depuis 100 ans",
+  nom="Atelier des Merveilles", prix="6,99 €", paquet="com.braindcode.atelierdesmerveilles", hook="Cet atelier dort depuis 100 ans",
   icone="docs/fiche-google-play/icone-512.png", police="assets/fonts/Baloo2-800.ttf", musique="assets/audio/atelier.ogg", fond="assets/images/zone_1_apres.webp",
   sombre="#0f3538", accent="#ffcb52", vif="#dd5a3a", mascotte=["assets/images/chouette_%s.webp"%c for c in ("dort","montre","saute","repare","applaudit","bonjour")],
   decor=["assets/images/tuile_%s.webp"%c for c in ("etoile","engrenage","goutte","cle","clochette","bobine")],
