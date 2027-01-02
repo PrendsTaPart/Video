@@ -105,7 +105,7 @@ def paq(A): p=A.get("paquet") or ""; return p if "." in p and " " not in p else 
 def est_public(A): return bool(paq(A)) and public(paq(A))
 def captures(s):
     R="/home/user/"+APPS2[s].get("depot",s)+"/"; f=[]
-    for m in ("docs/fiche-google-play/captures/*","docs/fiche-google-play/captures-telephone/*","docs/fiche-google-play/images/captures/*","docs/fiche-google-play/images/captures-telephone/*","docs/fiche-google-play/captures-punchline/*","communication/captures/*","docs/fiche-google-play/**/*telephone*","docs/fiche-google-play/**/telephone/*","docs/**/capture*"):
+    for m in ("docs/fiche-google-play/captures/*","fiche-google-play/images/telephone/*","docs/fiche-google-play/captures-telephone/*","docs/fiche-google-play/images/captures/*","docs/fiche-google-play/images/captures-telephone/*","docs/fiche-google-play/captures-punchline/*","communication/captures/*","docs/fiche-google-play/**/*telephone*","docs/fiche-google-play/**/telephone/*","docs/**/capture*"):
         f=sorted(x for x in glob.glob(R+m,recursive=True) if x.lower().endswith((".png",".jpg",".webp")) and "tablette" not in x)
         if len(f)>=3: break
     return f[:4]
