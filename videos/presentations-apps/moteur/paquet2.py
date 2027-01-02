@@ -132,7 +132,7 @@ def depot(O,L):
 - **Fiche** : `{paq(A) or 'paquet à décider'}`, {'publique' if pub else '**non publique**'} au 29 décembre 2026. Prix écrit : {A['prix'] or 'aucun'} (non dit par la voix : il se change sans refaire l'audio).
 - **Images** : vrai gameplay de ce dépôt, sans image inventée. Sources : {', '.join('`'+x+'`' for x in src)}.
 - **Voix** : ElevenLabs, « Simon », une seule prise pour les trois formats. Texte exact et minutage : `videos/presentations-apps/voix/{s}-pub.json` du dépôt PrendsTaPart/Video.
-- **Musique** : `{A['musique'].replace('@@','')}`, fichier du projet.
+- **Musique** : {"piano de fond ajouté au montage ; ce n'est pas la musique du jeu (voir le dossier du montage)." if A['musique'].startswith('@voix') else "`"+A['musique'].replace('@@','')+"`, fichier du projet."}
 - **Police, icône, mascotte** : `{A['police'].replace('@@','')}`, `{A['icone']}` et les images du jeu. Logo Braindcode : fichier officiel, non modifié.
 - **Refaire** : `videos/presentations-apps/moteur/rendre-lot2.sh {s}` du dépôt PrendsTaPart/Video.
 """)
