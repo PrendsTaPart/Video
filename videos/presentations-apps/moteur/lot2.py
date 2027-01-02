@@ -805,7 +805,7 @@ PUBS2 = {
  ("Alchimiste, Potions Arc-en-ciel, sur Google Play.", [], None, 0),
  ("Et le mélange marron ? Aucun danger... c'est du chocolat !", [], None, 1)],
 "maitre-cerfs-volants-3d": [
- ("Pose ton doigt... et tout le ciel est à toi !", [("P", .3, 1, (0, 560, 1080, 1360))], "Le vent se lève !", 0),
+ ("Pose ton doigt... et tout le ciel est à toi !", [("P", .3, 1, (0, 760, 1080, 1160))], "Le vent se lève !", 0),
  ("Voici Brise, le petit renard. Et voici ton cerf-volant !", [("P", 4.3, 1, (0, 560, 1080, 1360))], None, 0),
  ("Attrape les rubans, et dessine des boucles, des étoiles... et même des cœurs !", [("G", 6.3), ("G", 32.3)], "1. Dessine", 0),
  ("La corde devient rouge ? Lâche un peu ! Et gare à la rafale !", [("P", 10.3, 1, (0, 0, 1080, 1480)), ("P", 14.2, 1, (0, 0, 1080, 1480))], "2. Lâche !", 0),
@@ -814,13 +814,13 @@ PUBS2 = {
  ("Maître des Cerfs-Volants, sur Google Play.", [], None, 0),
  ("Et promis... celui-là ne finira pas dans un arbre ! Enfin... presque !", [], None, 1)],
 "forgeron-des-volcans-3d": [
- ("Oh non... trop chaud ! Et crac !", [("P", 1.6, 1, (0, 480, 1080, 1440))], "Crac !", 0),
+ ("Oh non... trop chaud ! Et crac !", [("P", 1.0, 1, (0, 480, 1080, 1440))], "Crac !", 0),
  ("Voici Tizou, le forgeron des volcans. Et aujourd'hui, c'est toi qui tiens la lave !", [("P", 4.3, 1, (0, 420, 1080, 1060))], None, 0),
  ("Chauffe le métal... puis verse-le dans le moule, sans déborder !", [("G", .4), ("G", 2.6)], "1. Chauffe", 0),
  ("Attends le bon moment... et un bon coup de marteau !", [("G", 6.4)], "2. Démoule", 1),
  ("Trop facile ? Alors, vise un moule qui bouge !", [("G", 30.2)], "Ça bouge !", 0),
  ("Un poisson, un hibou, une bague... trente formes et six métaux à forger !", [("G", 20.2), ("P", 32.2, 1, (0, 480, 1080, 1440))], "30 formes", 0),
- ("Deux cents niveaux, sans publicité et sans internet.", [("P", 24.3, 1, (0, 480, 1080, 1440)), ("P", 34.3, 1, (0, 300, 1080, 1620))], "200 niveaux", 0),
+ ("Deux cents niveaux, sans publicité et sans internet.", [("P", 24.3, 1, (0, 480, 1080, 1440)), ("P", 34.3, 1, (0, 440, 1080, 1480))], "200 niveaux", 0),
  ("Forgeron des Volcans, sur Google Play.", [], None, 0),
  ("Et non... la lave, ce n'est pas pour les marshmallows !", [], None, 1)],
 "domino-royal-3d": [
@@ -828,9 +828,9 @@ PUBS2 = {
  ("Voici Domi, le renard qui t'explique tout.", [("P", .5, 1, (0, 0, 1080, 1200))], None, 0),
  ("Pose le même nombre que l'un des deux bouts. Ceux que tu peux jouer s'allument !", [("G", 22.3)], "1. Pose", 0),
  ("Et si le total tombe sur cinq, dix ou quinze... tu marques des points !", [("G", 6.3)], "2. Marque", 0),
- ("Classique, points, train mexicain : plusieurs règles, et tout est expliqué.", [("P", 10.2, 1, (0, 0, 1080, 1280)), ("P", 12.2, 1, (0, 0, 1080, 1280))], "À chacun sa règle", 0),
- ("Envie d'un tournoi ? Tes amis scannent le code, et chacun joue sur son téléphone !", [("P", 18.2, 1, (0, 0, 1080, 1180)), ("P", 20.3, 1, (0, 0, 1080, 1280))], "Tournoi !", 0),
- ("Deux cents niveaux, dix salons, sans publicité et sans compte.", [("P", 15.0, 1, (0, 0, 1080, 1180)), ("P", 22.3, 1, (0, 0, 1080, 1180))], "200 niveaux", 0),
+ ("Classique, points, train mexicain : plusieurs règles, et tout est expliqué.", [("P", 10.2, 1, (0, 0, 1080, 1120)), ("P", 12.2, 1, (0, 0, 1080, 1120))], "À chacun sa règle", 0),
+ ("Envie d'un tournoi ? Tes amis scannent le code, et chacun joue sur son téléphone !", [("P", 18.2, 1, (0, 0, 1080, 1180)), ("P", 20.3, 1, (0, 0, 1080, 1120))], "Tournoi !", 0),
+ ("Deux cents niveaux, dix salons, sans publicité et sans compte.", [("P", 15.0, 1, (0, 0, 1080, 1100)), ("P", 22.3, 1, (0, 0, 1080, 1180))], "200 niveaux", 0),
  ("Domino Royal, sur Google Play.", [], None, 0),
  ("Et ici, au moins... aucun domino ne finit sous le canapé !", [], None, 1)],
 "shooter-bar-500": [

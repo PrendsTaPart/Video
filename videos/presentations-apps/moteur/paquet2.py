@@ -108,8 +108,8 @@ def textes(s):
      "YouTube, vidéo horizontale":f"Titre : {n} : le jeu en 45 secondes\nDescription :\n{hk}\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
      "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nSondage : « Tu tentes ? » Oui / Évidemment"} if not A.get("adulte") else {
      "TikTok, fil":f"{acc}\n{ph}\n{fait}\n{n}, {d[0].lower()+d[1:]}\n{h(4)}","Instagram, Reel":f"{acc}\n{ph}\n{fait}\n{d} Lien dans la bio.\n{h(4)}","Facebook, Reel ou fil":f"{acc}\n{ph}\n{fait}\n{d}\n{L['facebook']}\n{h(2)}",
-     "YouTube, Short":f"Titre : {ti} #Shorts\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}","YouTube, vidéo horizontale":f"Titre : {n} : {"apprendre le blackjack" if s.startswith("salon") else "une simulation"}, sans argent réel\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
-     "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nMention : 18 ans et plus, jetons fictifs, aucun argent réel"}
+     "YouTube, Short":f"Titre : {ti} #Shorts\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}","YouTube, vidéo horizontale":f"Titre : {n} : {"500 fiches, toujours une version sans alcool" if s.startswith("shooter") else ("apprendre le blackjack" if s.startswith("salon") else "une simulation")+", sans argent réel"}\nDescription :\n{ph}\n{fait}\n{d} {L['youtube']}\n{h(3)}",
+     "Story (TikTok, Instagram, Facebook)":f"Texte à l'écran : {A['hook']}\nAutocollant lien : « Voir le jeu » → {L['instagram']}\nMention : {"18+. L'abus d'alcool est dangereux pour la santé. À consommer avec modération." if s.startswith("shooter") else "18 ans et plus, jetons fictifs, aucun argent réel"}"}
 def depot(O,L):
     for s in L:
         A=APPS2[s]; C=os.environ.get("DEP","/home/user")+"/"+s+"/communication"; pub=est_public(A); lig=[]
