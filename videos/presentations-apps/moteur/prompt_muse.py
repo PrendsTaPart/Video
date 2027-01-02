@@ -113,7 +113,7 @@ Télécharge chaque fichier avec son lien direct. Aucun accès GitHub n'est néc
 
 ## 2. Ordre proposé
 
-Jour 1 = le jour où je te dis oui.
+Jour 1 = 1er janvier 2027, puis 1 jeu par jour. Un jour déjà passé se rattrape après mon oui. Rien ne part sans mon oui.
 
 | Jour | À publier |
 |---|---|
